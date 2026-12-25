@@ -65,7 +65,7 @@ Os valores são simulações simples e não devem ser somados, porque parte das 
 
 Dados de pessoas pedem cuidado, conforme a LGPD: o painel não recebe nome, sexo nem data de nascimento, e a base não guarda o diagnóstico dos atestados.
 
-Usei IA como apoio na construção do código e do painel.
+Uso IA como apoio para trazer eficiência, conferência e automatização para as minhas atividades na construção do código e do painel.
 
 ## Estrutura
 
