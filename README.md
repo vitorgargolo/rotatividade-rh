@@ -4,7 +4,7 @@
 
 Análise de dois anos de RH da Meia Ponte Serviços Terceirizados, uma empresa fictícia de Aparecida de Goiânia com cerca de 450 funcionários em 24 postos de trabalho. Empresa, pessoas e dados são fictícios.
 
-![Turnover e índice ajustado por gestor](imagens/02-gestores.png)
+![Prévia do painel: página Visão executiva](imagens/painel-1-visao-executiva.png)
 
 ## O problema
 
@@ -33,11 +33,25 @@ A empresa fornece limpeza, portaria, recepção e carga e descarga para outras e
 - **Três em cada dez contratados saem em até 90 dias.** Entre quem mora a mais de 15 km do posto, são quatro em cada dez.
 - **A ausência sobe antes do pedido de demissão:** 9,9% das horas no mês anterior à saída, contra 3,5% nos demais meses.
 
+![Turnover e índice ajustado por gestor](imagens/02-gestores.png)
+
 ![Desligamentos por posto](imagens/01-saidas-por-posto.png)
 
 ![Desligamentos por tempo de casa](imagens/03-tempo-de-casa.png)
 
 ![Absenteísmo antes do pedido de demissão](imagens/04-ausencia-antes-da-saida.png)
+
+## O painel
+
+São 4 páginas com a mesma identidade: ameixa para o ano selecionado, lilás para o ano anterior e coral só para o que pede atenção. A borda em arcos lembra a ponte do nome da empresa.
+
+| Onde se concentra | Quando e por que |
+| --- | --- |
+| ![Prévia da página Onde se concentra](imagens/painel-2-onde-se-concentra.png) | ![Prévia da página Quando e por que](imagens/painel-3-quando-e-por-que.png) |
+
+![Prévia da página Absenteísmo e ações](imagens/painel-4-absenteismo-e-acoes.png)
+
+As imagens do painel são prévias do layout, montadas com os números deste projeto. Não são capturas do Power BI Desktop, onde fontes e espaçamentos podem variar um pouco.
 
 ## Recomendações
 
@@ -61,7 +75,7 @@ Os valores são simulações simples e não devem ser somados, porque parte das 
 1. **Limpeza (Python e Power Query):** 9 cadastros e 96 ausências repetidos, datas em dois formatos, matrículas sem os zeros à esquerda, cargos com grafias diferentes, 14 lançamentos de horas 10 vezes maiores e 18 ausências posteriores ao desligamento. Sete desligamentos tinham o ano errado e foram corrigidos com a folha mensal, que mostra o último mês de cada pessoa.
 2. **Análise (Python com Pandas):** o notebook [`analise/analise_turnover.ipynb`](analise/analise_turnover.ipynb) traz média, mediana, quartis, desvio-padrão, correlação, coorte de admitidos e o índice ajustado por cargo.
 3. **Consultas (SQL):** 8 perguntas de negócio em SQLite, com CTE, LEFT JOIN, CASE e funções de janela.
-4. **Modelo e painel (Power BI):** 3 tabelas fato, 3 dimensões compartilhadas, 22 medidas DAX e 4 páginas.
+4. **Modelo e painel (Power BI):** 3 tabelas fato, 3 dimensões compartilhadas, 48 medidas DAX (34 de análise e 14 de apoio visual) e 4 páginas.
 
 Dados de pessoas pedem cuidado, conforme a LGPD: o painel não recebe nome, sexo nem data de nascimento, e a base não guarda o diagnóstico dos atestados.
 
@@ -77,7 +91,7 @@ sql/             8 consultas, uma por pergunta de negócio
 powerbi/         projeto do Power BI (.pbip), com modelo e relatório em texto
 scripts/         geração da base, limpeza e conferência
 docs/            números de conferência entre SQL e Power BI
-imagens/         gráficos deste README
+imagens/         gráficos e prévias do painel usados neste README
 ```
 
 ## Como abrir o painel

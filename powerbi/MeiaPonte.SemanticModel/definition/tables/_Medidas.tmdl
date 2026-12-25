@@ -134,7 +134,7 @@ table _Medidas
 	/// Peso do motivo entre os pedidos de demissão com motivo informado.
 	measure '% dos Pedidos' =
 			DIVIDE (
-			    [Pedidos com Motivo],
+			    [Pedidos com Motivo] + 0,
 			    CALCULATE ( [Pedidos com Motivo], REMOVEFILTERS ( fDesligamentos[Motivo da Saída] ) )
 			)
 		formatString: 0%
@@ -172,6 +172,228 @@ table _Medidas
 			CALCULATE ( COUNTROWS ( fAusencias ), KEEPFILTERS ( fAusencias[Tipo de Ausência] = "Falta injustificada" ) )
 		formatString: #,0
 		displayFolder: 6 Absenteísmo
+
+	/// Variação dos desligamentos sobre o ano anterior.
+	measure 'Desligamentos Var %' =
+			DIVIDE ( [Desligamentos] - [Desligamentos Ano Anterior], [Desligamentos Ano Anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Comparação
+
+	/// Custo de reposição do mesmo período do ano anterior.
+	measure 'Custo Ano Anterior' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Custo de Reposição], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 2 Comparação
+
+	/// Variação do custo de reposição sobre o ano anterior.
+	measure 'Custo Var %' =
+			DIVIDE ( [Custo de Reposição] - [Custo Ano Anterior], [Custo Ano Anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Comparação
+
+	/// Saídas no período de experiência no ano anterior.
+	measure 'Saídas até 90 Dias Ano Anterior' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Saídas até 90 Dias], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: #,0
+		displayFolder: 2 Comparação
+
+	/// Variação das saídas no período de experiência.
+	measure 'Saídas até 90 Dias Var %' =
+			DIVIDE ( [Saídas até 90 Dias] - [Saídas até 90 Dias Ano Anterior], [Saídas até 90 Dias Ano Anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Comparação
+
+	/// Diferença do absenteísmo em pontos percentuais.
+	measure 'Absenteísmo Var p.p.' =
+			IF ( NOT ISBLANK ( [Absenteísmo Ano Anterior %] ), 100 * ( [Absenteísmo %] - [Absenteísmo Ano Anterior %] ) )
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
+		displayFolder: 2 Comparação
+
+	/// Quanto as saídas ficaram acima (+) ou abaixo (-) do esperado para os cargos.
+	measure 'Desvio do Esperado %' =
+			IF ( NOT ISBLANK ( [Índice Ajustado] ), [Índice Ajustado] - 1 )
+		formatString: +0%;-0%;0%
+		displayFolder: 3 Ajuste por cargo
+
+	/// Desvio do esperado no ano anterior, para ver se o resultado se repete.
+	measure 'Desvio Ano Anterior %' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Desvio do Esperado %], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: +0%;-0%;0%
+		displayFolder: 3 Ajuste por cargo
+
+	/// Turnover só de equipes com 5 pessoas ou mais, em média. Grupos menores oscilam demais.
+	measure 'Turnover com 5 ou Mais %' =
+			IF ( [Efetivo Médio] >= 5, [Turnover %] + 0 )
+		formatString: 0%
+		displayFolder: 3 Ajuste por cargo
+
+	/// Admitidos que já tiveram 90 dias para serem observados. Não depende do ano selecionado.
+	measure 'Admitidos Observados' =
+			CALCULATE (
+			    DISTINCTCOUNT ( fEfetivoMensal[Matrícula] ),
+			    REMOVEFILTERS ( dCalendario ),
+			    KEEPFILTERS (
+			        dFuncionarios[Data de Admissão] >= DATE ( 2024, 1, 1 )
+			            && dFuncionarios[Data de Admissão] <= DATE ( 2025, 10, 2 )
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Perfil da saída
+
+	/// Admitidos observados que saíram em até 90 dias.
+	measure 'Admitidos que Saíram em 90 Dias' =
+			CALCULATE (
+			    [Saídas até 90 Dias],
+			    REMOVEFILTERS ( dCalendario ),
+			    KEEPFILTERS (
+			        dFuncionarios[Data de Admissão] >= DATE ( 2024, 1, 1 )
+			            && dFuncionarios[Data de Admissão] <= DATE ( 2025, 10, 2 )
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Perfil da saída
+
+	/// De cada 100 admitidos, quantos saem em até 90 dias.
+	measure 'Evasão em 90 Dias %' =
+			DIVIDE ( [Admitidos que Saíram em 90 Dias] + 0, [Admitidos Observados] )
+		formatString: 0%
+		displayFolder: 5 Perfil da saída
+
+	/// Texto de apoio do indicador: turnover no ano anterior.
+	measure 'Texto Turnover' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Turnover Ano Anterior %]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & FORMAT ( Valor, "0.0%", "pt-BR" )
+			    )
+		displayFolder: 7 Aparência
+
+	/// Texto de apoio do indicador: desligamentos no ano anterior.
+	measure 'Texto Desligamentos' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Desligamentos Ano Anterior]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & FORMAT ( Valor, "0", "pt-BR" )
+			    )
+		displayFolder: 7 Aparência
+
+	/// Texto de apoio do indicador: custo de reposição no ano anterior.
+	measure 'Texto Custo' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Custo Ano Anterior]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & "R$ " & FORMAT ( Valor / 1000, "0", "pt-BR" ) & " mil"
+			    )
+		displayFolder: 7 Aparência
+
+	/// Texto de apoio do indicador: saídas até 90 dias no ano anterior.
+	measure 'Texto Saídas até 90 Dias' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Saídas até 90 Dias Ano Anterior]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & FORMAT ( Valor, "0", "pt-BR" )
+			    )
+		displayFolder: 7 Aparência
+
+	/// Texto de apoio do indicador: absenteísmo no ano anterior.
+	measure 'Texto Absenteísmo' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Absenteísmo Ano Anterior %]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & FORMAT ( Valor, "0.0%", "pt-BR" )
+			    )
+		displayFolder: 7 Aparência
+
+	/// Frase de apoio do pictograma.
+	measure 'Texto Admitidos' =
+			[Admitidos que Saíram em 90 Dias] + 0 & " de " & [Admitidos Observados] + 0 & " admitidos saíram no período de experiência."
+		displayFolder: 7 Aparência
+
+	/// Frase com a evasão de quem mora longe do posto.
+	measure 'Texto Distância' =
+			VAR Longe =
+			    CALCULATE ( [Evasão em 90 Dias %], KEEPFILTERS ( dFuncionarios[Distância até o Posto] = "Mais de 15 km" ) )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Longe ),
+			        "Entre quem mora a mais de 15 km do posto, são " & FORMAT ( Longe, "0%", "pt-BR" ) & "."
+			    )
+		displayFolder: 7 Aparência
+
+	/// Desenho de 10 pessoas em SVG. As coloridas são as que saem em até 90 dias.
+	measure 'Pictograma 90 Dias' =
+			VAR Taxa = [Evasão em 90 Dias %]
+			VAR Marcadas = ROUND ( 10 * Taxa, 0 )
+			VAR Pessoas =
+			    CONCATENATEX (
+			        GENERATESERIES ( 0, 9, 1 ),
+			        "<g transform='translate(" & [Value] * 54 & ",0) scale(1.4)' fill='"
+			            & IF ( [Value] < Marcadas, "%23E2553D", "%23C9BACB" )
+			            & "'><circle cx='14' cy='8' r='8'/><path d='M0 44V32a14 13 0 0 1 28 0v12z'/></g>",
+			        "",
+			        [Value]
+			    )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Taxa ),
+			        "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='526' height='62' viewBox='0 0 526 62'>"
+			            & Pessoas & "</svg>"
+			    )
+		displayFolder: 7 Aparência
+		dataCategory: ImageUrl
+
+	/// Coral para os contratos novos.
+	measure 'Cor do Contrato' =
+			IF ( SELECTEDVALUE ( dPostos[Contrato] ) = "Iniciado em 2025", "#E2553D", "#7B3A78" )
+		displayFolder: 7 Aparência
+
+	/// Coral quando a equipe do gestor fica mais de 20% acima do esperado.
+	measure 'Cor do Posto' =
+			VAR GestorAtual = SELECTEDVALUE ( dPostos[Gestor] )
+			VAR IndiceDaEquipe =
+			    CALCULATE ( [Índice Ajustado], REMOVEFILTERS ( dPostos ), dPostos[Gestor] = GestorAtual )
+			RETURN
+			    IF ( IndiceDaEquipe > 1.2, "#E2553D", "#7B3A78" )
+		displayFolder: 7 Aparência
+
+	/// Coral quando fica mais de 20% acima da média da empresa.
+	measure 'Cor do Absenteísmo' =
+			IF ( [Absenteísmo %] > 1.2 * CALCULATE ( [Absenteísmo %], REMOVEFILTERS ( dPostos ) ), "#E2553D", "#7B3A78" )
+		displayFolder: 7 Aparência
+
+	/// Destaca a segunda-feira.
+	measure 'Cor do Dia' =
+			IF ( SELECTEDVALUE ( dCalendario[Dia da Semana] ) = "seg", "#E2553D", "#7B3A78" )
+		displayFolder: 7 Aparência
+
+	/// Texto branco sobre as células escuras do mapa de calor.
+	measure 'Cor do Texto do Turnover' =
+			IF ( [Turnover %] > 0.68, "#FFFFFF", "#2B1A2B" )
+		displayFolder: 7 Aparência
+
+	/// Texto branco sobre as células escuras do mapa de calor.
+	measure 'Cor do Texto do Motivo' =
+			IF ( [% dos Pedidos] > 0.25, "#FFFFFF", "#2B1A2B" )
+		displayFolder: 7 Aparência
 
 	column Auxiliar
 		dataType: string

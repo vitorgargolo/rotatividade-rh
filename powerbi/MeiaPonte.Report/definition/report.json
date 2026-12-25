@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "MeiaPonte-3f8b2d61.json",
+      "name": "MeiaPonte-5c91e7a4.json",
       "reportVersionAtImport": {
         "visual": "2.11.0",
         "report": "3.4.0",
@@ -37,9 +37,29 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "MeiaPonte-3f8b2d61.json",
-          "path": "MeiaPonte-3f8b2d61.json",
+          "name": "MeiaPonte-5c91e7a4.json",
+          "path": "MeiaPonte-5c91e7a4.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "fundo-visao-executiva-167353380387666.png",
+          "path": "fundo-visao-executiva-167353380387666.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo-onde-se-concentra-26193329507579.png",
+          "path": "fundo-onde-se-concentra-26193329507579.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo-quando-e-por-que-193333933424150.png",
+          "path": "fundo-quando-e-por-que-193333933424150.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo-absenteismo-acoes-11013364722582.png",
+          "path": "fundo-absenteismo-acoes-11013364722582.png",
+          "type": "Image"
         }
       ]
     }

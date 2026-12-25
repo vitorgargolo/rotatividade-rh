@@ -13,6 +13,11 @@ table dFuncionarios
 		summarizeBy: none
 		sourceColumn: Cargo
 
+	column 'Cargo Resumido'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Cargo Resumido
+
 	column Escala
 		dataType: string
 		summarizeBy: none
@@ -39,9 +44,17 @@ table dFuncionarios
 		source =
 				let
 				    Fonte = FuncionariosTratado,
-				    Distancia = Table.AddColumn(Fonte, "Distância até o Posto", each if [distancia_km] > 15 then "Mais de 15 km" else "Até 15 km", type text),
+				    // Nome curto do cargo, para caber no cabeçalho do mapa de calor
+				    CargoCurto = Table.AddColumn(Fonte, "Cargo Resumido", each
+				        if [cargo] = "Auxiliar de Carga e Descarga" then "Carga e descarga"
+				        else if [cargo] = "Auxiliar de Limpeza Hospitalar" then "Limpeza hospitalar"
+				        else if [cargo] = "Auxiliar de Limpeza" then "Limpeza"
+				        else if [cargo] = "Porteiro" then "Portaria"
+				        else if [cargo] = "Recepcionista" then "Recepção"
+				        else [cargo], type text),
+				    Distancia = Table.AddColumn(CargoCurto, "Distância até o Posto", each if [distancia_km] > 15 then "Mais de 15 km" else "Até 15 km", type text),
 				    NomesAmigaveis = Table.RenameColumns(Distancia, {
 				        {"matricula", "Matrícula"}, {"cargo", "Cargo"}, {"escala", "Escala"}, {"turno", "Turno"}, {"data_admissao", "Data de Admissão"}}),
-				    ColunasFinais = Table.SelectColumns(NomesAmigaveis, {"Matrícula", "Cargo", "Escala", "Turno", "Distância até o Posto", "Data de Admissão"})
+				    ColunasFinais = Table.SelectColumns(NomesAmigaveis, {"Matrícula", "Cargo", "Cargo Resumido", "Escala", "Turno", "Distância até o Posto", "Data de Admissão"})
 				in
 				    ColunasFinais
