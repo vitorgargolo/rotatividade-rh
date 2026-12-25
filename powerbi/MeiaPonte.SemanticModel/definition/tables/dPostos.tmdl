@@ -1,0 +1,69 @@
+/// Postos de trabalho, já com o gestor responsável.
+table dPostos
+
+	column 'Código Posto'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Código Posto
+
+	column Posto
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Posto
+
+	column 'CNPJ do Cliente'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CNPJ do Cliente
+
+	column Segmento
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Segmento
+
+	column Cidade
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Cidade
+
+	column Gestor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Gestor
+
+	column 'Início do Contrato'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Início do Contrato
+
+	column Contrato
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Contrato
+
+	column 'Vagas Contratadas'
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Vagas Contratadas
+
+	partition dPostos = m
+		mode: import
+		source =
+				let
+				    Fonte = PostosBruto,
+				    CidadeCorrigida = Table.ReplaceValue(Fonte, "Aparecida de Goiania", "Aparecida de Goiânia", Replacer.ReplaceValue, {"cidade"}),
+				    // O gestor entra na própria dimensão, para o modelo continuar em estrela
+				    ComGestor = Table.NestedJoin(CidadeCorrigida, {"cod_gestor"}, GestoresBruto, {"cod_gestor"}, "gestor", JoinKind.LeftOuter),
+				    Expandido = Table.ExpandTableColumn(ComGestor, "gestor", {"nome_gestor"}),
+				    InicioConvertido = Table.TransformColumns(Expandido, {{"data_inicio_contrato", each Date.FromText(_, [Format = "yyyy-MM-dd", Culture = "pt-BR"]), type date}}),
+				    VagasNumericas = Table.TransformColumnTypes(InicioConvertido, {{"vagas_contratadas", Int64.Type}}, "pt-BR"),
+				    Contrato = Table.AddColumn(VagasNumericas, "Contrato", each if [data_inicio_contrato] >= #date(2025, 1, 1) then "Iniciado em 2025" else "Já existia", type text),
+				    SemCodigoGestor = Table.RemoveColumns(Contrato, {"cod_gestor"}),
+				    NomesAmigaveis = Table.RenameColumns(SemCodigoGestor, {
+				        {"cod_posto", "Código Posto"}, {"nome_posto", "Posto"}, {"cnpj_cliente", "CNPJ do Cliente"}, {"segmento", "Segmento"}, {"cidade", "Cidade"},
+				        {"nome_gestor", "Gestor"}, {"data_inicio_contrato", "Início do Contrato"}, {"vagas_contratadas", "Vagas Contratadas"}})
+				in
+				    NomesAmigaveis

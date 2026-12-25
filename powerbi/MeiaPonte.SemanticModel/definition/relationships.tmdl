@@ -1,0 +1,35 @@
+relationship 'Efetivo por Data'
+	fromColumn: fEfetivoMensal.'Competência'
+	toColumn: dCalendario.Data
+
+relationship 'Efetivo por Posto'
+	fromColumn: fEfetivoMensal.'Código Posto'
+	toColumn: dPostos.'Código Posto'
+
+relationship 'Efetivo por Funcionário'
+	fromColumn: fEfetivoMensal.'Matrícula'
+	toColumn: dFuncionarios.'Matrícula'
+
+relationship 'Desligamentos por Data'
+	fromColumn: fDesligamentos.Data
+	toColumn: dCalendario.Data
+
+relationship 'Desligamentos por Posto'
+	fromColumn: fDesligamentos.'Código Posto'
+	toColumn: dPostos.'Código Posto'
+
+relationship 'Desligamentos por Funcionário'
+	fromColumn: fDesligamentos.'Matrícula'
+	toColumn: dFuncionarios.'Matrícula'
+
+relationship 'Ausências por Data'
+	fromColumn: fAusencias.Data
+	toColumn: dCalendario.Data
+
+relationship 'Ausências por Posto'
+	fromColumn: fAusencias.'Código Posto'
+	toColumn: dPostos.'Código Posto'
+
+relationship 'Ausências por Funcionário'
+	fromColumn: fAusencias.'Matrícula'
+	toColumn: dFuncionarios.'Matrícula'

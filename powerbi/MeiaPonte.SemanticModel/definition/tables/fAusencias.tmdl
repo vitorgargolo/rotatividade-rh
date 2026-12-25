@@ -1,0 +1,76 @@
+/// Fato de evento: uma linha por falta ou atestado.
+table fAusencias
+
+	column 'ID Ausência'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: ID Ausência
+
+	column 'Matrícula'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Matrícula
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data
+
+	column 'Tipo de Ausência'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Tipo de Ausência
+
+	column Dias
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Dias
+
+	column Horas
+		dataType: double
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Horas
+
+	column 'Código Posto'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Posto
+
+	partition fAusencias = m
+		mode: import
+		source =
+				let
+				    Fonte = AusenciasBruto,
+				    // 1. A exportação repetiu algumas linhas inteiras
+				    SemDuplicatas = Table.Distinct(Fonte),
+				    // 2. Matrícula que perdeu os zeros à esquerda volta a ter 5 dígitos
+				    MatriculaCompleta = Table.TransformColumns(SemDuplicatas, {{"matricula", each Text.PadStart(_, 5, "0"), type text}}),
+				    // 3. Datas em dois formatos: aaaa-mm-dd e dd/mm/aaaa
+				    DataConvertida = Table.TransformColumns(MatriculaCompleta, {{"data_inicio", each if Text.Contains(_, "/")
+				        then fnDataBr(_)
+				        else Date.FromText(_, [Format = "yyyy-MM-dd", Culture = "pt-BR"]), type date}}),
+				    // 4. Tipo de ausência com espaços e maiúsculas diferentes
+				    TipoPadronizado = Table.TransformColumns(DataConvertida, {{"tipo_ausencia", each
+				        let t = Text.Trim(_), n = Text.Upper(Text.Start(t, 1)) & Text.Lower(Text.Middle(t, 1))
+				        in if n = "Atestado medico" then "Atestado médico" else n, type text}}),
+				    TiposNumericos = Table.TransformColumnTypes(TipoPadronizado, {{"id_ausencia", Int64.Type}, {"dias", Int64.Type}, {"horas", type number}}, "pt-BR"),
+				    // 5. Nenhuma jornada passa de 12 horas por dia: acima disso, as horas foram digitadas 10 vezes maiores (14 casos)
+				    HorasCorrigidas = Table.AddColumn(TiposNumericos, "Horas", each if [horas] > [dias] * 12 then [horas] / 10 else [horas], type number),
+				    // 6. Ausência depois do desligamento não existe: a pessoa já não tinha contrato (18 casos)
+				    ComCadastro = Table.NestedJoin(HorasCorrigidas, {"matricula"}, FuncionariosTratado, {"matricula"}, "cadastro", JoinKind.LeftOuter),
+				    Expandido = Table.ExpandTableColumn(ComCadastro, "cadastro", {"desligamento", "cod_posto"}),
+				    AntesDaSaida = Table.SelectRows(Expandido, each [desligamento] = null or [data_inicio] <= [desligamento]),
+				    SemAuxiliares = Table.RemoveColumns(AntesDaSaida, {"horas", "desligamento"}),
+				    NomesAmigaveis = Table.RenameColumns(SemAuxiliares, {
+				        {"id_ausencia", "ID Ausência"}, {"matricula", "Matrícula"}, {"data_inicio", "Data"},
+				        {"tipo_ausencia", "Tipo de Ausência"}, {"dias", "Dias"}, {"cod_posto", "Código Posto"}})
+				in
+				    NomesAmigaveis

@@ -1,0 +1,47 @@
+/// Uma linha por matrícula, sem nome nem outros dados que identifiquem a pessoa.
+table dFuncionarios
+
+	column 'Matrícula'
+		dataType: string
+		isKey
+		isHidden
+		summarizeBy: none
+		sourceColumn: Matrícula
+
+	column Cargo
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Cargo
+
+	column Escala
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Escala
+
+	column Turno
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Turno
+
+	column 'Distância até o Posto'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Distância até o Posto
+
+	column 'Data de Admissão'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Admissão
+
+	partition dFuncionarios = m
+		mode: import
+		source =
+				let
+				    Fonte = FuncionariosTratado,
+				    Distancia = Table.AddColumn(Fonte, "Distância até o Posto", each if [distancia_km] > 15 then "Mais de 15 km" else "Até 15 km", type text),
+				    NomesAmigaveis = Table.RenameColumns(Distancia, {
+				        {"matricula", "Matrícula"}, {"cargo", "Cargo"}, {"escala", "Escala"}, {"turno", "Turno"}, {"data_admissao", "Data de Admissão"}}),
+				    ColunasFinais = Table.SelectColumns(NomesAmigaveis, {"Matrícula", "Cargo", "Escala", "Turno", "Distância até o Posto", "Data de Admissão"})
+				in
+				    ColunasFinais

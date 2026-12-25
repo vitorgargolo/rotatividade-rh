@@ -1,0 +1,57 @@
+/// Fato de foto mensal: uma linha por pessoa e mês trabalhado.
+table fEfetivoMensal
+
+	column 'Competência'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Competência
+
+	column 'Matrícula'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Matrícula
+
+	column 'Código Posto'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Posto
+
+	column 'Salário'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: Salário
+
+	column 'Horas Previstas'
+		dataType: double
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Horas Previstas
+
+	column 'Situação no Fim do Mês'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Situação no Fim do Mês
+
+	column Ativo
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Ativo
+
+	partition fEfetivoMensal = m
+		mode: import
+		source =
+				let
+				    Fonte = EfetivoTratado,
+				    NomesAmigaveis = Table.RenameColumns(Fonte, {
+				        {"competencia", "Competência"}, {"matricula", "Matrícula"}, {"cod_posto", "Código Posto"}, {"salario", "Salário"},
+				        {"horas_previstas", "Horas Previstas"}, {"situacao_fim_mes", "Situação no Fim do Mês"}, {"ativo", "Ativo"}})
+				in
+				    NomesAmigaveis

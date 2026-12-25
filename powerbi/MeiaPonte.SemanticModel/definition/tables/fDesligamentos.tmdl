@@ -1,0 +1,78 @@
+/// Fato de evento: uma linha por pessoa que saiu.
+table fDesligamentos
+
+	column 'Matrícula'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Matrícula
+
+	column 'Código Posto'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Posto
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data
+
+	column 'Tipo de Desligamento'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Tipo de Desligamento
+
+	column 'Motivo da Saída'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Motivo da Saída
+
+	column 'Dias de Casa'
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Dias de Casa
+
+	column 'Tempo de Casa'
+		dataType: string
+		sortByColumn: 'Ordem Tempo de Casa'
+		summarizeBy: none
+		sourceColumn: Tempo de Casa
+
+	column 'Ordem Tempo de Casa'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Ordem Tempo de Casa
+
+	column Custo
+		dataType: double
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Custo
+
+	partition fDesligamentos = m
+		mode: import
+		source =
+				let
+				    Fonte = FuncionariosTratado,
+				    SoDesligados = Table.SelectRows(Fonte, each [desligamento] <> null),
+				    MotivoPreenchido = Table.ReplaceValue(SoDesligados, null, "Não informado", Replacer.ReplaceValue, {"motivo_saida"}),
+				    DiasDeCasa = Table.AddColumn(MotivoPreenchido, "Dias de Casa", each Duration.Days([desligamento] - [data_admissao]), Int64.Type),
+				    Ordem = Table.AddColumn(DiasDeCasa, "Ordem Tempo de Casa", each
+				        if [Dias de Casa] <= 90 then 1 else if [Dias de Casa] <= 180 then 2 else if [Dias de Casa] <= 365 then 3 else 4, Int64.Type),
+				    Faixa = Table.AddColumn(Ordem, "Tempo de Casa", each {"Até 90 dias", "91 a 180 dias", "181 a 365 dias", "Mais de 1 ano"}{[Ordem Tempo de Casa] - 1}, type text),
+				    // Custo de repor uma pessoa, conforme o cargo
+				    ComCargo = Table.NestedJoin(Faixa, {"cargo"}, CargosTratado, {"cargo"}, "tabela_cargo", JoinKind.LeftOuter),
+				    ComCusto = Table.ExpandTableColumn(ComCargo, "tabela_cargo", {"Custo"}),
+				    NomesAmigaveis = Table.RenameColumns(ComCusto, {
+				        {"matricula", "Matrícula"}, {"cod_posto", "Código Posto"}, {"desligamento", "Data"},
+				        {"tipo_desligamento", "Tipo de Desligamento"}, {"motivo_saida", "Motivo da Saída"}}),
+				    ColunasFinais = Table.SelectColumns(NomesAmigaveis, {"Matrícula", "Código Posto", "Data", "Tipo de Desligamento",
+				        "Motivo da Saída", "Dias de Casa", "Tempo de Casa", "Ordem Tempo de Casa", "Custo"})
+				in
+				    ColunasFinais

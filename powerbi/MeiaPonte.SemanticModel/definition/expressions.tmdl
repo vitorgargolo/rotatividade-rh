@@ -1,0 +1,87 @@
+/// Endereço dos CSVs: a pasta do GitHub ou uma pasta do computador, terminada em barra. Ex.: C:\Projetos\turnover-absenteismo-rh\dados\brutos\
+expression FonteDados = "https://raw.githubusercontent.com/VitorArgolo-BI/turnover-absenteismo-rh/main/dados/brutos/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+/// Lê um CSV no padrão brasileiro (separador ponto e vírgula, UTF-8), promove o cabeçalho e troca vazio por nulo.
+expression fnLerCsv =
+		(arquivo as text) as table =>
+		let
+		    Conteudo = if Text.StartsWith(FonteDados, "http")
+		        then Web.Contents(FonteDados & arquivo)
+		        else File.Contents(FonteDados & arquivo),
+		    Csv = Csv.Document(Conteudo, [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Cabecalho = Table.PromoteHeaders(Csv, [PromoteAllScalars = true]),
+		    SemMarcaUtf8 = Table.TransformColumnNames(Cabecalho, each Text.Replace(_, "#(FEFF)", "")),
+		    VazioNulo = Table.ReplaceValue(SemMarcaUtf8, "", null, Replacer.ReplaceValue, Table.ColumnNames(SemMarcaUtf8))
+		in
+		    VazioNulo
+
+/// Converte texto dd/mm/aaaa em data. Mantém nulo quando não há valor.
+expression fnDataBr =
+		(texto as nullable text) as nullable date =>
+		    if texto = null then null else Date.FromText(texto, [Format = "dd/MM/yyyy", Culture = "pt-BR"])
+
+/// Etapa de apoio: folha mensal com tipos corretos. Usada por fEfetivoMensal e FuncionariosTratado.
+expression EfetivoTratado =
+		let
+		    Fonte = fnLerCsv("efetivo_mensal.csv"),
+		    // A competência "mm/aaaa" vira o último dia do mês
+		    Competencia = Table.TransformColumns(Fonte, {{"competencia", each Date.EndOfMonth(fnDataBr("01/" & _)), type date}}),
+		    TiposNumericos = Table.TransformColumnTypes(Competencia, {{"salario", type number}, {"horas_previstas", type number}}, "pt-BR"),
+		    // Quem está de férias continua no quadro; só o desligado deixa de contar
+		    Ativo = Table.AddColumn(TiposNumericos, "ativo", each if [situacao_fim_mes] = "Desligado" then 0 else 1, Int64.Type)
+		in
+		    Ativo
+
+/// Etapa de apoio: cadastro limpo. O nome não segue para o modelo, porque o painel não precisa identificar pessoas.
+expression FuncionariosTratado =
+		let
+		    Fonte = FuncionariosBruto,
+		    // 1. O sistema exportou alguns cadastros duas vezes
+		    SemDuplicatas = Table.Distinct(Fonte),
+		    // 2. Minimização de dados: nome, sexo e nascimento não são usados no painel
+		    SemDadosPessoais = Table.RemoveColumns(SemDuplicatas, {"nome", "sexo", "data_nascimento"}),
+		    // 3. O mesmo cargo aparecia escrito de jeitos diferentes
+		    CargoPadronizado = Table.TransformColumns(SemDadosPessoais, {{"cargo", each
+		        if _ = "Aux. de Limpeza" then "Auxiliar de Limpeza"
+		        else if _ = "PORTEIRO" then "Porteiro"
+		        else if _ = "Aux. Carga e Descarga" then "Auxiliar de Carga e Descarga"
+		        else _, type text}}),
+		    DatasConvertidas = Table.TransformColumns(CargoPadronizado, {{"data_admissao", fnDataBr, type date}, {"data_desligamento", fnDataBr, type nullable date}}),
+		    DistanciaNumerica = Table.TransformColumnTypes(DatasConvertidas, {{"distancia_km", type number}}, "pt-BR"),
+		    // 4. Desligamento anterior à admissão (7 casos): o ano foi digitado errado.
+		    //    O último mês da pessoa na folha prova o ano certo.
+		    UltimoMes = Table.Group(EfetivoTratado, {"matricula"}, {{"ultima_competencia", each List.Max([competencia]), type date}}),
+		    ComUltimoMes = Table.NestedJoin(DistanciaNumerica, {"matricula"}, UltimoMes, {"matricula"}, "folha", JoinKind.LeftOuter),
+		    Expandido = Table.ExpandTableColumn(ComUltimoMes, "folha", {"ultima_competencia"}),
+		    DataCorrigida = Table.AddColumn(Expandido, "desligamento", each
+		        if [data_desligamento] <> null and [data_desligamento] < [data_admissao]
+		        then #date(Date.Year([ultima_competencia]), Date.Month([data_desligamento]), Date.Day([data_desligamento]))
+		        else [data_desligamento], type nullable date)
+		in
+		    DataCorrigida
+
+/// Leitura de funcionarios.csv, sem tratamento. Fica separada porque o Power Query bloqueia consultas que leem um arquivo e usam outra consulta ao mesmo tempo (Formula.Firewall).
+expression FuncionariosBruto =
+		fnLerCsv("funcionarios.csv")
+
+/// Leitura de ausencias.csv, sem tratamento. Fica separada porque o Power Query bloqueia consultas que leem um arquivo e usam outra consulta ao mesmo tempo (Formula.Firewall).
+expression AusenciasBruto =
+		fnLerCsv("ausencias.csv")
+
+/// Leitura de postos.csv, sem tratamento. Fica separada porque o Power Query bloqueia consultas que leem um arquivo e usam outra consulta ao mesmo tempo (Formula.Firewall).
+expression PostosBruto =
+		fnLerCsv("postos.csv")
+
+/// Leitura de gestores.csv, sem tratamento. Fica separada porque o Power Query bloqueia consultas que leem um arquivo e usam outra consulta ao mesmo tempo (Formula.Firewall).
+expression GestoresBruto =
+		fnLerCsv("gestores.csv")
+
+/// Etapa de apoio: soma os custos de repor uma pessoa em cada cargo.
+expression CargosTratado =
+		let
+		    Fonte = fnLerCsv("cargos.csv"),
+		    ColunasCusto = List.Select(Table.ColumnNames(Fonte), each Text.StartsWith(_, "custo_")),
+		    CustosNumericos = Table.TransformColumnTypes(Fonte, List.Transform(ColunasCusto, each {_, type number}), "pt-BR"),
+		    CustoTotal = Table.AddColumn(CustosNumericos, "Custo", each List.Sum(Record.ToList(Record.SelectFields(_, ColunasCusto))), type number)
+		in
+		    CustoTotal

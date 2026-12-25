@@ -1,0 +1,188 @@
+/// Tabela auxiliar que reúne todas as medidas do relatório.
+table _Medidas
+
+	/// Quantidade de meses no filtro. Serve de divisor do efetivo médio.
+	measure 'Meses no Período' =
+			DISTINCTCOUNT ( dCalendario[Início do Mês] )
+		formatString: 0
+		displayFolder: 1 Turnover
+
+	/// Média do quadro no fim de cada mês. Somar os meses contaria a mesma pessoa várias vezes.
+	measure 'Efetivo Médio' =
+			DIVIDE ( SUM ( fEfetivoMensal[Ativo] ), [Meses no Período] )
+		formatString: #,0.0
+		displayFolder: 1 Turnover
+
+	/// Pessoas que saíram no período, por qualquer motivo.
+	measure Desligamentos =
+			COUNTROWS ( fDesligamentos )
+		formatString: #,0
+		displayFolder: 1 Turnover
+
+	/// Desligamentos divididos pelo efetivo médio do período selecionado.
+	measure 'Turnover %' =
+			DIVIDE ( [Desligamentos], [Efetivo Médio] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Turnover
+
+	/// Turnover dos 12 meses que terminam no mês do eixo. Só aparece quando há 12 meses de dados.
+	measure 'Turnover 12 Meses %' =
+			VAR UltimaData = MAX ( dCalendario[Data] )
+			VAR DozeMeses = DATESINPERIOD ( dCalendario[Data], UltimaData, -12, MONTH )
+			RETURN
+			    IF (
+			        UltimaData >= DATE ( 2024, 12, 31 ),
+			        CALCULATE ( [Turnover %], REMOVEFILTERS ( dCalendario ), DozeMeses )
+			    )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Turnover
+
+	/// Desligamentos do mesmo período do ano anterior. Exige um único ano no filtro.
+	measure 'Desligamentos Ano Anterior' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Desligamentos], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: #,0
+		displayFolder: 2 Comparação
+
+	/// Turnover do mesmo período do ano anterior.
+	measure 'Turnover Ano Anterior %' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Turnover %], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 2 Comparação
+
+	/// Diferença em pontos percentuais sobre o ano anterior.
+	measure 'Turnover Var p.p.' =
+			IF (
+			    NOT ISBLANK ( [Turnover Ano Anterior %] ),
+			    ( [Turnover %] - [Turnover Ano Anterior %] ) * 100
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 2 Comparação
+
+	/// Saídas que a equipe teria se cada cargo rodasse na média da empresa.
+	measure 'Desligamentos Esperados' =
+			SUMX (
+			    CROSSJOIN ( VALUES ( dCalendario[Ano] ), VALUES ( dFuncionarios[Cargo] ) ),
+			    VAR CargoAtual = dFuncionarios[Cargo]
+			    VAR TaxaDoCargo =
+			        CALCULATE (
+			            [Turnover %],
+			            REMOVEFILTERS ( dPostos ),
+			            REMOVEFILTERS ( dFuncionarios ),
+			            dFuncionarios[Cargo] = CargoAtual
+			        )
+			    RETURN
+			        [Efetivo Médio] * TaxaDoCargo
+			)
+		formatString: #,0.0
+		displayFolder: 3 Ajuste por cargo
+
+	/// Observado dividido por esperado. Acima de 1, a equipe perde mais gente do que os cargos explicam.
+	measure 'Índice Ajustado' =
+			DIVIDE ( [Desligamentos], [Desligamentos Esperados] )
+		formatString: 0.00
+		displayFolder: 3 Ajuste por cargo
+
+	/// Índice ajustado do ano anterior, para ver se o resultado se repete.
+	measure 'Índice Ano Anterior' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Índice Ajustado], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: 0.00
+		displayFolder: 3 Ajuste por cargo
+
+	/// Recrutamento, exames, uniforme e EPI, treinamento e cobertura da vaga. Não inclui verbas rescisórias.
+	measure 'Custo de Reposição' =
+			SUM ( fDesligamentos[Custo] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 4 Custo
+
+	/// Custo médio para repor uma pessoa.
+	measure 'Custo por Desligamento' =
+			DIVIDE ( [Custo de Reposição], [Desligamentos] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 4 Custo
+
+	/// Desligamentos dentro do período de experiência.
+	measure 'Saídas até 90 Dias' =
+			CALCULATE ( [Desligamentos], KEEPFILTERS ( fDesligamentos[Dias de Casa] <= 90 ) )
+		formatString: #,0
+		displayFolder: 5 Perfil da saída
+
+	/// Parte dos desligamentos que ocorre em até 90 dias de casa.
+	measure 'Saídas até 90 Dias %' =
+			DIVIDE ( [Saídas até 90 Dias], [Desligamentos] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 5 Perfil da saída
+
+	/// Pedidos de demissão em que a pessoa informou o motivo.
+	measure 'Pedidos com Motivo' =
+			CALCULATE (
+			    [Desligamentos],
+			    KEEPFILTERS ( fDesligamentos[Tipo de Desligamento] = "Pedido de demissão" ),
+			    KEEPFILTERS ( fDesligamentos[Motivo da Saída] <> "Não informado" )
+			)
+		formatString: #,0
+		displayFolder: 5 Perfil da saída
+
+	/// Peso do motivo entre os pedidos de demissão com motivo informado.
+	measure '% dos Pedidos' =
+			DIVIDE (
+			    [Pedidos com Motivo],
+			    CALCULATE ( [Pedidos com Motivo], REMOVEFILTERS ( fDesligamentos[Motivo da Saída] ) )
+			)
+		formatString: 0%
+		displayFolder: 5 Perfil da saída
+
+	/// Horas de falta e atestado.
+	measure 'Horas Ausentes' =
+			SUM ( fAusencias[Horas] )
+		formatString: #,0
+		displayFolder: 6 Absenteísmo
+
+	/// Horas da escala, sem férias.
+	measure 'Horas Previstas' =
+			SUM ( fEfetivoMensal[Horas Previstas] )
+		formatString: #,0
+		displayFolder: 6 Absenteísmo
+
+	/// Horas ausentes divididas pelas horas previstas.
+	measure 'Absenteísmo %' =
+			DIVIDE ( [Horas Ausentes], [Horas Previstas] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Absenteísmo
+
+	/// Absenteísmo do mesmo período do ano anterior.
+	measure 'Absenteísmo Ano Anterior %' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Absenteísmo %], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Absenteísmo
+
+	/// Quantidade de faltas sem justificativa.
+	measure 'Faltas Injustificadas' =
+			CALCULATE ( COUNTROWS ( fAusencias ), KEEPFILTERS ( fAusencias[Tipo de Ausência] = "Falta injustificada" ) )
+		formatString: #,0
+		displayFolder: 6 Absenteísmo
+
+	column Auxiliar
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Auxiliar
+
+	partition _Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Auxiliar = text], {})
+				in
+				    Fonte

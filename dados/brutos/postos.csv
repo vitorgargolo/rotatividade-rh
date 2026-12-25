@@ -1,0 +1,25 @@
+﻿cod_posto;nome_posto;cnpj_cliente;segmento;cidade;cod_gestor;data_inicio_contrato;vagas_contratadas
+P01;Condomínio Parque das Seriemas;31.450.000/0001-17;Condomínio;Goiânia;G01;2016-03-01;21
+P02;Condomínio Alto do Pequizeiro;31.587.911/0001-90;Condomínio;Goiânia;G01;2018-07-02;17
+P03;Faculdade Ipê Branco;31.725.822/0001-63;Educação;Aparecida de Goiânia;G01;2019-02-04;27
+P04;Edifício Lobeira Office;31.863.733/0001-83;Escritório;Goiânia;G01;2017-05-02;18
+P05;CD Jatobá Logística;32.001.644/0001-90;Logística;Aparecida de Goiania;G02;2020-09-01;29
+P06;CD Rota do Tamanduá;32.139.555/0001-05;Logística;Hidrolândia;G02;2025-02-03;31
+P07;Hospital Vereda Clara;32.277.466/0001-25;Saúde;Goiânia;G02;2019-11-04;28
+P08;Indústria Lavras do Cerrado;32.415.377/0001-06;Indústria;Anápolis;G02;2021-04-05;18
+P09;Colégio Bem-te-vi do Lago;32.553.288/0001-18;Educação;Goiânia;G03;2018-01-15;18
+P10;Clínica Riacho Sereno;32.691.199/0001-38;Saúde;Goiânia;G03;2021-08-02;15
+P11;Centro Comercial Vale do Baru;32.829.110/0001-57;Comércio;Trindade;G03;2020-03-02;22
+P12;Edifício Cagaita Business;32.967.021/0001-77;Escritório;Goiânia;G03;2022-06-01;18
+P13;Hospital Colinas do Araçá;33.104.932/0001-33;Saúde;Aparecida de Goiânia;G04;2021-02-01;30
+P14;CD Buritizal;33.242.843/0001-53;Logística;Aparecida de Goiânia;G04;2022-11-01;21
+P15;Centro Comercial Mangabeira;33.380.754/0001-73;Comércio;Aparecida de Goiânia;G04;2021-10-04;22
+P16;Indústria Pedra Canga;33.518.665/0001-40;Indústria;Senador Canedo;G04;2023-03-01;17
+P17;Escola Técnica Murici;33.656.576/0001-60;Educação;Aparecida de Goiânia;G05;2020-02-03;19
+P18;Laboratório Água Limpa;33.794.487/0001-80;Saúde;Goiânia;G05;2019-09-02;13
+P19;Condomínio Morada dos Tucanos;33.932.398/0001-53;Condomínio;Senador Canedo;G05;2022-05-02;17
+P20;Unidade Médica Flor de Caliandra;34.070.309/0001-70;Saúde;Goiânia;G05;2025-03-03;19
+P21;Sede Administrativa Gabiroba;34.208.220/0001-27;Escritório;Goiânia;G06;2017-10-02;19
+P22;CD Trilha do Lobo;34.346.131/0001-47;Logística;Goianira;G06;2021-06-01;17
+P23;Indústria Serra do Angico;34.484.042/0001-67;Indústria;Anápolis;G06;2020-10-05;17
+P24;Centro Comercial Aroeira;34.621.953/0001-99;Comércio;Goiânia;G06;2023-08-01;15

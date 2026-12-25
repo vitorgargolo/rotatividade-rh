@@ -1,0 +1,877 @@
+﻿matricula;nome;sexo;data_nascimento;distancia_km;cargo;cod_posto;escala;turno;data_admissao;data_desligamento;tipo_desligamento;motivo_saida
+01041;Pedro Cunha Costa;M;29/08/1996;5,2;Porteiro;P01;12x36;Noturno;13/03/2017;;;
+01042;  HENRIQUE SILVA BARROS;M;08/03/1985;7,8;Porteiro;P21;12x36;Noturno;02/10/2017;;;
+01043;Bruna Ribeiro Lima;F;07/05/1967;6,7;Aux. de Limpeza;P09;44h semanais;Diurno;15/01/2018;19/02/2024;Pedido de demissão;Outra proposta de emprego
+01044;Júlio Santana Marques;M;04/11/1980;4,7;Porteiro;P04;12x36;Diurno;06/03/2018;;;
+01045;Felipe Oliveira Macedo;M;16/12/1974;10,0;Auxiliar de Limpeza;P04;44h semanais;Diurno;16/05/2018;;;
+01046;Fábio Dias Costa;M;05/06/2000;16,1;Aux. de Limpeza;P02;44h semanais;Diurno;17/08/2018;04/11/2024;Pedido de demissão;Motivo pessoal
+01047;Vanessa Ramos Cardoso;F;24/10/1998;11,2;Recepcionista;P04;44h semanais;Diurno;13/12/2018;;;
+01048;Sônia Gomes Dias;F;03/05/1989;4,0;Auxiliar de Limpeza;P03;44h semanais;Diurno;04/02/2019;;;
+01049;Rosana Soares Ramos;F;23/06/1972;5,5;Auxiliar de Limpeza;P02;44h semanais;Diurno;13/03/2019;;;
+01050;Valdir Ramos Lopes;M;14/07/1975;9,8;Porteiro;P21;12x36;Diurno;26/06/2019;31/03/2025;Pedido de demissão;Relação com a liderança
+01051;Gabriela Silva Martins;F;24/11/1977;8,1;Recepcionista;P21;44h semanais;Diurno;23/08/2019;;;
+01052;Lucimar Alves Barros;F;30/03/1989;7,4;Auxiliar de Limpeza;P03;44h semanais;Diurno;26/08/2019;28/02/2024;Pedido de demissão;Relação com a liderança
+01053;Valéria Martins Pereira;F;20/12/1972;6,8;Recepcionista;P18;44h semanais;Diurno;02/09/2019;;;
+01053;Valéria Martins Pereira;F;20/12/1972;6,8;Recepcionista;P18;44h semanais;Diurno;02/09/2019;;;
+01054;Kelly Xavier Duarte;F;24/04/1989;20,2;Auxiliar de Limpeza;P21;44h semanais;Diurno;23/09/2019;;;
+01055;Marta Miranda Teixeira;F;01/06/1976;7,4;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;04/11/2019;;;
+01056;Silvana Dias Duarte;F;06/10/1985;7,2;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;04/11/2019;19/12/2024;Pedido de demissão;Outra proposta de emprego
+01057;Jair Rocha Miranda;M;10/11/1979;11,0;Recepcionista;P07;44h semanais;Diurno;04/11/2019;20/05/2025;Dispensa sem justa causa;
+01058;Elaine Miranda Vieira;F;25/08/1984;8,1;Recepcionista;P07;44h semanais;Diurno;04/11/2019;;;
+01059;Gabriela Ferreira Moreira;F;08/11/1983;17,5;Aux. de Limpeza;P09;44h semanais;Diurno;13/11/2019;27/01/2025;Dispensa sem justa causa;
+01060;João Silva Campos;M;01/01/1986;6,8;Auxiliar de Limpeza Hospitalar;P18;44h semanais;Diurno;13/11/2019;;;
+01061;Elaine Pinto Melo;F;15/05/1996;23,9;Auxiliar de Limpeza Hospitalar;P07;12x36;Diurno;21/11/2019;15/07/2024;Dispensa sem justa causa;
+01062;Jéssica Miranda Machado;F;09/08/1997;8,8;Recepcionista;P07;44h semanais;Diurno;31/12/2019;;;
+01063;Letícia Duarte Correia;F;21/12/1976;5,3;Auxiliar de Limpeza;P03;44h semanais;Diurno;20/01/2020;;;
+01064;Felipe Dias Carvalho;M;17/06/1985;3,7;Auxiliar de Limpeza;P17;44h semanais;Diurno;03/02/2020;;;
+01065;Cleiton Soares Reis;M;07/06/1991;17,7;Porteiro;P17;12x36;Noturno;03/02/2020;25/06/2024;Dispensa sem justa causa;
+01066;Vera Oliveira Moreira;F;14/08/1982;16,4;Auxiliar de Limpeza;P09;44h semanais;Diurno;06/02/2020;;;
+01067;Felipe Farias Duarte;M;08/03/1981;9,1;Recepcionista;P03;44h semanais;Diurno;17/02/2020;25/09/2025;Pedido de demissão;Escala de trabalho
+01068;Silvana Almeida Pinto;F;03/09/1976;10,4;Copeiro;P07;44h semanais;Diurno;24/02/2020;;;
+01069;Valdir Dias Lima;M;18/10/1997;6,2;Copeiro;P04;44h semanais;Diurno;02/03/2020;;;
+01070;Raquel Silva Machado;F;15/11/1995;18,1;Auxiliar de Limpeza;P11;44h semanais;Diurno;02/03/2020;;;
+01071;Rafael Correia Melo;M;20/10/1992;13,3;Porteiro;P09;12x36;Noturno;05/03/2020;;;
+01072;Jorge Xavier Ramos;M;11/01/1984;11,0;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;16/03/2020;;;
+01073;Ricardo Machado Pereira;M;22/09/1979;9,8;Porteiro;P11;12x36;Diurno;20/04/2020;;;
+01074;Elias Gonçalves Ramos;M;03/12/1975;3,4;Auxiliar de Limpeza;P17;44h semanais;Diurno;29/05/2020;22/10/2025;Dispensa sem justa causa;
+01075;Daniel Ramos Lima;M;12/08/1971;5,7;Jardineiro;P01;44h semanais;Diurno;19/06/2020;;;
+01076;Joana Campos Santana;F;23/08/1974;6,6;Auxiliar de Limpeza;P21;44h semanais;Diurno;26/06/2020;25/11/2025;Dispensa sem justa causa;
+01077;Gabriela Rodrigues Soares;F;05/05/1990;7,8;Auxiliar de Limpeza;P21;44h semanais;Diurno;29/06/2020;20/10/2025;Pedido de demissão;
+01078;Antônio Costa Mendes;M;09/09/1976;13,0;Encarregado de Equipe;P02;44h semanais;Diurno;30/06/2020;;;
+01079;Marcelo Barbosa Borges;M;25/04/2002;5,6;Auxiliar de Limpeza;P11;44h semanais;Diurno;06/07/2020;;;
+01080;Adriana Macedo Ferreira;F;17/03/1991;10,6;Recepcionista;P18;44h semanais;Diurno;14/07/2020;;;
+01081;Jair Silva Castro;M;16/01/1979;12,9;Auxiliar de Limpeza;P09;44h semanais;Diurno;31/08/2020;16/07/2024;Dispensa sem justa causa;
+01082;Eduardo Santos Vieira;M;10/11/1980;29,8;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;01/09/2020;;;
+01083;Rodrigo Dias Reis;M;27/09/1985;6,9;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;01/09/2020;14/02/2024;Dispensa sem justa causa;
+01084;Edson Soares Xavier;M;21/06/2002;5,3;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;01/09/2020;07/08/2025;Pedido de demissão;Salário e benefícios
+01085;Marta Reis Martins;F;15/01/1999;9,4;Auxiliar de Limpeza;P05;44h semanais;Diurno;01/09/2020;;;
+01086;Larissa Xavier Rodrigues;F;09/04/1984;6,1;Porteiro;P05;12x36;Diurno;01/09/2020;;;
+01087;Felipe Gomes Barros;M;24/04/1986;8,3;PORTEIRO;P05;12x36;Diurno;01/09/2020;28/07/2025;Pedido de demissão;Outra proposta de emprego
+01088;Anderson Santana Barbosa;M;10/10/1992;1,8;Auxiliar de Limpeza;P11;44h semanais;Diurno;15/09/2020;;;
+01089;Tatiane Martins Mendes;F;24/06/1988;0,8;Auxiliar de Limpeza;P01;44h semanais;Diurno;25/09/2020;;;
+01090;Edson Dias Martins;M;11/09/2000;20,1;Jardineiro;P02;44h semanais;Diurno;28/09/2020;;;
+01091;Lucas Mendes Rocha;M;03/09/1975;25,6;Auxiliar de Limpeza;P23;44h semanais;Diurno;05/10/2020;;;
+01092;Raquel Santana Martins;F;28/11/1985;19,6;Aux. de Limpeza;P23;44h semanais;Diurno;05/10/2020;24/09/2024;Dispensa sem justa causa;
+01093;Cristiane Ramos Santana;F;04/12/1994;11,6;Auxiliar de Limpeza;P23;44h semanais;Diurno;05/10/2020;;;
+01094;Jonas Barbosa Melo;M;17/03/1975;4,4;Auxiliar de Limpeza;P23;44h semanais;Diurno;05/10/2020;12/06/2024;Pedido de demissão;Salário e benefícios
+01095;César Duarte Santos;M;20/07/1991;2,8;PORTEIRO;P23;12x36;Noturno;05/10/2020;;;
+01096;Felipe Cardoso Nunes;M;03/06/2002;23,8;Porteiro;P23;12x36;Diurno;05/10/2020;04/12/2025;Pedido de demissão;Outra proposta de emprego
+01097;Gilberto Almeida Oliveira;M;22/11/1987;9,9;Porteiro;P11;12x36;Noturno;15/10/2020;26/05/2025;Dispensa sem justa causa;
+01098;Márcio Barbosa Alves;M;07/05/1999;29,2;Auxiliar de Limpeza;P17;44h semanais;Diurno;02/11/2020;06/06/2024;Dispensa sem justa causa;
+01099;Elaine Correia Pinto;F;09/12/1981;8,6;Auxiliar de Limpeza;P11;44h semanais;Diurno;19/11/2020;;;
+01100;Camila Duarte Santos;F;22/02/1970;3,4;Aux. de Limpeza;P01;44h semanais;Diurno;30/11/2020;;;
+01101;Silvana Moreira Campos;F;02/05/1987;3,6;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;15/12/2020;17/01/2025;Pedido de demissão;Salário e benefícios
+01102;Sérgio Marques Pinto;M;26/01/1980;21,4;Auxiliar de Limpeza;P11;44h semanais;Diurno;29/12/2020;;;
+01103;Natália Sousa Lopes;F;17/07/1972;5,2;Recepcionista;P04;44h semanais;Diurno;26/01/2021;;;
+01104;Vanessa Ferreira Carvalho;F;14/05/1971;23,7;Auxiliar de Limpeza;P05;44h semanais;Diurno;29/01/2021;21/02/2025;Dispensa sem justa causa;
+01105;Edna Monteiro Pereira;F;06/07/1982;10,6;Copeiro;P07;44h semanais;Diurno;01/02/2021;21/10/2024;Dispensa sem justa causa;
+01106;Aline Gomes Araújo;F;09/06/1986;7,0;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;01/02/2021;;;
+01107;Kelly Cardoso Santos;F;02/03/1992;6,7;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;01/02/2021;03/02/2025;Dispensa sem justa causa;
+01108;Ivone Freitas Batista;F;11/09/1981;7,2;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;01/02/2021;16/06/2025;Dispensa sem justa causa;
+01109;Sônia Rodrigues Silva;F;21/11/2002;3,5;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;01/02/2021;04/11/2025;Dispensa sem justa causa;
+01110;João Campos Batista;M;29/05/2001;6,7;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;01/02/2021;02/09/2024;Pedido de demissão;Relação com a liderança
+01111;Tiago Vieira Marques;M;24/07/1984;15,9;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;01/02/2021;22/07/2024;Pedido de demissão;Distância ou transporte
+01112;Juliana Dias Pereira;F;17/05/1981;15,0;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;01/02/2021;16/05/2024;Pedido de demissão;Motivo pessoal
+01113;Edna Nascimento Nunes;F;24/01/1982;12,5;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;01/02/2021;;;
+01114;Márcia Ramos Campos;F;25/10/1995;10,4;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;01/02/2021;16/01/2024;Dispensa por justa causa;
+01115;Letícia Moreira Moraes;F;02/04/1978;11,6;Recepcionista;P13;44h semanais;Diurno;01/02/2021;23/12/2024;Dispensa sem justa causa;
+01116;Renata Oliveira Gomes;F;04/10/1978;2,8;Recepcionista;P13;44h semanais;Diurno;01/02/2021;10/09/2024;Pedido de demissão;Salário e benefícios
+01117;Ivan Pereira Moreira;M;27/11/1980;13,6;Encarregado de Equipe;P13;44h semanais;Diurno;01/02/2021;;;
+01118;Márcia Ferreira Martins;F;22/11/1995;9,9;Encarregado de Equipe;P23;44h semanais;Diurno;09/02/2021;14/07/2025;Pedido de demissão;Escala de trabalho
+01119;Francisco Gonçalves Gomes;M;23/12/1979;7,1;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;11/02/2021;09/12/2024;Pedido de demissão;Salário e benefícios
+01120;Ivan Teixeira Correia;M;19/09/1990;16,2;Porteiro;P11;12x36;Noturno;16/02/2021;;;
+01121;Aline Martins Vieira;F;01/05/1998;16,4;Recepcionista;P04;44h semanais;Diurno;23/03/2021;;;
+01122;Antônio Araújo Martins;M;01/07/1978;14,7;Porteiro;P01;12x36;Noturno;24/03/2021;;;
+01123;Camila Miranda Araújo;F;23/01/2003;5,5;Auxiliar de Limpeza;P08;44h semanais;Diurno;05/04/2021;24/03/2025;Dispensa sem justa causa;
+01124;Felipe Freitas Moraes;M;08/09/1991;5,9;Auxiliar de Limpeza;P08;44h semanais;Diurno;05/04/2021;;;
+01125;Vera Melo Batista;F;31/08/1967;1,9;Copeiro;P07;44h semanais;Diurno;19/04/2021;;;
+01126;Elias Soares Teixeira;M;15/01/1983;5,3;Porteiro;P08;12x36;Diurno;20/04/2021;;;
+01127;Vanessa Barros Santana;F;18/07/1995;8,4;Auxiliar de Limpeza;P08;44h semanais;Diurno;30/04/2021;;;
+01128;  GUSTAVO BORGES SILVA;M;22/04/1992;3,2;Auxiliar de Limpeza Hospitalar;P18;12x36;Diurno;03/05/2021;;;
+01129;Cristiane Ramos Mendes;F;08/08/1994;5,5;Auxiliar de Limpeza;P21;44h semanais;Diurno;13/05/2021;07/08/2025;Pedido de demissão;Escala de trabalho
+01130;Elaine Correia Castro;F;31/03/1979;7,5;Porteiro;P01;12x36;Noturno;14/05/2021;;;
+01131;Gilberto Nascimento Monteiro;M;03/04/1964;29,3;Recepcionista;P03;44h semanais;Diurno;14/05/2021;;;
+01132;Daniela Barros Sousa;F;13/01/1984;9,1;Aux. Carga e Descarga;P22;44h semanais;Diurno;01/06/2021;;;
+01133;Gustavo Campos Castro;M;13/02/1997;10,6;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;01/06/2021;;;
+01134;Bruno Reis Rocha;M;06/01/1988;10,0;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;01/06/2021;12/08/2024;Pedido de demissão;Salário e benefícios
+01135;Diego Xavier Oliveira;M;26/02/1990;6,3;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;01/06/2021;;;
+01136;Maurício Gonçalves Ferreira;M;30/08/1968;18,3;Auxiliar de Limpeza;P22;44h semanais;Diurno;01/06/2021;;;
+01137;Larissa Gomes Silva;F;03/08/1992;9,5;Auxiliar de Limpeza;P22;44h semanais;Diurno;01/06/2021;03/11/2025;Pedido de demissão;
+01138;Jonas Reis Melo;M;26/12/1981;1,4;Porteiro;P22;12x36;Noturno;01/06/2021;;;
+01139;Jéssica Carvalho Oliveira;F;31/03/1975;1,5;Porteiro;P02;12x36;Diurno;15/06/2021;;;
+01140;Francisco Nunes Rodrigues;M;24/05/1980;8,7;Auxiliar de Carga e Descarga;P08;44h semanais;Diurno;21/06/2021;;;
+01141;Priscila Sousa Lopes;F;27/08/1982;11,0;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;23/07/2021;12/09/2024;Pedido de demissão;Outra proposta de emprego
+01142;Luiz Rocha Duarte;M;20/06/1983;38,3;Porteiro;P09;12x36;Diurno;26/07/2021;;;
+01143;Natália Borges Almeida;F;17/08/1972;17,9;Recepcionista;P18;44h semanais;Diurno;26/07/2021;;;
+01144;Eliane Rodrigues Sousa;F;31/07/1986;11,9;Auxiliar de Limpeza;P04;44h semanais;Diurno;02/08/2021;05/12/2024;Pedido de demissão;
+01145;Larissa Campos Freitas;F;06/02/1991;15,6;Auxiliar de Limpeza Hospitalar;P10;12x36;Noturno;02/08/2021;;;
+01146;Rodrigo Miranda Moreira;M;22/07/1992;17,1;Auxiliar de Limpeza Hospitalar;P10;12x36;Diurno;02/08/2021;;;
+01147;Edna Vieira Monteiro;F;11/08/2002;36,5;Recepcionista;P10;44h semanais;Diurno;02/08/2021;;;
+01148;Jéssica Santana Macedo;F;16/03/1992;4,6;Recepcionista;P10;44h semanais;Diurno;02/08/2021;;;
+01149;Luciano Costa Barbosa;M;21/09/1988;10,2;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;09/08/2021;24/02/2025;Pedido de demissão;Outra proposta de emprego
+01150;Jair Rodrigues Nascimento;M;09/01/2000;13,6;Auxiliar de Carga e Descarga;P08;44h semanais;Diurno;10/08/2021;24/02/2025;Dispensa sem justa causa;
+01151;  JÉSSICA CASTRO FREITAS;F;13/07/1990;9,2;Copeiro;P10;44h semanais;Diurno;12/08/2021;01/02/2024;Pedido de demissão;Motivo pessoal
+01152;Carla Alves Castro;F;16/10/1983;6,8;Recepcionista;P10;44h semanais;Diurno;19/08/2021;;;
+01153;Fernanda Macedo Rodrigues;F;06/03/2000;3,5;Porteiro;P11;12x36;Noturno;23/08/2021;;;
+01154;Eduardo Silva Santos;M;09/04/1984;9,0;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;23/08/2021;;;
+01155;Teresa Gonçalves Reis;F;09/10/1980;16,0;Auxiliar de Limpeza Hospitalar;P10;44h semanais;Diurno;29/09/2021;;;
+01156;Alex Campos Duarte;M;01/04/1993;7,9;Porteiro;P02;12x36;Diurno;04/10/2021;;;
+01157;Camila Lima Mendes;F;28/10/1984;13,6;Auxiliar de Limpeza;P15;44h semanais;Diurno;04/10/2021;;;
+01158;Marta Machado Rodrigues;F;15/02/1991;3,6;Auxiliar de Limpeza;P15;44h semanais;Diurno;04/10/2021;;;
+01159;Francisco Almeida Correia;M;30/01/1994;25,4;Auxiliar de Limpeza;P15;44h semanais;Diurno;04/10/2021;04/11/2024;Pedido de demissão;
+01160;Camila Carvalho Araújo;F;12/06/1979;23,7;Auxiliar de Limpeza;P15;44h semanais;Diurno;04/10/2021;;;
+01161;Eliane Freitas Monteiro;F;17/08/1995;8,9;Auxiliar de Limpeza;P15;44h semanais;Diurno;04/10/2021;08/09/2025;Dispensa sem justa causa;
+01162;Edson Teixeira Soares;M;10/12/1991;6,9;PORTEIRO;P15;12x36;Noturno;04/10/2021;;;
+01163;Diego Silva Moraes;M;08/10/1976;12,4;PORTEIRO;P15;12x36;Diurno;04/10/2021;;;
+01164;Jaqueline Rodrigues Vieira;F;06/04/1977;13,5;Porteiro;P15;12x36;Diurno;04/10/2021;18/11/2024;Pedido de demissão;Salário e benefícios
+01165;Ricardo Reis Batista;M;03/03/1988;4,7;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;05/10/2021;28/10/2024;Pedido de demissão;Outra proposta de emprego
+01166;Edson Nunes Miranda;M;11/02/1970;13,9;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;08/10/2021;;;
+01167;Maria Nunes Soares;F;30/11/1990;13,2;Auxiliar de Limpeza Hospitalar;P18;44h semanais;Diurno;14/10/2021;25/11/2024;Dispensa sem justa causa;
+01168;Joana Dias Ribeiro;F;15/08/1976;1,7;Aux. de Limpeza;P15;44h semanais;Diurno;21/10/2021;;;
+01169;Natália Batista Barbosa;F;05/10/1997;2,2;Auxiliar de Limpeza;P04;44h semanais;Diurno;29/10/2021;30/06/2025;Dispensa sem justa causa;
+01170;Igor Moraes Ramos;M;18/04/1988;3,9;Porteiro;P02;12x36;Noturno;02/12/2021;;;
+01171;Bruno Gonçalves Araújo;M;19/05/1993;3,7;Recepcionista;P21;44h semanais;Diurno;14/12/2021;;;
+01172;Renata Melo Mendes;F;29/09/1973;7,4;Auxiliar de Limpeza;P03;44h semanais;Diurno;27/12/2021;23/04/2024;Pedido de demissão;Outra proposta de emprego
+01173;Lucas Teixeira Barros;M;09/09/1990;13,0;Porteiro;P05;12x36;Noturno;28/12/2021;;;
+01174;Adriano Batista Monteiro;M;23/04/1993;12,3;Porteiro;P02;12x36;Noturno;04/01/2022;05/05/2025;Dispensa sem justa causa;
+01175;Natália Duarte Cunha;F;26/10/2003;21,2;Auxiliar de Limpeza;P15;44h semanais;Diurno;06/01/2022;28/02/2024;Pedido de demissão;Salário e benefícios
+01176;Ana Mendes Sousa;F;30/11/1983;8,7;Auxiliar de Limpeza;P21;44h semanais;Diurno;06/01/2022;;;
+01177;Tiago Ribeiro Macedo;M;16/03/1993;18,1;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;13/01/2022;11/12/2025;Dispensa sem justa causa;
+01178;Vinícius Cardoso Monteiro;M;28/01/1987;4,0;Auxiliar de Limpeza Hospitalar;P10;12x36;Noturno;18/01/2022;11/03/2024;Pedido de demissão;Outra proposta de emprego
+01179;Maria Rocha Duarte;F;29/09/2002;5,3;Aux. de Limpeza;P11;44h semanais;Diurno;18/01/2022;26/09/2024;Pedido de demissão;
+01180;Marta Silva Sousa;F;01/02/1978;5,0;Recepcionista;P13;44h semanais;Diurno;28/02/2022;;;
+01181;Bruno Ferreira Macedo;M;31/01/2000;24,1;Auxiliar de Limpeza;P01;44h semanais;Diurno;04/03/2022;17/06/2024;Dispensa por justa causa;
+01182;Mateus Macedo Almeida;M;31/01/1985;10,0;Porteiro;P09;12x36;Noturno;15/03/2022;;;
+01183;Renato Reis Moraes;M;15/04/1997;13,9;Auxiliar de Limpeza;P23;44h semanais;Diurno;16/03/2022;;;
+01183;Renato Reis Moraes;M;15/04/1997;13,9;Auxiliar de Limpeza;P23;44h semanais;Diurno;16/03/2022;;;
+01184;Carlos Xavier Araújo;M;16/11/1980;18,7;Porteiro;P02;12x36;Noturno;24/03/2022;;;
+01185;Luiz Ramos Carvalho;M;09/01/1975;3,6;PORTEIRO;P04;12x36;Noturno;04/04/2022;;;
+01186;Carla Cardoso Borges;F;30/06/1997;15,6;Auxiliar de Limpeza;P04;44h semanais;Diurno;13/04/2022;;;
+01187;Raquel Borges Xavier;F;27/05/1968;6,9;Auxiliar de Limpeza;P03;44h semanais;Diurno;19/04/2022;;;
+01188;Gustavo Campos Cunha;M;07/03/1990;2,0;Porteiro;P08;12x36;Noturno;19/04/2022;09/05/2025;Pedido de demissão;Relação com a liderança
+01189;Valdir Silva Barbosa;M;10/10/1985;8,8;Auxiliar de Limpeza;P19;44h semanais;Diurno;02/05/2022;;;
+01190;Fernanda Alves Vieira;F;15/07/1982;12,6;Auxiliar de Limpeza;P19;44h semanais;Diurno;02/05/2022;29/01/2024;Dispensa por justa causa;
+01191;Luiz Dias Sousa;M;25/01/1994;2,6;Auxiliar de Limpeza;P19;44h semanais;Diurno;02/05/2022;;;
+01192;Luana Vieira Ramos;F;29/11/1972;8,7;Auxiliar de Limpeza;P19;44h semanais;Diurno;02/05/2022;28/07/2025;Pedido de demissão;
+01193;Márcio Alves Teixeira;M;02/11/1973;6,5;Auxiliar de Limpeza;P19;44h semanais;Diurno;02/05/2022;;;
+01194;Mateus Rodrigues Rocha;M;03/05/1979;6,5;Porteiro;P19;12x36;Noturno;02/05/2022;;;
+01195;Daniel Monteiro Lima;M;19/10/1987;10,3;Porteiro;P19;12x36;Noturno;02/05/2022;;;
+01196;Renato Barros Macedo;M;20/06/1986;7,1;Porteiro;P19;12x36;Diurno;02/05/2022;;;
+01197;César Oliveira Teixeira;M;22/12/1987;18,7;Jardineiro;P19;44h semanais;Diurno;02/05/2022;;;
+01198;Paulo Borges Xavier;M;07/06/1988;10,6;Jardineiro;P19;44h semanais;Diurno;02/05/2022;;;
+01199;Márcio Correia Rodrigues;M;14/01/1983;6,5;Jardineiro;P19;44h semanais;Diurno;02/05/2022;24/05/2024;Pedido de demissão;Escala de trabalho
+01200;Márcio Silva Miranda;M;12/01/1995;7,7;Auxiliar de Limpeza;P03;44h semanais;Diurno;03/05/2022;27/01/2025;Pedido de demissão;Escala de trabalho
+01201;Letícia Machado Barros;F;18/04/1989;12,4;Auxiliar de Limpeza Hospitalar;P18;12x36;Diurno;05/05/2022;;;
+01202;Valéria Lima Marques;F;12/10/1980;5,6;Auxiliar de Limpeza;P08;44h semanais;Diurno;09/05/2022;06/11/2024;Dispensa sem justa causa;
+01203;Tatiane Costa Teixeira;F;21/09/1976;7,0;Auxiliar de Limpeza;P11;44h semanais;Diurno;13/05/2022;;;
+01204;Ricardo Moraes Freitas;M;12/09/1983;10,5;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;16/05/2022;;;
+01205;  FERNANDA NUNES ROCHA;F;04/10/2002;5,8;Porteiro;P15;12x36;Noturno;16/05/2022;29/04/2024;Pedido de demissão;Escala de trabalho
+01206;Bruno Macedo Campos;M;12/01/1983;16,9;Auxiliar de Carga e Descarga;P08;44h semanais;Diurno;18/05/2022;18/11/2024;Pedido de demissão;Distância ou transporte
+01207;Lucimar Duarte Teixeira;F;17/06/1983;10,8;Auxiliar de Limpeza;P11;44h semanais;Diurno;23/05/2022;;;
+01208;Renata Ramos Castro;F;25/12/1989;5,0;Recepcionista;P18;44h semanais;Diurno;23/05/2022;;;
+01209;Sandra Almeida Martins;F;13/03/2004;7,3;Recepcionista;P10;44h semanais;Diurno;25/05/2022;;;
+01210;Carla Santana Soares;F;18/03/2004;7,3;Auxiliar de Limpeza Hospitalar;P07;12x36;Diurno;30/05/2022;;;
+01211;Bruno Correia Pereira;M;20/03/2004;12,1;Auxiliar de Limpeza;P12;44h semanais;Diurno;01/06/2022;06/08/2025;Dispensa sem justa causa;
+01212;Luana Barbosa Reis;F;21/05/1979;15,2;Auxiliar de Limpeza;P12;44h semanais;Diurno;01/06/2022;;;
+01213;Márcia Ferreira Vieira;F;28/02/1984;4,2;Auxiliar de Limpeza;P12;44h semanais;Diurno;01/06/2022;;;
+01214;Jéssica Carvalho Gomes;F;06/06/1989;17,2;Recepcionista;P12;44h semanais;Diurno;01/06/2022;;;
+01215;Jorge Moreira Lima;M;23/08/1985;4,6;Recepcionista;P12;44h semanais;Diurno;01/06/2022;;;
+01216;Jorge Vieira Ramos;M;27/01/1986;25,4;Porteiro;P12;12x36;Noturno;01/06/2022;;;
+01217;Márcio Moraes Dias;M;13/05/1997;15,1;Porteiro;P12;12x36;Diurno;01/06/2022;09/06/2025;Dispensa sem justa causa;
+01218;Luana Nascimento Machado;F;20/03/2004;28,1;Copeiro;P12;44h semanais;Diurno;01/06/2022;01/02/2024;Dispensa sem justa causa;
+01219;Teresa Macedo Barros;F;17/02/1993;27,2;Copeiro;P12;44h semanais;Diurno;01/06/2022;16/09/2024;Dispensa sem justa causa;
+01220;Flávia Nunes Moreira;F;11/09/1988;8,9;Auxiliar de Limpeza Hospitalar;P18;12x36;Noturno;10/06/2022;07/10/2024;Dispensa por justa causa;
+01221;Rafael Costa Moraes;M;14/11/1981;9,4;Porteiro;P02;12x36;Noturno;13/06/2022;;;
+01222;Jaqueline Santana Borges;F;22/02/1981;12,4;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;13/06/2022;;;
+01223;Jair Araújo Pereira;M;27/09/1987;8,5;Porteiro;P11;12x36;Diurno;13/06/2022;;;
+01224;Marcos Campos Lopes;M;16/01/1977;20,5;Auxiliar de Limpeza;P08;44h semanais;Diurno;16/06/2022;21/08/2025;Pedido de demissão;Distância ou transporte
+01225;Lucimar Soares Martins;F;16/06/1962;4,8;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;16/06/2022;09/07/2024;Pedido de demissão;Outra proposta de emprego
+01226;Adriana Castro Moraes;F;14/10/1982;23,7;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;23/06/2022;;;
+01227;Cleiton Almeida Costa;M;20/04/1989;12,6;PORTEIRO;P23;12x36;Noturno;24/06/2022;26/03/2025;Pedido de demissão;Salário e benefícios
+01228;Carlos Santana Correia;M;21/03/1980;7,3;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;27/06/2022;05/07/2024;Pedido de demissão;Distância ou transporte
+01229;Marcos Correia Oliveira;M;20/11/2000;1,5;Porteiro;P12;12x36;Diurno;27/06/2022;;;
+01230;Alan Pereira Pinto;M;04/07/1993;16,9;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;29/06/2022;14/08/2024;Pedido de demissão;Distância ou transporte
+01231;  MARIA FERREIRA MACEDO;F;06/01/1978;2,6;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;30/06/2022;;;
+01232;Gilberto Miranda Teixeira;M;20/07/1975;4,6;Encarregado de Equipe;P15;44h semanais;Diurno;30/06/2022;06/02/2025;Dispensa sem justa causa;
+01233;  MÁRCIO ROCHA MIRANDA;M;27/09/1990;20,7;Porteiro;P01;12x36;Noturno;04/07/2022;14/05/2024;Pedido de demissão;Outra proposta de emprego
+01234;Marcos Lopes Farias;M;04/07/1962;30,5;Auxiliar de Limpeza;P21;44h semanais;Diurno;04/07/2022;16/09/2025;Pedido de demissão;Salário e benefícios
+01235;Jonas Nunes Ribeiro;M;02/12/1979;3,2;Jardineiro;P23;44h semanais;Diurno;07/07/2022;;;
+01236;Kelly Cardoso Nunes;F;11/02/1982;4,8;Auxiliar de Limpeza;P15;44h semanais;Diurno;15/07/2022;;;
+01237;Cleiton Alves Vieira;M;12/09/1973;6,3;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;18/07/2022;16/06/2025;Pedido de demissão;Outra proposta de emprego
+01238;Carlos Ferreira Costa;M;25/02/1999;17,2;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;18/07/2022;26/02/2024;Pedido de demissão;Relação com a liderança
+01239;Neide Barros Pinto;F;06/04/1986;15,9;Auxiliar de Limpeza;P09;44h semanais;Diurno;25/07/2022;;;
+01240;Marta Ramos Soares;F;18/07/1985;10,5;Auxiliar de Limpeza;P11;44h semanais;Diurno;01/08/2022;;;
+01241;Fábio Cardoso Monteiro;M;15/01/1995;26,6;Porteiro;P19;12x36;Diurno;01/08/2022;;;
+01242;  IGOR LIMA ALMEIDA;M;10/11/1992;16,5;Porteiro;P21;12x36;Diurno;01/08/2022;;;
+01243;Fernanda Soares Carvalho;F;21/01/1997;10,8;Auxiliar de Limpeza;P12;44h semanais;Diurno;11/08/2022;;;
+01244;Tatiane Rocha Cunha;F;30/11/2000;17,3;Auxiliar de Limpeza;P01;44h semanais;Diurno;15/08/2022;28/11/2024;Dispensa sem justa causa;
+01245;Eliane Sousa Mendes;F;11/01/1984;1,9;Auxiliar de Limpeza;P12;44h semanais;Diurno;15/08/2022;24/03/2025;Dispensa por justa causa;
+01246;Valdir Rodrigues Barbosa;M;09/08/1980;7,7;Jardineiro;P02;44h semanais;Diurno;16/08/2022;;;
+01247;Daniela Barbosa Gonçalves;F;31/12/1986;10,0;Auxiliar de Limpeza;P09;44h semanais;Diurno;16/08/2022;;;
+01248;Jaqueline Ribeiro Melo;F;18/08/1962;4,9;Auxiliar de Limpeza Hospitalar;P07;12x36;Diurno;18/08/2022;;;
+01249;Raquel Costa Duarte;F;15/02/1991;4,3;Auxiliar de Limpeza;P21;44h semanais;Diurno;24/08/2022;;;
+01250;Carlos Machado Mendes;M;01/11/1983;9,3;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;29/08/2022;;;
+01251;Sônia Vieira Pereira;F;07/05/1994;9,5;Encarregado de Equipe;P17;44h semanais;Diurno;29/08/2022;;;
+01252;Bruno Carvalho Pinto;M;10/10/1976;9,2;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;01/09/2022;;;
+01253;Gisele Moreira Machado;F;21/06/2004;5,1;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;02/09/2022;;;
+01254;Jaqueline Rodrigues Gomes;F;09/03/1983;5,5;Auxiliar de Limpeza;P03;44h semanais;Diurno;06/09/2022;;;
+01255;Sandra Teixeira Pereira;F;29/06/2002;8,4;Auxiliar de Limpeza;P05;44h semanais;Diurno;07/09/2022;;;
+01256;Jorge Correia Cunha;M;05/12/1983;7,8;Porteiro;P04;12x36;Noturno;12/09/2022;26/06/2024;Pedido de demissão;Outra proposta de emprego
+01257;Gabriela Carvalho Dias;F;08/08/2000;3,3;Auxiliar de Limpeza;P15;44h semanais;Diurno;12/09/2022;;;
+01258;Larissa Rocha Machado;F;11/06/1984;23,5;Auxiliar de Limpeza Hospitalar;P07;12x36;Diurno;13/09/2022;;;
+01259;Larissa Lima Rocha;F;03/04/1974;6,2;Auxiliar de Limpeza;P08;44h semanais;Diurno;03/10/2022;;;
+01260;Silvana Campos Farias;F;21/08/1994;6,3;Auxiliar de Limpeza;P17;44h semanais;Diurno;03/10/2022;;;
+01261;Carla Batista Barros;F;31/10/1988;8,8;Auxiliar de Limpeza Hospitalar;P07;12x36;Diurno;10/10/2022;29/01/2024;Dispensa sem justa causa;
+01262;Adriano Costa Barbosa;M;14/01/2002;6,1;Auxiliar de Carga e Descarga;P08;44h semanais;Diurno;10/10/2022;;;
+01263;Gilberto Carvalho Ferreira;M;15/09/1987;5,5;PORTEIRO;P05;12x36;Noturno;11/10/2022;;;
+01264;Joana Costa Martins;F;27/11/1987;3,4;Recepcionista;P10;44h semanais;Diurno;11/10/2022;;;
+01265;Daniel Barros Rocha;M;07/09/1965;7,4;Porteiro;P19;12x36;Noturno;11/10/2022;;;
+01266;Tiago Marques Xavier;M;31/07/2004;8,4;Auxiliar de Limpeza Hospitalar;P18;12x36;Noturno;12/10/2022;;;
+01267;Valéria Duarte Lopes;F;24/11/2003;1,1;Copeiro;P09;44h semanais;Diurno;24/10/2022;;;
+01268;Renata Moreira Oliveira;F;12/07/2002;7,0;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;24/10/2022;;;
+01269;Regina Reis Moreira;F;13/06/2003;25,0;Auxiliar de Limpeza;P11;44h semanais;Diurno;28/10/2022;;;
+01270;Letícia Moraes Rodrigues;F;01/11/1962;7,1;Auxiliar de Limpeza;P03;44h semanais;Diurno;01/11/2022;;;
+01271;Diego Reis Duarte;M;11/07/1983;21,4;Auxiliar de Limpeza;P05;44h semanais;Diurno;01/11/2022;;;
+01272;Daniel Duarte Melo;M;22/04/1975;19,5;Aux. Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;19/07/2024;Pedido de demissão;Distância ou transporte
+01273;Luciano Correia Teixeira;M;06/08/1997;20,6;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;25/03/2025;Dispensa sem justa causa;
+01274;Francisco Santos Melo;M;19/09/1994;14,0;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;13/11/2025;Pedido de demissão;Outra proposta de emprego
+01275;  RICARDO REIS ARAÚJO;M;24/06/1978;4,1;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;19/03/2024;Dispensa por justa causa;
+01276;Adriano Borges Moraes;M;19/09/1987;1,2;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;22/01/2024;Pedido de demissão;Relação com a liderança
+01277;Mateus Gomes Santos;M;18/07/1988;22,0;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;03/06/2024;Pedido de demissão;
+01278;Jair Borges Freitas;M;18/09/1989;11,8;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;;;
+01279;Alan Gonçalves Rocha;M;18/07/1985;5,8;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;;;
+01280;Lucas Mendes Santos;M;30/07/1985;5,6;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/11/2022;19/05/2025;Pedido de demissão;Relação com a liderança
+01281;Patrícia Araújo Pereira;F;06/06/1995;8,5;Auxiliar de Limpeza;P14;44h semanais;Diurno;01/11/2022;24/03/2025;Pedido de demissão;Motivo pessoal
+01282;Elaine Farias Duarte;F;01/11/1976;6,5;Auxiliar de Limpeza;P14;44h semanais;Diurno;01/11/2022;13/03/2025;Pedido de demissão;
+01283;  TIAGO REIS CORREIA;M;01/01/1991;12,9;Porteiro;P14;12x36;Noturno;01/11/2022;;;
+01284;Ivone Moraes Alves;F;10/09/1995;5,1;Porteiro;P14;12x36;Noturno;01/11/2022;;;
+01285;Davi Barbosa Teixeira;M;28/11/1996;17,9;Porteiro;P14;12x36;Diurno;01/11/2022;;;
+01286;Flávia Gomes Mendes;F;26/05/1995;5,3;Auxiliar de Limpeza Hospitalar;P18;44h semanais;Diurno;10/11/2022;;;
+01287;Regina Sousa Cardoso;F;20/08/2002;13,3;Recepcionista;P03;44h semanais;Diurno;14/11/2022;;;
+01288;Eduardo Borges Macedo;M;06/07/1997;6,0;Auxiliar de Limpeza;P03;44h semanais;Diurno;15/11/2022;;;
+01289;Júlio Gomes Barros;M;22/08/1989;6,7;Encarregado de Equipe;P03;44h semanais;Diurno;24/11/2022;;;
+01290;Priscila Macedo Dias;F;23/02/1981;9,1;Recepcionista;P12;44h semanais;Diurno;05/12/2022;;;
+01291;Jonas Monteiro Dias;M;10/05/1996;22,1;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;05/12/2022;27/01/2025;Pedido de demissão;Distância ou transporte
+01292;Renato Carvalho Marques;M;18/04/1978;9,0;PORTEIRO;P08;12x36;Noturno;07/12/2022;;;
+01293;Alex Vieira Correia;M;09/08/1995;12,3;Auxiliar de Limpeza;P23;44h semanais;Diurno;08/12/2022;;;
+01294;Beatriz Duarte Santos;F;15/03/1985;8,4;Aux. de Limpeza;P02;44h semanais;Diurno;13/12/2022;;;
+01295;Elaine Mendes Gonçalves;F;29/10/1979;9,6;Auxiliar de Limpeza Hospitalar;P18;44h semanais;Diurno;13/12/2022;22/04/2025;Pedido de demissão;Outra proposta de emprego
+01296;  JULIANA SANTOS ARAÚJO;F;22/10/1985;10,7;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;19/12/2022;24/09/2024;Pedido de demissão;Salário e benefícios
+01297;Gisele Gonçalves Rocha;F;06/09/1988;16,1;Auxiliar de Limpeza;P15;44h semanais;Diurno;20/12/2022;28/11/2024;Pedido de demissão;Relação com a liderança
+01298;Natália Barbosa Alves;F;29/03/1988;8,0;Auxiliar de Limpeza Hospitalar;P10;12x36;Noturno;26/12/2022;;;
+01299;  FELIPE MOREIRA BARROS;M;14/04/2000;10,9;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;26/12/2022;02/01/2024;Pedido de demissão;
+01300;Jorge Cunha Teixeira;M;21/02/1996;17,2;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;29/12/2022;01/12/2025;Pedido de demissão;Distância ou transporte
+01301;André Macedo Xavier;M;01/10/1986;37,1;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;29/12/2022;;;
+01302;Henrique Marques Barros;M;06/12/1965;5,6;Porteiro;P12;12x36;Noturno;02/01/2023;;;
+01303;Jorge Melo Pinto;M;26/07/1983;6,2;Porteiro;P17;12x36;Diurno;10/01/2023;;;
+01304;Jair Carvalho Nunes;M;23/08/1972;5,1;Porteiro;P01;12x36;Noturno;24/01/2023;;;
+01305;Gilberto Oliveira Rodrigues;M;19/04/1982;4,9;PORTEIRO;P08;12x36;Diurno;24/01/2023;;;
+01306;Márcia Barros Lima;F;02/10/2002;8,9;Auxiliar de Limpeza;P17;44h semanais;Diurno;26/01/2023;;;
+01307;Larissa Borges Teixeira;F;09/02/1998;14,6;Auxiliar de Limpeza;P14;44h semanais;Diurno;31/01/2023;;;
+01308;  ANTÔNIO CASTRO FERREIRA;M;14/11/1975;24,5;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;01/02/2023;11/11/2025;Dispensa sem justa causa;
+01309;Carlos Carvalho Sousa;M;15/03/1991;19,3;Porteiro;P01;12x36;Diurno;02/02/2023;30/07/2024;Pedido de demissão;Motivo pessoal
+01310;Tatiane Vieira Freitas;F;28/04/1986;29,0;Auxiliar de Limpeza;P03;44h semanais;Diurno;06/02/2023;;;
+01311;Edna Alves Barros;F;16/02/1963;16,6;Auxiliar de Limpeza;P09;44h semanais;Diurno;06/02/2023;03/09/2025;Pedido de demissão;Distância ou transporte
+01312;Gustavo Carvalho Oliveira;M;27/09/1986;4,3;Porteiro;P02;12x36;Diurno;13/02/2023;;;
+01313;Sérgio Moreira Borges;M;25/10/1968;1,7;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;13/02/2023;;;
+01314;Gustavo Ferreira Oliveira;M;20/08/1996;6,0;Auxiliar de Limpeza;P11;44h semanais;Diurno;20/02/2023;;;
+01315;Regina Machado Sousa;F;27/05/1998;8,1;Auxiliar de Limpeza;P17;44h semanais;Diurno;20/02/2023;;;
+01316;Davi Correia Lima;M;29/04/2003;14,1;Porteiro;P04;12x36;Diurno;24/02/2023;;;
+01317;Letícia Cunha Macedo;F;29/03/1996;16,7;Auxiliar de Limpeza;P15;44h semanais;Diurno;24/02/2023;13/05/2024;Pedido de demissão;Outra proposta de emprego
+01318;Maria Ribeiro Lopes;F;31/01/1988;21,3;Auxiliar de Limpeza;P12;44h semanais;Diurno;01/03/2023;;;
+01319;Elias Oliveira Batista;M;01/01/1977;10,3;Auxiliar de Limpeza;P16;44h semanais;Diurno;01/03/2023;04/08/2025;Pedido de demissão;Distância ou transporte
+01320;Carla Sousa Almeida;F;26/09/1983;21,4;Auxiliar de Limpeza;P16;44h semanais;Diurno;01/03/2023;;;
+01321;Amanda Cunha Campos;F;28/03/1980;19,8;Auxiliar de Limpeza;P16;44h semanais;Diurno;01/03/2023;05/05/2025;Pedido de demissão;Distância ou transporte
+01322;Maurício Macedo Freitas;M;04/09/2001;5,5;Auxiliar de Limpeza;P16;44h semanais;Diurno;01/03/2023;;;
+01323;Mateus Gomes Lima;M;20/01/1975;7,6;Auxiliar de Limpeza;P16;44h semanais;Diurno;01/03/2023;;;
+01324;Flávia Pinto Melo;F;03/05/1996;2,3;Auxiliar de Limpeza;P16;44h semanais;Diurno;01/03/2023;;;
+01325;Daniel Reis Nunes;M;15/03/1970;5,4;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;01/03/2023;;;
+01326;Cleiton Moreira Pereira;M;19/09/2001;15,1;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;01/03/2023;25/07/2024;Pedido de demissão;
+01327;Maurício Monteiro Oliveira;M;23/09/1982;15,3;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;01/03/2023;24/06/2024;Pedido de demissão;Relação com a liderança
+01328;Raquel Pinto Santos;F;18/12/2004;13,0;Porteiro;P16;12x36;Noturno;01/03/2023;19/02/2024;Pedido de demissão;Escala de trabalho
+01329;Rodrigo Borges Correia;M;24/07/1996;11,6;PORTEIRO;P16;12x36;Noturno;01/03/2023;29/01/2024;Pedido de demissão;Salário e benefícios
+01330;Jonas Correia Duarte;M;18/10/1979;10,5;Porteiro;P16;12x36;Diurno;01/03/2023;17/11/2025;Pedido de demissão;Outra proposta de emprego
+01331;Ricardo Araújo Freitas;M;19/12/2004;2,0;Jardineiro;P11;44h semanais;Diurno;02/03/2023;;;
+01332;Natália Ribeiro Xavier;F;22/04/1976;18,9;Recepcionista;P12;44h semanais;Diurno;03/03/2023;;;
+01333;Carla Alves Carvalho;F;31/10/1995;26,6;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;06/03/2023;15/07/2024;Pedido de demissão;Outra proposta de emprego
+01334;Kelly Carvalho Macedo;F;23/12/2004;11,3;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;06/03/2023;;;
+01335;Douglas Ferreira Borges;M;23/09/1984;12,4;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;08/03/2023;29/05/2024;Dispensa sem justa causa;
+01336;Vanessa Costa Monteiro;F;30/08/1990;4,6;Auxiliar de Limpeza;P09;44h semanais;Diurno;10/03/2023;;;
+01337;Jorge Almeida Moraes;M;24/03/1986;14,4;Auxiliar de Limpeza;P09;44h semanais;Diurno;16/03/2023;;;
+01338;Júlio Barbosa Xavier;M;26/11/2003;18,3;Porteiro;P01;12x36;Diurno;20/03/2023;;;
+01339;Renato Vieira Soares;M;29/07/1997;4,1;Auxiliar de Limpeza;P04;44h semanais;Diurno;20/03/2023;;;
+01340;Camila Pereira Macedo;F;06/01/2005;13,4;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;20/03/2023;11/03/2024;Pedido de demissão;Outra proposta de emprego
+01341;Bruno Almeida Gonçalves;M;29/02/1984;14,5;Copeiro;P04;44h semanais;Diurno;30/03/2023;;;
+01342;Valéria Soares Moraes;F;18/11/1977;10,4;PORTEIRO;P03;12x36;Noturno;03/04/2023;04/06/2025;Pedido de demissão;Outra proposta de emprego
+01343;Jorge Barros Rocha;M;25/04/1997;11,5;Recepcionista;P21;44h semanais;Diurno;03/04/2023;;;
+01344;Renato Costa Ribeiro;M;28/05/1994;5,1;Auxiliar de Limpeza;P23;44h semanais;Diurno;03/04/2023;;;
+01345;Aline Freitas Mendes;F;09/11/1977;9,7;Copeiro;P04;44h semanais;Diurno;04/04/2023;13/03/2024;Pedido de demissão;Salário e benefícios
+01346;Natália Lima Rodrigues;F;05/04/1991;14,4;Copeiro;P09;44h semanais;Diurno;04/04/2023;;;
+01347;Neide Teixeira Ferreira;F;18/05/1989;11,0;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;06/04/2023;;;
+01348;Cristiane Cardoso Barros;F;12/06/1986;12,1;Auxiliar de Limpeza;P21;44h semanais;Diurno;07/04/2023;02/09/2025;Pedido de demissão;Distância ou transporte
+01349;Jaqueline Ramos Barbosa;F;12/11/1969;8,3;Auxiliar de Limpeza;P04;44h semanais;Diurno;10/04/2023;;;
+01350;Pedro Almeida Rocha;M;02/09/1993;4,8;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;14/04/2023;23/04/2024;Pedido de demissão;Distância ou transporte
+01351;Elias Macedo Mendes;M;29/07/1981;16,4;Auxiliar de Limpeza;P01;44h semanais;Diurno;17/04/2023;31/05/2024;Pedido de demissão;Outra proposta de emprego
+01352;Amanda Almeida Farias;F;24/06/1992;5,9;Copeiro;P13;44h semanais;Diurno;19/04/2023;21/03/2025;Dispensa por justa causa;
+01353;Alex Pereira Martins;M;09/02/1997;13,2;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;25/04/2023;;;
+01354;Flávia Vieira Mendes;F;01/04/1966;9,8;Auxiliar de Limpeza;P17;44h semanais;Diurno;01/05/2023;;;
+01355;Adriano Correia Rodrigues;M;07/05/1984;6,7;Auxiliar de Limpeza;P02;44h semanais;Diurno;02/05/2023;15/01/2024;Pedido de demissão;Escala de trabalho
+01356;Jair Pereira Mendes;M;19/02/1978;9,6;Porteiro;P02;12x36;Diurno;04/05/2023;;;
+01357;Gilberto Costa Carvalho;M;26/04/1990;8,7;Auxiliar de Limpeza;P15;44h semanais;Diurno;08/05/2023;16/09/2025;Dispensa sem justa causa;
+01358;Natália Nunes Pinto;F;28/12/1978;7,9;Auxiliar de Limpeza;P11;44h semanais;Diurno;10/05/2023;;;
+01359;Francisco Gonçalves Rodrigues;M;10/07/1980;2,0;Auxiliar de Limpeza;P17;44h semanais;Diurno;11/05/2023;;;
+01360;Gilberto Silva Barbosa;M;05/11/1987;25,8;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;16/05/2023;25/04/2024;Pedido de demissão;Relação com a liderança
+01361;Amanda Moraes Miranda;F;25/07/1989;17,0;Copeiro;P13;44h semanais;Diurno;18/05/2023;18/01/2024;Pedido de demissão;Distância ou transporte
+01362;Jorge Ferreira Costa;M;03/02/1993;21,7;Encarregado de Equipe;P05;44h semanais;Diurno;22/05/2023;;;
+01363;Flávia Dias Soares;F;26/10/1998;10,7;Auxiliar de Limpeza;P12;44h semanais;Diurno;22/05/2023;;;
+01364;  JORGE OLIVEIRA SANTOS;M;24/01/1987;5,1;Auxiliar de Limpeza;P03;44h semanais;Diurno;26/05/2023;;;
+01365;Silvana Borges Nunes;F;15/10/1975;3,5;Recepcionista;P03;44h semanais;Diurno;29/05/2023;05/07/2024;Pedido de demissão;Distância ou transporte
+01366;Carlos Vieira Xavier;M;02/11/1995;6,3;Porteiro;P11;12x36;Noturno;29/05/2023;;;
+01367;Jaqueline Ramos Soares;F;15/07/1991;7,7;Aux. de Limpeza;P16;44h semanais;Diurno;02/06/2023;;;
+01368;Edson Batista Cardoso;M;07/11/1991;7,6;Porteiro;P03;12x36;Noturno;05/06/2023;;;
+01369;Gisele Farias Melo;F;01/02/1994;15,3;Recepcionista;P09;44h semanais;Diurno;07/06/2023;22/01/2024;Pedido de demissão;Relação com a liderança
+01370;  GISELE CORREIA OLIVEIRA;F;25/10/2000;11,6;Auxiliar de Limpeza Hospitalar;P18;12x36;Noturno;12/06/2023;03/06/2025;Pedido de demissão;Outra proposta de emprego
+01371;Jaqueline Araújo Martins;F;06/02/1983;21,0;Aux. de Limpeza;P21;44h semanais;Diurno;12/06/2023;12/05/2025;Dispensa sem justa causa;
+01372;Douglas Mendes Macedo;M;07/11/1985;3,0;Porteiro;P19;12x36;Noturno;15/06/2023;02/01/2024;Pedido de demissão;Relação com a liderança
+01373;Adriano Oliveira Mendes;M;31/03/1991;4,2;Auxiliar de Limpeza;P02;44h semanais;Diurno;19/06/2023;;;
+01374;Alex Reis Mendes;M;24/07/1990;20,9;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;20/06/2023;24/11/2025;Pedido de demissão;Relação com a liderança
+01375;Adriano Duarte Soares;M;09/07/1992;9,7;Porteiro;P21;12x36;Noturno;20/06/2023;;;
+01376;Teresa Nunes Silva;F;18/05/1971;16,2;Auxiliar de Limpeza;P08;44h semanais;Diurno;23/06/2023;;;
+01377;Valdir Moreira Gomes;M;11/10/1990;22,8;Porteiro;P19;12x36;Diurno;26/06/2023;;;
+01378;Tatiane Almeida Ramos;F;24/06/1992;11,9;Auxiliar de Limpeza;P23;44h semanais;Diurno;26/06/2023;29/02/2024;Pedido de demissão;Salário e benefícios
+01379;Jaqueline Ramos Vieira;F;10/10/1984;8,4;Recepcionista;P13;44h semanais;Diurno;07/07/2023;;;
+01380;Beatriz Gomes Santos;F;28/01/1979;8,9;Auxiliar de Limpeza;P03;44h semanais;Diurno;13/07/2023;;;
+01381;Paulo Freitas Santana;M;25/08/1998;3,4;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;14/07/2023;;;
+01382;Gisele Ramos Mendes;F;20/05/1983;1,3;Auxiliar de Limpeza;P03;44h semanais;Diurno;17/07/2023;07/05/2025;Pedido de demissão;Escala de trabalho
+01383;Daniela Farias Nascimento;F;11/05/1997;11,1;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;19/07/2023;19/05/2025;Pedido de demissão;Salário e benefícios
+01384;Francisco Rodrigues Batista;M;26/02/1988;19,3;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;20/07/2023;31/01/2024;Dispensa sem justa causa;
+01385;Vera Macedo Sousa;F;10/03/1984;18,4;Auxiliar de Limpeza;P03;44h semanais;Diurno;24/07/2023;16/02/2024;Dispensa sem justa causa;
+01386;Rosana Macedo Farias;F;05/12/1995;15,2;Recepcionista;P07;44h semanais;Diurno;25/07/2023;;;
+01387;Ana Barbosa Costa;F;20/11/1989;13,6;Auxiliar de Limpeza;P23;44h semanais;Diurno;25/07/2023;;;
+01388;Flávia Castro Melo;F;11/07/1994;6,2;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;28/07/2023;;;
+01389;Júlio Correia Ribeiro;M;19/09/2001;8,3;Auxiliar de Limpeza;P08;44h semanais;Diurno;31/07/2023;;;
+01390;Ana Batista Monteiro;F;17/02/1971;19,9;Auxiliar de Limpeza;P09;44h semanais;Diurno;31/07/2023;;;
+01391;Leandro Nascimento Barbosa;M;30/05/2000;6,9;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;31/07/2023;19/08/2024;Dispensa sem justa causa;
+01392;Rafael Melo Teixeira;M;26/08/1988;13,1;PORTEIRO;P19;12x36;Diurno;31/07/2023;;;
+01393;Jéssica Campos Ferreira;F;20/07/1973;13,9;Auxiliar de Limpeza;P24;44h semanais;Diurno;01/08/2023;;;
+01394;Kelly Dias Martins;F;19/08/1979;16,7;Aux. de Limpeza;P24;44h semanais;Diurno;01/08/2023;24/06/2024;Pedido de demissão;Outra proposta de emprego
+01395;  PRISCILA FARIAS BARBOSA;F;17/03/1991;6,2;Auxiliar de Limpeza;P24;44h semanais;Diurno;01/08/2023;13/02/2024;Dispensa sem justa causa;
+01396;Daniela Moreira Freitas;F;06/12/1993;10,9;Aux. de Limpeza;P24;44h semanais;Diurno;01/08/2023;28/05/2024;Dispensa sem justa causa;
+01397;Francisco Vieira Duarte;M;06/01/1982;4,7;Auxiliar de Limpeza;P24;44h semanais;Diurno;01/08/2023;;;
+01398;Márcia Ferreira Monteiro;F;25/04/1983;10,8;Auxiliar de Limpeza;P24;44h semanais;Diurno;01/08/2023;;;
+01399;Edna Silva Alves;F;05/11/1995;5,1;Auxiliar de Limpeza;P24;44h semanais;Diurno;01/08/2023;29/04/2024;Pedido de demissão;Distância ou transporte
+01400;Bruna Araújo Miranda;F;15/11/1987;12,4;Auxiliar de Limpeza;P24;44h semanais;Diurno;01/08/2023;25/11/2024;Pedido de demissão;
+01401;Neide Rodrigues Macedo;F;10/01/2000;7,4;Auxiliar de Limpeza;P24;44h semanais;Diurno;01/08/2023;;;
+01402;Marta Sousa Carvalho;F;29/07/1977;6,2;Auxiliar de Limpeza;P24;44h semanais;Diurno;01/08/2023;;;
+01403;Jéssica Monteiro Moreira;F;13/03/1996;9,7;Porteiro;P24;12x36;Noturno;01/08/2023;25/06/2025;Dispensa sem justa causa;
+01404;André Soares Oliveira;M;07/10/1983;15,6;Porteiro;P24;12x36;Noturno;01/08/2023;;;
+01405;Ivone Gonçalves Correia;F;14/12/1977;11,2;Porteiro;P24;12x36;Diurno;01/08/2023;;;
+01406;Tiago Araújo Sousa;M;27/04/1979;11,7;Porteiro;P24;12x36;Diurno;01/08/2023;;;
+01407;Tiago Santana Melo;M;13/09/1982;14,3;Recepcionista;P24;44h semanais;Diurno;01/08/2023;;;
+01408;Lucimar Moreira Monteiro;F;12/02/1978;4,3;Porteiro;P01;12x36;Noturno;03/08/2023;;;
+01409;Lucas Cardoso Marques;M;13/07/1996;12,3;Auxiliar de Limpeza;P17;44h semanais;Diurno;07/08/2023;;;
+01410;Priscila Costa Gonçalves;F;28/07/1993;5,7;Copeiro;P21;44h semanais;Diurno;07/08/2023;;;
+01411;Débora Cardoso Moraes;F;28/05/2004;12,4;Auxiliar de Limpeza;P03;44h semanais;Diurno;11/08/2023;;;
+01412;Márcia Pinto Cunha;F;02/01/1991;23,6;Aux. de Limpeza;P03;44h semanais;Diurno;14/08/2023;29/01/2024;Dispensa sem justa causa;
+01413;Gabriela Farias Gomes;F;16/10/1984;5,4;Auxiliar de Limpeza;P16;44h semanais;Diurno;15/08/2023;;;
+01414;Fabiana Nascimento Ribeiro;F;07/02/1995;13,1;Auxiliar de Limpeza;P01;44h semanais;Diurno;17/08/2023;12/08/2024;Pedido de demissão;Salário e benefícios
+01415;Jonas Santos Ramos;M;05/06/2005;12,5;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;17/08/2023;;;
+01416;Eduardo Soares Cunha;M;02/05/1973;5,4;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;21/08/2023;;;
+01417;Jéssica Moraes Oliveira;F;04/04/1991;9,2;Aux. de Limpeza;P23;44h semanais;Diurno;21/08/2023;24/01/2024;Pedido de demissão;Distância ou transporte
+01418;Gilberto Araújo Correia;M;23/06/2005;8,7;Auxiliar de Limpeza;P01;44h semanais;Diurno;04/09/2023;;;
+01419;Sandra Ramos Araújo;F;22/07/1983;18,6;Copeiro;P21;44h semanais;Diurno;08/09/2023;07/03/2024;Dispensa por justa causa;
+01420;Luiz Ramos Lima;M;04/08/1977;13,4;Auxiliar de Limpeza;P11;44h semanais;Diurno;11/09/2023;06/10/2025;Pedido de demissão;Distância ou transporte
+01421;Rosana Moreira Santana;F;22/04/1983;3,1;Recepcionista;P04;44h semanais;Diurno;14/09/2023;;;
+01422;Anderson Martins Gomes;M;19/06/1976;14,7;Porteiro;P01;12x36;Diurno;15/09/2023;;;
+01423;Silvana Rodrigues Borges;F;23/04/1983;10,0;Copeiro;P21;44h semanais;Diurno;18/09/2023;;;
+01424;Fabiana Gonçalves Macedo;F;25/02/1984;7,6;Aux. de Limpeza;P02;44h semanais;Diurno;20/09/2023;;;
+01425;Patrícia Teixeira Batista;F;13/01/1985;28,8;Recepcionista;P17;44h semanais;Diurno;20/09/2023;28/11/2024;Pedido de demissão;
+01426;Cristiane Alves Farias;F;11/03/1994;25,6;Auxiliar de Limpeza Hospitalar;P10;44h semanais;Diurno;25/09/2023;;;
+01427;Marta Santana Batista;F;09/08/1990;14,9;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;25/09/2023;28/03/2024;Pedido de demissão;Relação com a liderança
+01428;Vera Ferreira Almeida;F;14/08/2003;6,7;Auxiliar de Limpeza;P17;44h semanais;Diurno;25/09/2023;;;
+01429;Ricardo Correia Lopes;M;07/01/1972;9,5;Jardineiro;P03;44h semanais;Diurno;28/09/2023;;;
+01430;  BRUNA GOMES LIMA;F;24/02/1987;3,9;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;29/09/2023;02/04/2024;Dispensa sem justa causa;
+01431;Joana Barros Machado;F;13/08/1971;6,9;Porteiro;P01;12x36;Diurno;02/10/2023;;;
+01432;Beatriz Reis Moraes;F;27/11/1978;8,3;Auxiliar de Limpeza;P12;44h semanais;Diurno;02/10/2023;08/02/2024;Pedido de demissão;Distância ou transporte
+01433;Cleiton Moraes Campos;M;23/11/1992;7,7;Aux. de Limpeza;P15;44h semanais;Diurno;09/10/2023;;;
+01434;Natália Macedo Mendes;F;10/12/1986;12,0;Auxiliar de Limpeza;P16;44h semanais;Diurno;10/10/2023;20/02/2025;Pedido de demissão;Motivo pessoal
+01435;Diego Santos Reis;M;03/08/1987;17,6;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;12/10/2023;;;
+01436;Jaqueline Pereira Monteiro;F;29/09/1974;14,1;Copeiro;P13;44h semanais;Diurno;13/10/2023;04/03/2024;Pedido de demissão;Relação com a liderança
+01437;Juliana Rodrigues Barbosa;F;14/04/1986;7,2;Auxiliar de Limpeza;P04;44h semanais;Diurno;16/10/2023;;;
+01438;Adriano Marques Araújo;M;09/03/1984;3,6;Aux. de Limpeza;P16;44h semanais;Diurno;17/10/2023;10/01/2024;Pedido de demissão;
+01439;Lucas Farias Borges;M;23/08/1981;23,4;Auxiliar de Limpeza;P19;44h semanais;Diurno;17/10/2023;09/01/2024;Dispensa por justa causa;
+01440;Cristiane Barbosa Correia;F;27/09/1992;6,8;Auxiliar de Limpeza;P17;44h semanais;Diurno;19/10/2023;24/01/2024;Pedido de demissão;Outra proposta de emprego
+01441;Renata Moreira Barbosa;F;30/05/1990;5,8;Auxiliar de Limpeza Hospitalar;P10;12x36;Diurno;20/10/2023;;;
+01442;  ALINE CARDOSO MARQUES;F;21/12/1986;12,3;Recepcionista;P17;44h semanais;Diurno;20/10/2023;;;
+01443;Rafael Moreira Lima;M;15/11/1968;17,8;Encarregado de Equipe;P14;44h semanais;Diurno;23/10/2023;07/05/2025;Pedido de demissão;Outra proposta de emprego
+01444;Valéria Machado Barros;F;26/03/2002;9,3;Auxiliar de Limpeza;P15;44h semanais;Diurno;24/10/2023;;;
+01445;Gilberto Barbosa Xavier;M;15/09/1989;30,1;Auxiliar de Limpeza;P11;44h semanais;Diurno;26/10/2023;;;
+01446;Daniela Almeida Marques;F;11/08/1995;22,5;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;27/10/2023;22/01/2024;Pedido de demissão;Distância ou transporte
+01447;Beatriz Mendes Melo;F;06/09/1992;10,1;Copeiro;P09;44h semanais;Diurno;30/10/2023;;;
+01448;César Pinto Soares;M;03/07/1992;13,7;Porteiro;P03;12x36;Diurno;31/10/2023;;;
+01449;  VANESSA SOUSA FREITAS;F;08/03/1972;17,1;Encarregado de Equipe;P01;44h semanais;Diurno;01/11/2023;;;
+01450;Jorge Silva Ribeiro;M;23/09/1985;15,7;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;01/11/2023;;;
+01451;Renato Soares Nunes;M;21/11/1998;13,4;Jardineiro;P01;44h semanais;Diurno;03/11/2023;27/01/2025;Pedido de demissão;Distância ou transporte
+01452;José Barbosa Marques;M;28/10/1999;10,4;Aux. Carga e Descarga;P08;44h semanais;Diurno;10/11/2023;24/07/2025;Pedido de demissão;Motivo pessoal
+01453;Kelly Duarte Cardoso;F;25/01/1994;9,8;Auxiliar de Limpeza Hospitalar;P10;44h semanais;Diurno;10/11/2023;27/06/2024;Pedido de demissão;
+01454;Carla Duarte Ferreira;F;20/07/1970;5,8;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;13/11/2023;10/12/2024;Pedido de demissão;Motivo pessoal
+01455;  CÉSAR NUNES NASCIMENTO;M;11/04/1990;10,8;Porteiro;P23;12x36;Diurno;15/11/2023;;;
+01456;Elias Rocha Carvalho;M;28/01/1995;4,4;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;20/11/2023;22/07/2024;Pedido de demissão;Salário e benefícios
+01457;Vanessa Soares Almeida;F;07/01/1986;5,5;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;20/11/2023;18/11/2024;Pedido de demissão;Salário e benefícios
+01458;Leandro Xavier Santana;M;20/11/1994;9,6;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;21/11/2023;01/02/2024;Pedido de demissão;Distância ou transporte
+01459;Davi Miranda Freitas;M;11/12/1985;4,0;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;23/11/2023;;;
+01460;Natália Farias Nunes;F;14/04/1982;5,9;Auxiliar de Limpeza;P01;44h semanais;Diurno;30/11/2023;01/03/2024;Pedido de demissão;Distância ou transporte
+01461;Maria Lopes Almeida;F;21/02/1988;17,8;Auxiliar de Limpeza;P03;44h semanais;Diurno;30/11/2023;15/04/2024;Pedido de demissão;Motivo pessoal
+01462;Ivone Moreira Melo;F;03/02/1993;6,4;Auxiliar de Limpeza Hospitalar;P10;44h semanais;Diurno;30/11/2023;;;
+01463;Marta Marques Duarte;F;29/09/1981;3,7;Auxiliar de Limpeza;P15;44h semanais;Diurno;30/11/2023;01/07/2024;Pedido de demissão;Distância ou transporte
+01464;Felipe Campos Barbosa;M;15/04/1977;4,8;Auxiliar de Limpeza;P17;44h semanais;Diurno;04/12/2023;08/03/2024;Dispensa sem justa causa;
+01465;Flávia Costa Miranda;F;28/03/1985;7,8;Porteiro;P17;12x36;Diurno;04/12/2023;;;
+01466;César Gonçalves Monteiro;M;05/12/1984;3,9;Auxiliar de Limpeza;P09;44h semanais;Diurno;06/12/2023;;;
+01467;Renata Martins Santos;F;01/09/1997;9,1;Aux. de Limpeza;P15;44h semanais;Diurno;07/12/2023;;;
+01468;Jair Correia Gonçalves;M;09/09/1976;6,4;PORTEIRO;P03;12x36;Diurno;11/12/2023;18/10/2024;Dispensa sem justa causa;
+01469;Kelly Soares Marques;F;09/01/1978;24,1;Encarregado de Equipe;P07;44h semanais;Diurno;12/12/2023;;;
+01470;Eliane Santos Marques;F;14/10/1989;13,9;Auxiliar de Limpeza;P08;44h semanais;Diurno;12/12/2023;;;
+01471;  HENRIQUE CAMPOS CARDOSO;M;16/02/1992;6,3;PORTEIRO;P22;12x36;Noturno;15/12/2023;18/11/2024;Pedido de demissão;Escala de trabalho
+01472;Jair Miranda Soares;M;26/02/1990;14,2;Porteiro;P22;12x36;Diurno;15/12/2023;22/03/2024;Pedido de demissão;Salário e benefícios
+01473;Edna Gomes Melo;F;19/06/1983;13,5;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;18/12/2023;15/05/2024;Pedido de demissão;Salário e benefícios
+01474;Pedro Borges Gomes;M;16/03/1986;17,1;Porteiro;P17;12x36;Noturno;18/12/2023;02/05/2024;Pedido de demissão;
+01475;Vanessa Almeida Martins;F;12/10/1990;7,0;Encarregado de Equipe;P11;44h semanais;Diurno;25/12/2023;;;
+01476;Bruna Teixeira Miranda;F;02/05/1999;7,5;Auxiliar de Limpeza;P23;44h semanais;Diurno;25/12/2023;;;
+01477;Antônio Cardoso Ramos;M;29/07/1996;11,7;Porteiro;P15;12x36;Noturno;26/12/2023;11/06/2024;Pedido de demissão;Outra proposta de emprego
+01478;Felipe Pinto Vieira;M;24/03/2002;7,0;Encarregado de Equipe;P22;44h semanais;Diurno;27/12/2023;;;
+01479;Davi Pereira Mendes;M;30/05/1972;4,8;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;15/01/2024;24/06/2024;Dispensa sem justa causa;
+01479;Davi Pereira Mendes;M;30/05/1972;4,8;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;15/01/2024;24/06/2024;Dispensa sem justa causa;
+01480;Francisco Macedo Araújo;M;17/05/1996;3,3;Auxiliar de Limpeza;P16;44h semanais;Diurno;17/01/2024;15/10/2024;Pedido de demissão;Escala de trabalho
+01481;Igor Reis Santana;M;28/02/2005;16,0;Auxiliar de Limpeza;P02;44h semanais;Diurno;22/01/2024;29/01/2024;Pedido de demissão;Salário e benefícios
+01482;Joana Moreira Santos;F;15/03/1998;8,1;Auxiliar de Limpeza;P19;44h semanais;Diurno;22/01/2024;;;
+01483;  GUSTAVO MONTEIRO MARQUES;M;25/04/1987;2,9;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;24/01/2024;;;
+01484;Rafael Pereira Gomes;M;12/08/1991;8,1;PORTEIRO;P19;12x36;Noturno;24/01/2024;31/07/2024;Pedido de demissão;Outra proposta de emprego
+01485;Eduardo Nunes Ramos;M;18/11/2005;2,0;Recepcionista;P09;44h semanais;Diurno;30/01/2024;;;
+01486;Anderson Araújo Barros;M;20/03/2001;9,8;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/02/2024;27/02/2024;Dispensa sem justa causa;
+01487;Flávia Araújo Cardoso;F;14/05/1984;20,8;Auxiliar de Limpeza;P03;44h semanais;Diurno;05/02/2024;31/07/2024;Pedido de demissão;Distância ou transporte
+01488;Gustavo Barbosa Batista;M;13/09/1970;19,8;Auxiliar de Limpeza Hospitalar;P07;12x36;Diurno;05/02/2024;20/03/2024;Término do contrato de experiência;
+01489;Letícia Borges Machado;F;09/02/1998;2,6;Copeiro;P13;44h semanais;Diurno;05/02/2024;16/08/2024;Dispensa por justa causa;
+01490;Aline Gomes Ramos;F;06/06/1977;9,4;Auxiliar de Limpeza;P19;44h semanais;Diurno;08/02/2024;01/09/2025;Pedido de demissão;Escala de trabalho
+01491;Carla Moreira Lopes;F;19/06/1976;8,2;Copeiro;P12;44h semanais;Diurno;12/02/2024;;;
+01492;Adriana Teixeira Santana;F;25/11/1995;8,8;Auxiliar de Limpeza;P17;44h semanais;Diurno;12/02/2024;06/12/2024;Pedido de demissão;Relação com a liderança
+01493;  GABRIELA BARROS VIEIRA;F;25/02/1994;15,1;Auxiliar de Limpeza;P23;44h semanais;Diurno;12/02/2024;;;
+01494;Rosana Ferreira Oliveira;F;02/12/2005;12,8;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;13/02/2024;13/03/2025;Pedido de demissão;Outra proposta de emprego
+01495;Luana Xavier Duarte;F;03/01/1991;12,4;Copeiro;P10;44h semanais;Diurno;14/02/2024;01/10/2025;Dispensa sem justa causa;
+01495;Luana Xavier Duarte;F;03/01/1991;12,4;Copeiro;P10;44h semanais;Diurno;14/02/2024;01/10/2025;Dispensa sem justa causa;
+01496;Diego Ribeiro Monteiro;M;01/08/1995;6,0;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;19/02/2024;28/05/2024;Pedido de demissão;Distância ou transporte
+01497;Cristiane Castro Lima;F;06/08/1982;13,7;Auxiliar de Limpeza;P02;44h semanais;Diurno;20/02/2024;19/05/2024;Término do contrato de experiência;
+01498;Vinícius Duarte Costa;M;09/05/1986;25,8;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;20/02/2024;17/06/2024;Pedido de demissão;Distância ou transporte
+01499;Maria Cardoso Nunes;F;01/07/1978;14,8;Porteiro;P16;12x36;Noturno;20/02/2024;13/09/2024;Pedido de demissão;Outra proposta de emprego
+01500;  ALEX FERREIRA BARROS;M;05/05/1991;10,2;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;22/02/2024;;;
+01501;Flávia Sousa Nunes;F;14/04/1992;8,6;Auxiliar de Limpeza;P12;44h semanais;Diurno;23/02/2024;;;
+01502;Adriano Gonçalves Santana;M;19/03/1980;9,4;Auxiliar de Limpeza;P03;44h semanais;Diurno;28/02/2024;06/05/2024;Pedido de demissão;Motivo pessoal
+01503;Jaqueline Silva Nunes;F;07/08/2004;5,3;Auxiliar de Limpeza;P09;44h semanais;Diurno;04/03/2024;;;
+01504;Tatiane Ramos Gomes;F;22/12/2005;28,0;Auxiliar de Limpeza;P15;44h semanais;Diurno;04/03/2024;05/07/2024;Dispensa sem justa causa;
+01505;Lucas Pinto Araújo;M;06/06/1985;13,6;Auxiliar de Limpeza;P24;44h semanais;Diurno;04/03/2024;;;
+01506;Camila Gomes Duarte;F;02/03/1997;6,2;Auxiliar de Limpeza;P01;44h semanais;Diurno;07/03/2024;;;
+01507;Priscila Machado Lima;F;03/05/1974;7,8;Auxiliar de Limpeza;P23;44h semanais;Diurno;07/03/2024;;;
+01508;Marcos Mendes Soares;M;09/08/1993;8,7;Porteiro;P16;12x36;Noturno;11/03/2024;;;
+01509;Ricardo Carvalho Silva;M;15/09/1983;12,1;Aux. Carga e Descarga;P14;44h semanais;Diurno;15/03/2024;;;
+01510;Priscila Marques Cardoso;F;29/09/1995;7,1;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;18/03/2024;;;
+01511;Renata Cunha Martins;F;26/11/1995;17,1;Auxiliar de Limpeza;P03;44h semanais;Diurno;19/03/2024;24/06/2024;Pedido de demissão;Distância ou transporte
+01512;Francisco Teixeira Monteiro;M;30/07/1985;17,7;Copeiro;P21;44h semanais;Diurno;21/03/2024;27/08/2025;Pedido de demissão;Escala de trabalho
+01513;Jorge Martins Correia;M;03/04/1988;3,5;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;25/03/2024;08/05/2024;Término do contrato de experiência;
+01514;Ivone Xavier Marques;F;02/08/1975;22,1;Auxiliar de Limpeza;P17;44h semanais;Diurno;26/03/2024;19/08/2024;Dispensa sem justa causa;
+01515;Fernanda Castro Farias;F;16/12/1984;17,0;Copeiro;P13;44h semanais;Diurno;27/03/2024;01/11/2024;Pedido de demissão;Salário e benefícios
+01516;Edna Rodrigues Freitas;F;08/06/1982;3,7;Copeiro;P04;44h semanais;Diurno;01/04/2024;;;
+01517;Maria Santana Gomes;F;26/07/1983;11,3;Auxiliar de Limpeza Hospitalar;P10;12x36;Noturno;01/04/2024;;;
+01518;Daniel Machado Carvalho;M;19/01/2006;20,8;Porteiro;P22;12x36;Diurno;01/04/2024;22/04/2024;Dispensa sem justa causa;
+01519;Marcos Oliveira Rocha;M;08/07/2003;13,5;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;02/04/2024;;;
+01520;Teresa Oliveira Nunes;F;31/12/1992;2,6;Auxiliar de Limpeza Hospitalar;P07;12x36;Diurno;08/04/2024;;;
+01521;João Alves Farias;M;26/04/1990;17,9;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;08/04/2024;23/04/2024;Pedido de demissão;Salário e benefícios
+01522;Larissa Melo Teixeira;F;24/06/1982;16,4;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;19/04/2024;22/07/2024;Dispensa por justa causa;
+01523;Elaine Marques Campos;F;08/07/1995;12,4;Auxiliar de Limpeza;P03;44h semanais;Diurno;23/04/2024;19/06/2024;Pedido de demissão;Motivo pessoal
+01524;Kelly Santana Ribeiro;F;06/09/1987;4,3;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;29/04/2024;27/07/2024;Término do contrato de experiência;
+01525;Fábio Duarte Soares;M;01/05/1981;4,0;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;30/04/2024;08/07/2024;Dispensa sem justa causa;
+01526;Bruno Nunes Mendes;M;02/08/1978;4,8;Porteiro;P22;12x36;Diurno;08/05/2024;;;
+01527;Joana Cunha Sousa;F;13/09/1990;4,0;Auxiliar de Limpeza;P03;44h semanais;Diurno;10/05/2024;;;
+01528;Davi Sousa Castro;M;28/12/1978;15,7;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;13/05/2024;02/12/2024;Dispensa sem justa causa;
+01529;Igor Araújo Oliveira;M;18/01/1981;13,5;Porteiro;P15;12x36;Noturno;14/05/2024;08/07/2024;Dispensa sem justa causa;
+01530;Letícia Lopes Moraes;F;29/05/1975;20,5;Auxiliar de Limpeza;P24;44h semanais;Diurno;15/05/2024;16/12/2024;Pedido de demissão;Outra proposta de emprego
+01531;Vinícius Martins Melo;M;11/01/1987;3,9;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;20/05/2024;01/07/2024;Dispensa por justa causa;
+01532;Gustavo Soares Borges;M;07/12/1982;10,9;Porteiro;P17;12x36;Noturno;20/05/2024;;;
+01533;Ana Carvalho Reis;F;13/01/1990;8,6;Auxiliar de Limpeza;P03;44h semanais;Diurno;22/05/2024;;;
+01534;Gabriela Barros Rodrigues;F;17/02/1978;5,2;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;22/05/2024;27/06/2024;Pedido de demissão;Distância ou transporte
+01535;Juliana Lopes Soares;F;21/03/1979;9,1;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;23/05/2024;24/06/2024;Pedido de demissão;Escala de trabalho
+01536;Cristiane Dias Gomes;F;03/02/1980;6,2;Auxiliar de Limpeza;P02;44h semanais;Diurno;27/05/2024;;;
+01537;Daniel Macedo Duarte;M;23/02/1988;33,9;Porteiro;P01;12x36;Noturno;31/05/2024;;;
+01538;Jair Silva Santana;M;17/02/1989;4,8;Jardineiro;P19;44h semanais;Diurno;04/06/2024;;;
+01539;Kelly Xavier Cunha;F;25/03/2006;1,8;Auxiliar de Limpeza;P15;44h semanais;Diurno;05/06/2024;25/07/2025;Pedido de demissão;Distância ou transporte
+01540;Leandro Lima Freitas;M;27/03/2006;5,4;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;07/06/2024;21/07/2024;Término do contrato de experiência;
+01541;  FLÁVIA ALVES SOARES;F;07/03/1988;7,4;Auxiliar de Limpeza;P01;44h semanais;Diurno;10/06/2024;;;
+01542;Francisco Costa Machado;M;09/09/2003;6,1;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;11/06/2024;25/07/2024;Término do contrato de experiência;
+01543;Jorge Borges Ribeiro;M;27/11/1993;7,3;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;12/06/2024;10/09/2024;Pedido de demissão;Distância ou transporte
+01543;Jorge Borges Ribeiro;M;27/11/1993;7,3;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;12/06/2024;10/09/2024;Pedido de demissão;Distância ou transporte
+01544;Neide Nunes Martins;F;21/08/1987;4,0;Auxiliar de Limpeza;P24;44h semanais;Diurno;20/06/2024;06/12/2024;Pedido de demissão;Outra proposta de emprego
+01545;Márcio Nascimento Dias;M;15/11/1977;7,7;Porteiro;P15;12x36;Noturno;21/06/2024;;;
+01546;Luana Ferreira Batista;F;26/12/1994;12,1;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;24/06/2024;;;
+01547;Pedro Reis Mendes;M;23/12/1994;29,2;Auxiliar de Limpeza;P17;44h semanais;Diurno;24/06/2024;;;
+01548;Valéria Melo Gonçalves;F;09/08/1991;2,9;Auxiliar de Limpeza;P01;44h semanais;Diurno;25/06/2024;;;
+01549;Tatiane Soares Vieira;F;02/07/1991;4,9;Auxiliar de Limpeza;P03;44h semanais;Diurno;28/06/2024;10/12/2024;Pedido de demissão;Outra proposta de emprego
+01550;  EDSON CASTRO CAMPOS;M;26/09/2000;8,2;Auxiliar de Limpeza;P23;44h semanais;Diurno;01/07/2024;23/04/2024;Pedido de demissão;Distância ou transporte
+01551;César Barbosa Santos;M;10/06/1993;9,4;Auxiliar de Limpeza;P03;44h semanais;Diurno;03/07/2024;;;
+01552;Alan Gonçalves Borges;M;12/08/1989;21,2;Auxiliar de Limpeza;P24;44h semanais;Diurno;03/07/2024;;;
+01553;Davi Borges Marques;M;22/09/1982;19,5;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;05/07/2024;06/09/2024;Dispensa sem justa causa;
+01554;Luiz Rodrigues Gonçalves;M;27/11/1989;45,0;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;05/07/2024;15/07/2024;Pedido de demissão;Salário e benefícios
+01555;Márcio Monteiro Moreira;M;23/04/1989;11,3;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;08/07/2024;05/10/2024;Término do contrato de experiência;
+01556;Bruno Ferreira Machado;M;10/05/1983;12,0;PORTEIRO;P17;12x36;Noturno;08/07/2024;11/09/2025;Pedido de demissão;Motivo pessoal
+01557;Eliane Ramos Lima;F;14/12/1976;8,0;Recepcionista;P03;44h semanais;Diurno;09/07/2024;;;
+01558;Lucas Lima Ramos;M;02/09/1983;4,5;Porteiro;P04;12x36;Noturno;09/07/2024;31/03/2025;Pedido de demissão;
+01559;Silvana Almeida Mendes;F;03/10/1984;11,4;Auxiliar de Limpeza Hospitalar;P10;44h semanais;Diurno;11/07/2024;19/08/2024;Pedido de demissão;Motivo pessoal
+01560;Adriana Pinto Vieira;F;12/12/1977;17,7;Auxiliar de Limpeza;P15;44h semanais;Diurno;11/07/2024;08/10/2024;Término do contrato de experiência;
+01561;Leandro Freitas Rodrigues;M;23/05/2005;12,6;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;12/07/2024;16/07/2024;Dispensa por justa causa;
+01562;Lucas Castro Ferreira;M;04/02/1985;9,7;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;15/07/2024;13/08/2025;Pedido de demissão;
+01563;Marcelo Carvalho Dias;M;01/04/1981;9,3;Aux. de Limpeza;P15;44h semanais;Diurno;15/07/2024;;;
+01564;Alex Farias Barros;M;17/09/1986;15,3;Porteiro;P15;12x36;Noturno;15/07/2024;28/08/2024;Término do contrato de experiência;
+01565;Daniel Alves Machado;M;01/08/1994;8,1;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;16/07/2024;04/09/2024;Pedido de demissão;Relação com a liderança
+01566;Paulo Freitas Martins;M;02/09/1994;19,0;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;19/07/2024;15/10/2024;Pedido de demissão;
+01567;  VALDIR COSTA MENDES;M;09/08/1981;3,1;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;26/07/2024;15/05/2025;Pedido de demissão;Relação com a liderança
+01568;Júlio Machado Freitas;M;27/03/1991;9,2;Aux. Carga e Descarga;P05;44h semanais;Diurno;29/07/2024;;;
+01569;Neide Gonçalves Ferreira;F;17/01/1978;3,6;Auxiliar de Limpeza Hospitalar;P07;12x36;Diurno;29/07/2024;;;
+01570;Edson Ribeiro Lopes;M;25/09/1982;6,3;Aux. de Limpeza;P09;44h semanais;Diurno;29/07/2024;;;
+01571;Alex Reis Farias;M;09/09/1987;1,9;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;31/07/2024;;;
+01572;Renata Alves Sousa;F;20/03/2001;8,3;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;01/08/2024;11/10/2024;Dispensa sem justa causa;
+01573;Carlos Monteiro Moraes;M;07/09/1987;17,9;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;02/08/2024;03/02/2025;Pedido de demissão;
+01574;José Machado Gomes;M;24/05/1979;13,0;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;05/08/2024;;;
+01575;Elaine Carvalho Rodrigues;F;15/09/1986;18,3;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;06/08/2024;12/08/2024;Dispensa sem justa causa;
+01576;Edson Teixeira Nascimento;M;06/10/1982;9,8;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;08/08/2024;30/09/2024;Dispensa sem justa causa;
+01577;Kelly Reis Almeida;F;15/10/1991;3,1;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;09/08/2024;18/11/2024;Pedido de demissão;Outra proposta de emprego
+01578;Luiz Correia Lopes;M;03/03/1985;3,2;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;09/08/2024;28/07/2025;Dispensa sem justa causa;
+01579;Márcia Moraes Nunes;F;19/05/1984;4,2;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;12/08/2024;25/09/2024;Término do contrato de experiência;
+01580;Maria Lopes Macedo;F;20/01/1978;18,6;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;12/08/2024;16/01/2025;Pedido de demissão;Distância ou transporte
+01581;César Oliveira Macedo;M;11/03/1988;24,0;Porteiro;P19;12x36;Noturno;14/08/2024;;;
+01582;  VALÉRIA BORGES NASCIMENTO;F;04/11/2004;4,0;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;21/08/2024;18/11/2024;Término do contrato de experiência;
+01583;Alex Mendes Santana;M;29/06/1982;5,7;Porteiro;P01;12x36;Diurno;22/08/2024;29/08/2024;Pedido de demissão;Motivo pessoal
+01584;Carla Oliveira Farias;F;22/08/1986;8,2;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;22/08/2024;;;
+01585;Juliana Cunha Ferreira;F;19/12/1988;5,6;Auxiliar de Limpeza;P03;44h semanais;Diurno;23/08/2024;04/11/2024;Dispensa sem justa causa;
+01586;Alan Soares Gomes;M;05/11/1989;11,5;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;30/08/2024;05/12/2024;Pedido de demissão;
+01587;Vinícius Rocha Soares;M;22/06/2006;8,7;Auxiliar de Limpeza;P01;44h semanais;Diurno;02/09/2024;;;
+01588;Rafael Cardoso Barbosa;M;23/11/1974;7,2;Porteiro;P15;12x36;Noturno;02/09/2024;;;
+01589;Aline Nascimento Borges;F;01/10/2000;11,3;Auxiliar de Limpeza;P17;44h semanais;Diurno;02/09/2024;16/09/2024;Dispensa por justa causa;
+01590;Flávia Correia Melo;F;20/05/1996;7,7;Auxiliar de Limpeza Hospitalar;P10;44h semanais;Diurno;06/09/2024;20/10/2024;Término do contrato de experiência;
+01591;Regina Miranda Nascimento;F;20/06/1984;7,2;Copeiro;P13;44h semanais;Diurno;09/09/2024;;;
+01592;Carlos Correia Costa;M;09/09/1987;7,5;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;11/09/2024;30/09/2024;Pedido de demissão;Relação com a liderança
+01593;Rodrigo Correia Oliveira;M;06/07/2006;12,9;Porteiro;P01;12x36;Diurno;16/09/2024;;;
+01594;Fabiana Lopes Araújo;F;13/05/1986;7,1;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;16/09/2024;04/02/2025;Dispensa sem justa causa;
+01595;Daniela Costa Ramos;F;19/08/2005;13,2;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;16/09/2024;;;
+01596;Elaine Mendes Batista;F;26/02/1985;12,7;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;16/09/2024;;;
+01597;Elias Monteiro Ramos;M;22/11/1986;8,4;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;17/09/2024;31/10/2024;Término do contrato de experiência;
+01598;Adriana Melo Marques;F;03/12/1971;27,0;Recepcionista;P13;44h semanais;Diurno;23/09/2024;05/11/2024;Pedido de demissão;Relação com a liderança
+01599;Joana Farias Monteiro;F;11/03/1982;8,8;Copeiro;P12;44h semanais;Diurno;26/09/2024;;;
+01600;Sérgio Monteiro Cunha;M;06/10/1993;9,3;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;03/10/2024;17/04/2025;Pedido de demissão;Relação com a liderança
+01601;Bruno Lima Moreira;M;09/05/1992;26,7;Porteiro;P16;12x36;Noturno;04/10/2024;17/10/2024;Pedido de demissão;Relação com a liderança
+01602;Eliane Lopes Alves;F;04/02/1989;11,8;Auxiliar de Limpeza;P23;44h semanais;Diurno;08/10/2024;;;
+01603;Valdir Melo Farias;M;20/04/1980;11,0;Auxiliar de Limpeza;P17;44h semanais;Diurno;09/10/2024;06/05/2025;Dispensa sem justa causa;
+01604;Eduardo Machado Xavier;M;24/05/1984;4,2;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;10/10/2024;04/11/2024;Dispensa sem justa causa;
+01605;  ADRIANA BATISTA VIEIRA;F;15/01/1998;2,2;Auxiliar de Limpeza;P11;44h semanais;Diurno;11/10/2024;;;
+01606;Edna Costa Machado;F;26/06/2002;10,7;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;14/10/2024;12/12/2024;Pedido de demissão;Distância ou transporte
+01607;Carlos Nascimento Duarte;M;17/01/2004;4,2;Aux. Carga e Descarga;P05;44h semanais;Diurno;15/10/2024;31/07/2025;Pedido de demissão;Distância ou transporte
+01608;Márcia Teixeira Cardoso;F;07/04/1998;4,9;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;16/10/2024;04/02/2025;Pedido de demissão;Salário e benefícios
+01609;Vanessa Barros Macedo;F;29/07/1996;7,6;Auxiliar de Limpeza;P16;44h semanais;Diurno;22/10/2024;21/07/2025;Pedido de demissão;
+01610;Sônia Santos Silva;F;18/12/1978;9,0;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;23/10/2024;20/01/2025;Término do contrato de experiência;
+01611;José Borges Silva;M;28/04/1990;17,0;Porteiro;P03;12x36;Diurno;28/10/2024;;;
+01612;Silvana Gomes Martins;F;26/02/1991;13,6;Copeiro;P07;44h semanais;Diurno;28/10/2024;;;
+01613;Sérgio Pinto Dias;M;06/08/1977;6,4;Auxiliar de Limpeza;P15;44h semanais;Diurno;28/10/2024;;;
+01614;Vanessa Ribeiro Araújo;F;30/05/1999;11,9;Auxiliar de Limpeza Hospitalar;P18;12x36;Noturno;28/10/2024;;;
+01615;Gilberto Ferreira Teixeira;M;13/12/1979;9,5;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;31/10/2024;28/01/2025;Término do contrato de experiência;
+01616;Henrique Campos Borges;M;14/01/1976;10,8;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;01/11/2024;;;
+01617;Anderson Pereira Soares;M;29/01/1993;20,9;PORTEIRO;P16;12x36;Noturno;04/11/2024;04/02/2025;Pedido de demissão;Relação com a liderança
+01618;Bruna Freitas Macedo;F;29/11/1997;20,8;Auxiliar de Limpeza Hospitalar;P10;44h semanais;Diurno;11/11/2024;;;
+01619;Silvana Dias Miranda;F;15/04/1986;8,0;Copeiro;P13;44h semanais;Diurno;11/11/2024;;;
+01620;Elaine Oliveira Carvalho;F;23/03/1995;3,1;Auxiliar de Limpeza;P15;44h semanais;Diurno;11/11/2024;;;
+01621;Kelly Soares Cardoso;F;22/07/1988;8,4;Auxiliar de Limpeza;P03;44h semanais;Diurno;18/11/2024;;;
+01622;Leandro Nunes Correia;M;19/07/1983;13,3;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;18/11/2024;19/03/2025;Pedido de demissão;Salário e benefícios
+01623;Maurício Barros Duarte;M;13/09/1995;9,1;Recepcionista;P13;44h semanais;Diurno;18/11/2024;01/01/2025;Término do contrato de experiência;
+01624;Márcia Soares Marques;F;23/01/2002;4,6;Auxiliar de Limpeza;P08;44h semanais;Diurno;19/11/2024;;;
+01625;Rodrigo Sousa Nascimento;M;03/05/2002;14,2;Aux. Carga e Descarga;P16;44h semanais;Diurno;19/11/2024;25/08/2025;Dispensa sem justa causa;
+01626;André Batista Mendes;M;20/08/1979;5,5;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;21/11/2024;04/01/2025;Término do contrato de experiência;
+01627;Flávia Xavier Lopes;F;09/07/1973;12,0;Auxiliar de Limpeza;P02;44h semanais;Diurno;25/11/2024;;;
+01628;Ana Cunha Monteiro;F;26/03/1996;5,9;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;27/11/2024;12/05/2025;Pedido de demissão;Motivo pessoal
+01629;Jorge Nunes Nascimento;M;08/06/2002;7,4;PORTEIRO;P22;12x36;Noturno;29/11/2024;;;
+01630;Luana Teixeira Melo;F;19/03/1992;10,8;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;02/12/2024;01/03/2025;Término do contrato de experiência;
+01631;Gustavo Macedo Rocha;M;16/08/1994;21,4;Porteiro;P15;12x36;Diurno;02/12/2024;12/03/2025;Pedido de demissão;Relação com a liderança
+01632;Neide Borges Cardoso;F;24/05/1978;4,4;Recepcionista;P17;44h semanais;Diurno;02/12/2024;;;
+01633;Bruna Vieira Lopes;F;14/10/1988;5,6;Auxiliar de Limpeza;P15;44h semanais;Diurno;05/12/2024;;;
+01634;Teresa Silva Mendes;F;13/08/1968;7,7;Auxiliar de Limpeza;P24;44h semanais;Diurno;06/12/2024;;;
+01635;Luiz Barbosa Pereira;M;01/02/1990;7,6;Auxiliar de Carga e Descarga;P08;44h semanais;Diurno;09/12/2024;;;
+01636;Lucimar Almeida Mendes;F;09/08/1993;10,0;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;09/12/2024;08/03/2025;Término do contrato de experiência;
+01637;Marcelo Alves Cardoso;M;18/04/1977;12,1;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;11/12/2024;;;
+01638;Ricardo Santana Costa;M;28/03/1983;21,2;Auxiliar de Limpeza;P01;44h semanais;Diurno;12/12/2024;;;
+01639;Gisele Xavier Moreira;F;22/12/1996;8,8;Auxiliar de Limpeza;P03;44h semanais;Diurno;16/12/2024;;;
+01640;Beatriz Duarte Ribeiro;F;26/05/2005;8,8;Auxiliar de Limpeza;P17;44h semanais;Diurno;16/12/2024;25/03/2025;Pedido de demissão;Outra proposta de emprego
+01641;Mateus Melo Teixeira;M;30/08/1988;22,3;Auxiliar de Limpeza Hospitalar;P18;44h semanais;Diurno;18/12/2024;10/11/2025;Pedido de demissão;Salário e benefícios
+01642;Vinícius Carvalho Cunha;M;14/03/1994;3,1;Auxiliar de Limpeza;P04;44h semanais;Diurno;23/12/2024;22/03/2025;Término do contrato de experiência;
+01643;Fábio Farias Batista;M;11/09/1983;1,6;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;23/12/2024;03/03/2025;Pedido de demissão;Distância ou transporte
+01644;Eliane Araújo Miranda;F;07/01/1994;4,9;Auxiliar de Limpeza;P24;44h semanais;Diurno;23/12/2024;;;
+01645;Carlos Martins Borges;M;05/06/1982;15,6;Aux. Carga e Descarga;P22;44h semanais;Diurno;27/12/2024;07/04/2025;Pedido de demissão;Distância ou transporte
+01646;Júlio Cardoso Ramos;M;30/07/1981;5,7;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;30/12/2024;25/06/2025;Dispensa sem justa causa;
+01647;Bruna Monteiro Ribeiro;F;01/04/1983;5,1;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;30/12/2024;12/02/2025;Término do contrato de experiência;
+01648;Joana Campos Soares;F;20/02/1983;11,3;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;30/12/2024;01/04/2025;Dispensa sem justa causa;
+01649;Francisco Rocha Machado;M;10/08/1993;3,2;Auxiliar de Limpeza;P24;44h semanais;Diurno;30/12/2024;;;
+01650;Carla Melo Pinto;F;09/04/1991;19,7;Recepcionista;P13;44h semanais;Diurno;02/01/2025;07/04/2025;Pedido de demissão;
+01651;Renata Mendes Ferreira;F;23/08/1984;11,1;Recepcionista;P13;44h semanais;Diurno;15/01/2025;09/04/2025;Pedido de demissão;Distância ou transporte
+01652;Jonas Gonçalves Oliveira;M;14/08/1992;5,7;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;21/01/2025;24/03/2025;Pedido de demissão;Relação com a liderança
+01653;Douglas Moreira Almeida;M;28/07/1975;12,7;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;27/01/2025;17/03/2025;Dispensa sem justa causa;
+01654;Douglas Ramos Cunha;M;20/11/2006;3,8;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;31/01/2025;30/04/2025;Término do contrato de experiência;
+01655;Pedro Borges Moraes;M;23/02/1987;8,4;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;26/05/2025;Dispensa sem justa causa;
+01656;Bruna Ramos Dias;F;10/08/2006;3,6;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;23/06/2025;Pedido de demissão;Distância ou transporte
+01657;Elias Reis Campos;M;04/02/1996;20,8;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;17/02/2025;Dispensa sem justa causa;
+01658;Joana Batista Nascimento;F;29/11/1991;8,7;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;01/08/2025;Pedido de demissão;Motivo pessoal
+01659;Fábio Freitas Moreira;M;21/12/1996;4,8;Aux. Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;06/02/2025;Pedido de demissão;Outra proposta de emprego
+01660;Diego Lopes Miranda;M;21/12/1995;8,1;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;03/03/2025;Dispensa por justa causa;
+01661;Elias Silva Monteiro;M;13/11/1979;5,3;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;30/06/2025;Dispensa por justa causa;
+01662;André Sousa Freitas;M;09/12/1982;45,0;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;;;
+01663;Jorge Castro Ferreira;M;27/01/2000;20,1;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;;;
+01664;João Cardoso Martins;M;01/12/1975;9,3;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;19/03/2025;Término do contrato de experiência;
+01665;Diego Rocha Melo;M;30/04/1989;3,8;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;;;
+01666;Diego Nunes Almeida;M;02/07/1977;17,0;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;18/06/2025;Pedido de demissão;Salário e benefícios
+01667;Paulo Cunha Borges;M;11/05/1991;6,0;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;22/05/2024;Dispensa sem justa causa;
+01668;Débora Mendes Duarte;F;21/07/1984;10,1;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;;;
+01669;Márcio Reis Nascimento;M;30/01/1981;6,5;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;14/08/2025;Pedido de demissão;Distância ou transporte
+01670;  RENATO MELO MONTEIRO;M;13/05/1995;13,5;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;13/10/2025;Pedido de demissão;
+01671;Igor Teixeira Mendes;M;23/01/1986;0,9;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;03/05/2025;Término do contrato de experiência;
+01672;Daniel Rocha Vieira;M;14/05/1995;4,2;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;20/06/2025;Pedido de demissão;Escala de trabalho
+01673;Anderson Moraes Monteiro;M;26/07/1991;15,1;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;12/05/2025;Pedido de demissão;Motivo pessoal
+01674;Jair Oliveira Ribeiro;M;27/09/1997;5,0;Aux. Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;03/05/2025;Término do contrato de experiência;
+01675;Marcos Sousa Santana;M;02/10/2003;6,2;Aux. Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;08/05/2025;Dispensa sem justa causa;
+01676;Daniel Ribeiro Silva;M;04/04/1991;8,4;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/02/2025;03/12/2025;Dispensa sem justa causa;
+01677;Cristiane Ferreira Cunha;F;08/05/1983;21,9;Auxiliar de Limpeza;P06;44h semanais;Diurno;03/02/2025;;;
+01678;Jéssica Duarte Carvalho;F;12/10/1982;15,1;Auxiliar de Limpeza;P06;44h semanais;Diurno;03/02/2025;;;
+01679;Vera Nunes Barros;F;28/12/1989;4,5;Auxiliar de Limpeza;P06;44h semanais;Diurno;03/02/2025;;;
+01680;Neide Pinto Moraes;F;25/10/1982;19,3;Aux. de Limpeza;P06;44h semanais;Diurno;03/02/2025;24/11/2025;Pedido de demissão;Salário e benefícios
+01681;Vinícius Teixeira Almeida;M;26/01/1980;7,8;Porteiro;P06;12x36;Noturno;03/02/2025;;;
+01682;Igor Castro Farias;M;09/06/1984;26,5;Porteiro;P06;12x36;Noturno;03/02/2025;;;
+01683;Paulo Melo Barbosa;M;18/10/1999;6,9;Porteiro;P06;12x36;Diurno;03/02/2025;09/06/2025;Dispensa sem justa causa;
+01684;Ricardo Araújo Sousa;M;24/05/1991;9,6;Porteiro;P06;12x36;Diurno;03/02/2025;;;
+01685;Diego Rodrigues Nunes;M;14/10/1998;25,2;Encarregado de Equipe;P06;44h semanais;Diurno;03/02/2025;;;
+01686;Marcelo Moreira Teixeira;M;16/11/1999;9,7;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;10/02/2025;26/05/2025;Pedido de demissão;Distância ou transporte
+01687;Joana Pereira Batista;F;29/12/1977;12,6;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;11/02/2025;27/03/2025;Término do contrato de experiência;
+01688;Amanda Gonçalves Dias;F;14/01/1993;8,5;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;11/02/2025;;;
+01689;Davi Carvalho Moraes;M;11/08/1987;5,3;Jardineiro;P01;44h semanais;Diurno;12/02/2025;;;
+01690;Marta Alves Pereira;F;13/10/1988;28,1;Auxiliar de Limpeza;P03;44h semanais;Diurno;13/02/2025;;;
+01691;Luciano Melo Silva;M;17/01/1995;10,9;Auxiliar de Limpeza;P09;44h semanais;Diurno;17/02/2025;17/06/2025;Pedido de demissão;Distância ou transporte
+01692;Gisele Ramos Lima;F;24/04/1977;3,3;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;17/02/2025;22/07/2025;Pedido de demissão;Relação com a liderança
+01693;Marta Santos Almeida;F;15/12/1993;3,5;Encarregado de Equipe;P15;44h semanais;Diurno;17/02/2025;;;
+01694;Tiago Gonçalves Soares;M;20/04/1998;10,2;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;18/02/2025;;;
+01695;Gustavo Melo Santos;M;09/06/1966;7,4;Porteiro;P16;12x36;Noturno;21/02/2025;04/09/2025;Dispensa sem justa causa;
+01696;Tatiane Dias Rodrigues;F;06/06/1996;8,8;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;24/02/2025;19/05/2025;Pedido de demissão;Salário e benefícios
+01697;Renata Cardoso Silva;F;14/10/1995;6,2;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;24/02/2025;;;
+01698;Raquel Moreira Martins;F;23/09/1987;6,9;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;24/02/2025;09/05/2025;Dispensa sem justa causa;
+01699;Felipe Santos Farias;M;11/08/1981;17,5;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;25/02/2025;10/04/2025;Término do contrato de experiência;
+01700;Davi Monteiro Oliveira;M;19/12/1994;9,0;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;27/02/2025;;;
+01701;Camila Nascimento Ramos;F;26/09/1985;13,8;Auxiliar de Limpeza Hospitalar;P20;12x36;Noturno;03/03/2025;;;
+01702;Igor Carvalho Silva;M;30/10/2004;11,2;Auxiliar de Limpeza Hospitalar;P20;44h semanais;Diurno;03/03/2025;14/10/2025;Pedido de demissão;Outra proposta de emprego
+01703;Edson Marques Santana;M;05/08/1978;27,3;Auxiliar de Limpeza Hospitalar;P20;12x36;Diurno;03/03/2025;31/03/2025;Pedido de demissão;
+01704;Cristiane Miranda Castro;F;16/07/1985;12,5;Auxiliar de Limpeza Hospitalar;P20;44h semanais;Diurno;03/03/2025;;;
+01705;Gisele Soares Correia;F;06/02/1985;2,4;Auxiliar de Limpeza Hospitalar;P20;12x36;Noturno;03/03/2025;;;
+01706;Joana Gomes Martins;F;10/05/1992;9,1;Auxiliar de Limpeza Hospitalar;P20;44h semanais;Diurno;03/03/2025;02/07/2025;Pedido de demissão;Relação com a liderança
+01707;Beatriz Ramos Araújo;F;05/10/1969;24,9;Auxiliar de Limpeza Hospitalar;P20;12x36;Diurno;03/03/2025;10/04/2025;Pedido de demissão;Escala de trabalho
+01708;Larissa Ferreira Barros;F;27/01/1978;6,8;Auxiliar de Limpeza Hospitalar;P20;44h semanais;Diurno;03/03/2025;;;
+01709;Fernanda Miranda Vieira;F;26/10/1993;3,7;Auxiliar de Limpeza Hospitalar;P20;12x36;Noturno;03/03/2025;;;
+01710;Gisele Xavier Reis;F;25/01/1980;13,4;Auxiliar de Limpeza Hospitalar;P20;44h semanais;Diurno;03/03/2025;;;
+01711;Elaine Melo Moraes;F;13/11/1988;7,9;Auxiliar de Limpeza Hospitalar;P20;12x36;Diurno;03/03/2025;;;
+01712;Jaqueline Nunes Ferreira;F;07/03/1986;5,8;Auxiliar de Limpeza Hospitalar;P20;44h semanais;Diurno;03/03/2025;;;
+01713;Vinícius Ferreira Ribeiro;M;06/07/1986;12,8;Auxiliar de Limpeza Hospitalar;P20;12x36;Noturno;03/03/2025;12/05/2025;Dispensa por justa causa;
+01714;Igor Martins Monteiro;M;04/01/1978;7,2;Recepcionista;P20;44h semanais;Diurno;03/03/2025;31/05/2025;Término do contrato de experiência;
+01715;Henrique Lopes Ferreira;M;26/11/1997;8,0;Recepcionista;P20;44h semanais;Diurno;03/03/2025;;;
+01716;Jaqueline Macedo Vieira;F;12/05/1980;4,4;Recepcionista;P20;44h semanais;Diurno;03/03/2025;02/04/2025;Pedido de demissão;Escala de trabalho
+01717;Aline Gonçalves Santana;F;07/12/1992;16,8;Copeiro;P20;44h semanais;Diurno;03/03/2025;;;
+01718;Amanda Cardoso Macedo;F;17/02/2000;13,8;Copeiro;P20;44h semanais;Diurno;03/03/2025;;;
+01719;  PATRÍCIA CASTRO MONTEIRO;F;28/08/1990;9,5;Encarregado de Equipe;P20;44h semanais;Diurno;03/03/2025;;;
+01720;Letícia Cunha Dias;F;29/08/1987;5,1;Auxiliar de Limpeza;P05;44h semanais;Diurno;05/03/2025;;;
+01721;Kelly Silva Moreira;F;07/06/1992;2,2;Auxiliar de Limpeza;P16;44h semanais;Diurno;05/03/2025;28/08/2025;Pedido de demissão;Motivo pessoal
+01722;Douglas Borges Mendes;M;22/02/1987;11,2;Auxiliar de Carga e Descarga;P08;44h semanais;Diurno;10/03/2025;24/07/2025;Dispensa sem justa causa;
+01723;Eduardo Pinto Campos;M;27/12/1995;7,4;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;17/03/2025;15/07/2025;Pedido de demissão;Salário e benefícios
+01724;Jaqueline Almeida Mendes;F;04/01/2007;7,5;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;17/03/2025;;;
+01725;Tiago Gonçalves Macedo;M;15/07/1988;8,4;Porteiro;P15;12x36;Diurno;17/03/2025;;;
+01726;Marcelo Monteiro Gonçalves;M;06/08/2006;6,8;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;19/03/2025;;;
+01727;César Lima Miranda;M;20/04/1985;10,1;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;19/03/2025;28/07/2025;Pedido de demissão;Outra proposta de emprego
+01728;Juliana Mendes Rocha;F;16/11/1990;26,3;Auxiliar de Limpeza;P04;44h semanais;Diurno;27/03/2025;16/07/2025;Dispensa sem justa causa;
+01729;Luciano Nunes Campos;M;13/07/1983;20,7;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;28/03/2025;14/04/2025;Pedido de demissão;Relação com a liderança
+01730;  ROSANA BORGES CUNHA;F;25/05/1990;8,2;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;31/03/2025;;;
+01731;Marta Duarte Costa;F;24/12/2003;11,1;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;31/03/2025;22/09/2025;Pedido de demissão;Salário e benefícios
+01732;Débora Ribeiro Gomes;F;18/01/2007;12,2;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;31/03/2025;25/09/2025;Dispensa sem justa causa;
+01733;Lucas Miranda Correia;M;19/01/2007;3,1;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/04/2025;29/09/2024;Pedido de demissão;
+01734;Henrique Pereira Monteiro;M;06/11/1989;7,9;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/04/2025;;;
+01735;Daniela Silva Moreira;F;07/01/1976;25,5;Auxiliar de Limpeza;P14;44h semanais;Diurno;01/04/2025;15/05/2025;Término do contrato de experiência;
+01736;Jéssica Martins Rodrigues;F;09/09/1988;12,5;Auxiliar de Limpeza;P17;44h semanais;Diurno;02/04/2025;16/05/2024;Dispensa sem justa causa;
+01737;Sandra Macedo Rodrigues;F;20/08/1971;8,9;Auxiliar de Limpeza;P12;44h semanais;Diurno;04/04/2025;09/06/2025;Pedido de demissão;Motivo pessoal
+01738;Pedro Mendes Machado;M;23/09/1991;7,5;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;07/04/2025;;;
+01739;Renato Barbosa Oliveira;M;17/09/1977;8,0;Porteiro;P21;12x36;Diurno;07/04/2025;;;
+01740;  JOSÉ COSTA BARROS;M;03/04/1988;8,2;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;09/04/2025;19/05/2025;Dispensa sem justa causa;
+01741;Henrique Gonçalves Miranda;M;10/02/1978;11,6;Auxiliar de Limpeza Hospitalar;P20;12x36;Diurno;10/04/2025;;;
+01742;Ana Rocha Nunes;F;29/01/2007;10,4;Copeiro;P13;44h semanais;Diurno;11/04/2025;09/07/2025;Término do contrato de experiência;
+01743;Teresa Teixeira Alves;F;01/02/2007;4,2;Auxiliar de Limpeza;P08;44h semanais;Diurno;14/04/2025;;;
+01744;Pedro Soares Pereira;M;26/12/1982;17,4;Porteiro;P23;12x36;Noturno;14/04/2025;09/06/2025;Pedido de demissão;Distância ou transporte
+01745;Ricardo Melo Lima;M;30/03/1970;2,7;Porteiro;P04;12x36;Noturno;15/04/2025;15/04/2025;Dispensa sem justa causa;
+01746;Fabiana Vieira Cardoso;F;05/08/1975;8,7;Aux. de Limpeza;P14;44h semanais;Diurno;16/04/2025;;;
+01747;Neide Soares Sousa;F;03/01/1987;5,4;Recepcionista;P20;44h semanais;Diurno;16/04/2025;;;
+01748;Ivan Barbosa Rodrigues;M;29/08/1998;3,9;Recepcionista;P13;44h semanais;Diurno;22/04/2025;;;
+01749;Lucimar Borges Pinto;F;25/01/1982;6,6;Recepcionista;P13;44h semanais;Diurno;22/04/2025;;;
+01750;Daniel Martins Duarte;M;02/07/1971;20,3;Auxiliar de Carga e Descarga;P22;44h semanais;Diurno;22/04/2025;;;
+01751;Carlos Castro Martins;M;03/03/1992;7,4;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;23/04/2025;;;
+01752;Jorge Lopes Correia;M;28/09/1980;13,4;PORTEIRO;P04;12x36;Noturno;24/04/2025;;;
+01753;Ana Gomes Silva;F;15/02/2007;12,6;Auxiliar de Limpeza Hospitalar;P20;12x36;Diurno;28/04/2025;;;
+01754;Fabiana Borges Mendes;F;30/07/1996;21,4;Auxiliar de Limpeza;P23;44h semanais;Diurno;28/04/2025;;;
+01755;Jair Cunha Pinto;M;17/02/2007;6,9;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;30/04/2025;;;
+01756;Fábio Santos Araújo;M;30/06/1990;7,6;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;02/05/2025;30/07/2025;Término do contrato de experiência;
+01757;Maurício Pereira Carvalho;M;10/04/1998;17,2;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;05/05/2025;18/06/2025;Término do contrato de experiência;
+01758;Camila Vieira Moreira;F;02/01/2003;18,3;Auxiliar de Limpeza Hospitalar;P18;44h semanais;Diurno;05/05/2025;;;
+01759;Alex Nascimento Nunes;M;19/06/1983;14,0;Porteiro;P02;12x36;Noturno;12/05/2025;;;
+01760;Edson Rocha Almeida;M;12/05/1965;11,0;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;12/05/2025;25/09/2025;Pedido de demissão;Outra proposta de emprego
+01761;Marta Miranda Ferreira;F;28/09/1986;17,7;Auxiliar de Limpeza;P16;44h semanais;Diurno;15/05/2025;28/06/2025;Término do contrato de experiência;
+01762;Marta Ribeiro Dias;F;09/11/1993;5,7;Porteiro;P08;12x36;Noturno;19/05/2025;;;
+01763;Teresa Cunha Miranda;F;16/06/1989;8,4;Encarregado de Equipe;P14;44h semanais;Diurno;19/05/2025;;;
+01764;Henrique Teixeira Silva;M;12/01/1993;4,6;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;20/05/2025;;;
+01765;Gabriela Oliveira Barros;F;08/04/1976;20,5;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;20/05/2025;03/07/2025;Término do contrato de experiência;
+01766;Luciano Sousa Silva;M;09/03/2007;8,4;Auxiliar de Limpeza;P21;44h semanais;Diurno;20/05/2025;;;
+01767;Juliana Batista Ramos;F;16/02/1979;10,8;Aux. de Limpeza;P03;44h semanais;Diurno;21/05/2025;;;
+01768;Cristiane Miranda Santos;F;26/10/2002;7,0;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;21/05/2025;04/07/2025;Término do contrato de experiência;
+01769;Luana Melo Dias;F;22/03/1979;9,2;Auxiliar de Limpeza;P17;44h semanais;Diurno;21/05/2025;;;
+01770;Ivan Campos Lima;M;31/08/1991;9,9;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;23/05/2025;25/11/2025;Pedido de demissão;Salário e benefícios
+01771;Lucas Freitas Marques;M;05/08/1997;25,4;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;23/05/2025;20/08/2025;Término do contrato de experiência;
+01772;Beatriz Almeida Nascimento;F;03/05/2000;14,6;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;26/05/2025;31/10/2025;Pedido de demissão;Relação com a liderança
+01773;Silvana Teixeira Batista;F;20/12/1986;10,2;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;27/05/2025;24/08/2025;Término do contrato de experiência;
+01774;Davi Vieira Silva;M;16/08/1998;8,9;Recepcionista;P07;44h semanais;Diurno;29/05/2025;;;
+01775;Rodrigo Alves Duarte;M;24/05/1979;5,0;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;29/05/2025;16/07/2025;Dispensa por justa causa;
+01776;André Borges Gonçalves;M;04/09/1975;7,8;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;03/06/2025;;;
+01777;Carlos Monteiro Gomes;M;16/08/1996;11,1;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;04/06/2025;27/10/2025;Pedido de demissão;
+01778;Silvana Lima Ribeiro;F;24/03/2007;9,0;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;04/06/2025;04/07/2025;Dispensa sem justa causa;
+01779;Flávia Pereira Batista;F;25/03/1988;4,2;Auxiliar de Limpeza;P17;44h semanais;Diurno;04/06/2025;24/12/2025;Pedido de demissão;Escala de trabalho
+01780;Vanessa Moreira Almeida;F;02/03/1988;6,0;Auxiliar de Limpeza Hospitalar;P20;12x36;Noturno;04/06/2025;;;
+01781;Luana Barros Borges;F;27/04/1988;12,4;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;06/06/2025;11/06/2024;Dispensa sem justa causa;
+01782;Priscila Freitas Ribeiro;F;31/07/1984;17,7;Auxiliar de Limpeza;P14;44h semanais;Diurno;06/06/2025;20/07/2024;Término do contrato de experiência;
+01783;Douglas Moreira Cunha;M;23/12/1994;11,1;PORTEIRO;P03;12x36;Noturno;09/06/2025;23/07/2025;Término do contrato de experiência;
+01784;Daniel Ferreira Freitas;M;19/03/1989;9,6;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;09/06/2025;25/11/2025;Dispensa sem justa causa;
+01785;Valéria Vieira Marques;F;10/05/2003;3,2;Auxiliar de Limpeza Hospitalar;P18;12x36;Noturno;10/06/2025;;;
+01786;Letícia Lima Dias;F;01/04/2007;10,6;Porteiro;P11;12x36;Noturno;12/06/2025;;;
+01787;Letícia Cunha Rocha;F;04/11/1989;13,4;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;18/06/2025;;;
+01788;Beatriz Borges Duarte;F;09/04/2007;5,8;Auxiliar de Limpeza;P12;44h semanais;Diurno;20/06/2025;;;
+01789;Eliane Barros Reis;F;16/05/1987;5,6;Recepcionista;P20;44h semanais;Diurno;23/06/2025;;;
+01790;Pedro Lopes Oliveira;M;18/11/1980;5,7;Porteiro;P23;12x36;Noturno;23/06/2025;20/10/2025;Pedido de demissão;Outra proposta de emprego
+01791;Bruno Vieira Gomes;M;18/02/1996;14,4;Porteiro;P06;12x36;Diurno;25/06/2025;;;
+01792;Eliane Moraes Nascimento;F;02/10/1982;17,8;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;27/06/2025;10/08/2025;Término do contrato de experiência;
+01793;Marcos Teixeira Correia;M;15/07/1996;8,7;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;30/06/2025;;;
+01794;Elias Freitas Vieira;M;09/04/1984;16,7;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;30/06/2025;;;
+01795;Amanda Ferreira Pereira;F;24/03/1985;19,1;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;30/06/2025;13/08/2025;Pedido de demissão;Distância ou transporte
+01795;Amanda Ferreira Pereira;F;24/03/1985;19,1;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;30/06/2025;13/08/2025;Pedido de demissão;Distância ou transporte
+01796;Fernando Moraes Almeida;M;24/04/1984;17,7;Porteiro;P12;12x36;Diurno;30/06/2025;;;
+01797;João Vieira Gomes;M;18/11/1987;12,3;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;02/07/2025;;;
+01798;Alan Martins Campos;M;05/12/1992;18,5;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;02/07/2025;04/08/2025;Pedido de demissão;Outra proposta de emprego
+01799;Patrícia Carvalho Barros;F;13/05/1989;7,4;Auxiliar de Limpeza;P09;44h semanais;Diurno;03/07/2025;27/11/2025;Dispensa sem justa causa;
+01800;Rodrigo Borges Farias;M;14/03/1993;10,0;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;07/07/2025;;;
+01801;Tatiane Castro Macedo;F;23/01/2003;10,4;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;07/07/2025;;;
+01802;Beatriz Nunes Machado;F;23/08/1994;2,5;Auxiliar de Limpeza;P04;44h semanais;Diurno;09/07/2025;;;
+01803;Carlos Pereira Moreira;M;28/10/1989;13,4;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;09/07/2025;13/11/2025;Dispensa sem justa causa;
+01804;Juliana Cardoso Araújo;F;01/08/1970;6,0;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;11/07/2025;23/07/2025;Dispensa sem justa causa;
+01805;Bruno Marques Mendes;M;21/06/2006;17,7;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;14/07/2025;22/09/2025;Pedido de demissão;Distância ou transporte
+01806;Henrique Moraes Castro;M;31/07/1995;18,9;Porteiro;P24;12x36;Noturno;14/07/2025;;;
+01807;Elaine Machado Marques;F;20/07/1983;8,1;Auxiliar de Limpeza Hospitalar;P20;44h semanais;Diurno;15/07/2025;;;
+01808;Diego Gonçalves Santos;M;24/12/1991;5,6;Auxiliar de Limpeza;P16;44h semanais;Diurno;17/07/2025;25/08/2025;Pedido de demissão;
+01809;Douglas Vieira Nunes;M;21/11/1983;16,7;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;21/07/2025;;;
+01810;Fernando Melo Araújo;M;29/07/1984;17,8;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;21/07/2025;18/10/2025;Término do contrato de experiência;
+01811;Luana Nunes Gonçalves;F;24/09/2006;9,4;Copeiro;P13;44h semanais;Diurno;23/07/2025;;;
+01812;João Rocha Santos;M;13/01/1983;13,8;Encarregado de Equipe;P23;44h semanais;Diurno;23/07/2025;01/12/2025;Pedido de demissão;Distância ou transporte
+01813;Márcio Costa Moreira;M;28/07/1988;15,3;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;28/07/2025;25/10/2025;Término do contrato de experiência;
+01814;Gustavo Soares Araújo;M;21/07/2006;17,3;Porteiro;P03;12x36;Noturno;04/08/2025;;;
+01815;Carla Costa Alves;F;02/10/1993;6,6;Auxiliar de Limpeza;P04;44h semanais;Diurno;05/08/2025;02/11/2025;Término do contrato de experiência;
+01816;Antônio Costa Araújo;M;16/03/1990;1,3;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;06/08/2025;;;
+01817;Maurício Freitas Lima;M;09/11/1996;8,9;Aux. Carga e Descarga;P08;44h semanais;Diurno;06/08/2025;;;
+01818;Sérgio Lopes Nunes;M;12/11/1978;12,6;Auxiliar de Carga e Descarga;P08;44h semanais;Diurno;06/08/2025;;;
+01819;  SILVANA CARVALHO MOREIRA;F;31/07/1989;4,3;Auxiliar de Limpeza;P14;44h semanais;Diurno;06/08/2025;;;
+01820;Tatiane Rodrigues Moreira;F;23/06/1985;5,0;Auxiliar de Limpeza;P15;44h semanais;Diurno;11/08/2025;;;
+01821;João Nunes Lima;M;09/05/1968;7,1;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;11/08/2025;24/09/2025;Término do contrato de experiência;
+01822;Edna Lopes Araújo;F;12/08/1988;4,3;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;12/08/2025;09/10/2025;Pedido de demissão;Distância ou transporte
+01823;  JORGE MOREIRA XAVIER;M;19/05/1979;4,7;Auxiliar de Limpeza;P16;44h semanais;Diurno;12/08/2025;25/09/2025;Término do contrato de experiência;
+01824;Raquel Ramos Ribeiro;F;02/06/1983;9,3;Auxiliar de Limpeza;P21;44h semanais;Diurno;12/08/2025;03/09/2025;Pedido de demissão;Escala de trabalho
+01825;Adriana Correia Martins;F;12/11/1976;12,2;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;13/08/2025;01/09/2024;Pedido de demissão;Escala de trabalho
+01826;Vanessa Farias Monteiro;F;02/06/2007;8,3;Auxiliar de Limpeza;P16;44h semanais;Diurno;13/08/2025;10/10/2025;Pedido de demissão;Distância ou transporte
+01827;Anderson Lopes Batista;M;16/09/1972;5,4;Auxiliar de Limpeza;P19;44h semanais;Diurno;13/08/2025;;;
+01828;Débora Cardoso Borges;F;04/06/2007;7,6;Auxiliar de Limpeza;P12;44h semanais;Diurno;15/08/2025;;;
+01829;Anderson Silva Duarte;M;23/04/1983;16,4;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;18/08/2025;;;
+01830;Silvana Teixeira Moraes;F;17/09/1985;3,7;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;18/08/2025;;;
+01831;Alex Cardoso Pinto;M;12/11/1983;8,1;Aux. Carga e Descarga;P06;44h semanais;Diurno;19/08/2025;;;
+01832;Regina Xavier Cunha;F;10/02/1992;22,1;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;19/08/2025;;;
+01833;Ricardo Farias Gomes;M;01/10/1985;17,1;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;19/08/2025;;;
+01833;Ricardo Farias Gomes;M;01/10/1985;17,1;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;19/08/2025;;;
+01834;Mateus Lima Santos;M;29/03/2001;12,4;Porteiro;P05;12x36;Diurno;20/08/2025;;;
+01835;Leandro Santos Ribeiro;M;02/11/1989;15,4;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;21/08/2025;28/08/2025;Dispensa por justa causa;
+01836;Alex Pinto Cunha;M;11/06/2007;9,4;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;22/08/2025;;;
+01837;Lucas Batista Rocha;M;18/05/2007;9,4;Aux. Carga e Descarga;P06;44h semanais;Diurno;28/08/2025;;;
+01838;Vinícius Cunha Marques;M;02/05/1978;9,8;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;01/09/2025;;;
+01839;Silvana Costa Barbosa;F;17/06/1985;8,3;Auxiliar de Limpeza;P08;44h semanais;Diurno;01/09/2025;;;
+01840;Henrique Ferreira Alves;M;23/03/1992;22,5;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;02/09/2025;16/10/2025;Término do contrato de experiência;
+01841;Anderson Gomes Freitas;M;17/06/2003;7,4;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;08/09/2025;;;
+01842;Carla Nascimento Reis;F;10/09/1991;2,3;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;10/09/2025;;;
+01843;Neide Batista Freitas;F;27/02/2003;12,8;Copeiro;P21;44h semanais;Diurno;10/09/2025;24/10/2025;Término do contrato de experiência;
+01844;Carla Alves Santana;F;09/05/1976;4,0;Auxiliar de Limpeza;P16;44h semanais;Diurno;15/09/2025;13/12/2025;Término do contrato de experiência;
+01845;Davi Silva Oliveira;M;16/03/1998;12,8;Aux. Carga e Descarga;P16;44h semanais;Diurno;15/09/2025;;;
+01846;Jair Nunes Mendes;M;08/09/1990;23,2;Auxiliar de Limpeza;P15;44h semanais;Diurno;16/09/2025;30/10/2025;Término do contrato de experiência;
+01847;Marcos Araújo Melo;M;07/10/1995;7,8;Auxiliar de Limpeza;P16;44h semanais;Diurno;17/09/2025;31/10/2025;Término do contrato de experiência;
+01848;José Teixeira Lima;M;13/06/1973;7,6;Auxiliar de Limpeza;P21;44h semanais;Diurno;17/09/2025;;;
+01849;Renato Barbosa Santana;M;13/12/1983;13,0;Auxiliar de Limpeza;P19;44h semanais;Diurno;18/09/2025;01/11/2025;Término do contrato de experiência;
+01850;Luiz Reis Carvalho;M;08/09/1996;8,4;Auxiliar de Limpeza Hospitalar;P13;12x36;Noturno;22/09/2025;;;
+01851;Jaqueline Gonçalves Cunha;F;23/09/1965;7,5;Auxiliar de Limpeza;P09;44h semanais;Diurno;23/09/2025;;;
+01852;  LUANA MENDES REIS;F;22/05/1976;5,0;Auxiliar de Limpeza;P21;44h semanais;Diurno;25/09/2025;;;
+01853;Fernando Ribeiro Costa;M;22/11/2004;17,7;Porteiro;P16;12x36;Noturno;29/09/2025;06/10/2025;Pedido de demissão;Distância ou transporte
+01854;Beatriz Castro Ribeiro;F;23/03/1987;9,2;Auxiliar de Limpeza;P21;44h semanais;Diurno;29/09/2025;03/11/2025;Dispensa sem justa causa;
+01855;  CRISTIANE CAMPOS REIS;F;08/12/2005;10,8;Auxiliar de Limpeza;P15;44h semanais;Diurno;01/10/2025;;;
+01856;Renata Freitas Monteiro;F;28/11/1991;16,6;Aux. de Limpeza;P16;44h semanais;Diurno;01/10/2025;;;
+01857;Silvana Nunes Rodrigues;F;04/02/1985;8,1;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;02/10/2025;;;
+01858;Fernanda Borges Campos;F;01/10/2004;9,4;Auxiliar de Limpeza Hospitalar;P13;44h semanais;Diurno;02/10/2025;30/12/2025;Término do contrato de experiência;
+01859;Antônio Santana Pereira;M;01/08/1978;11,4;Recepcionista;P03;44h semanais;Diurno;06/10/2025;;;
+01860;Priscila Castro Almeida;F;27/09/1994;11,5;Copeiro;P10;44h semanais;Diurno;06/10/2025;;;
+01861;  ALAN GOMES GONÇALVES;M;10/07/1991;11,3;Porteiro;P17;12x36;Noturno;06/10/2025;;;
+01862;Jorge Borges Dias;M;12/12/1998;4,9;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;10/10/2025;;;
+01863;Maurício Cunha Pinto;M;29/04/1988;6,3;Aux. Carga e Descarga;P06;44h semanais;Diurno;13/10/2025;26/11/2025;Término do contrato de experiência;
+01864;Daniel Gomes Ferreira;M;19/04/1980;14,1;Auxiliar de Limpeza;P11;44h semanais;Diurno;13/10/2025;;;
+01865;Sérgio Barros Cunha;M;29/08/1977;18,5;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;13/10/2025;;;
+01866;  DIEGO OLIVEIRA CAMPOS;M;18/11/1992;17,9;Auxiliar de Carga e Descarga;P16;44h semanais;Diurno;14/10/2025;;;
+01867;Pedro Gomes Farias;M;11/12/1990;8,4;Porteiro;P16;12x36;Noturno;20/10/2025;;;
+01868;Letícia Gonçalves Sousa;F;14/03/1995;7,2;Auxiliar de Limpeza Hospitalar;P20;44h semanais;Diurno;20/10/2025;;;
+01869;Gustavo Almeida Moreira;M;02/03/1999;4,2;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;27/10/2025;;;
+01870;Juliana Campos Cardoso;F;07/05/1977;28,1;Aux. de Limpeza;P17;44h semanais;Diurno;27/10/2025;;;
+01871;Maria Marques Borges;F;17/04/1998;3,7;Auxiliar de Limpeza;P16;44h semanais;Diurno;28/10/2025;;;
+01872;Kelly Sousa Cardoso;F;29/05/1996;18,5;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;30/10/2025;16/12/2025;Pedido de demissão;
+01873;Mateus Barbosa Silva;M;20/08/2007;16,5;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;31/10/2025;;;
+01874;Maurício Correia Ramos;M;16/04/1987;14,6;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;03/11/2025;;;
+01875;Marcelo Pereira Almeida;M;30/09/1992;14,4;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;03/11/2025;;;
+01876;Ivone Alves Silva;F;19/12/1989;10,8;Auxiliar de Limpeza;P21;44h semanais;Diurno;03/11/2025;;;
+01877;  REGINA CARVALHO MIRANDA;F;10/07/1968;14,0;Porteiro;P23;12x36;Noturno;03/11/2025;;;
+01878;Gisele Dias Pereira;F;01/02/2005;22,6;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;06/11/2025;;;
+01879;  LUANA REIS CASTRO;F;03/11/1985;3,6;Auxiliar de Limpeza;P22;44h semanais;Diurno;10/11/2025;;;
+01880;José Rodrigues Barros;M;04/10/1978;19,5;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;12/11/2025;17/12/2025;Pedido de demissão;Distância ou transporte
+01881;Jorge Soares Gomes;M;01/09/2007;20,1;Auxiliar de Limpeza;P15;44h semanais;Diurno;12/11/2025;;;
+01882;Débora Batista Santana;F;06/09/2007;6,1;Auxiliar de Limpeza;P16;44h semanais;Diurno;17/11/2025;;;
+01883;Kelly Monteiro Mendes;F;24/05/1979;8,1;Auxiliar de Limpeza;P21;44h semanais;Diurno;17/11/2025;22/12/2025;Dispensa sem justa causa;
+01884;Amanda Miranda Melo;F;19/05/1987;20,0;Copeiro;P21;44h semanais;Diurno;17/11/2025;;;
+01884;Amanda Miranda Melo;F;19/05/1987;20,0;Copeiro;P21;44h semanais;Diurno;17/11/2025;;;
+01885;Renato Borges Machado;M;25/07/1989;10,4;Aux. Carga e Descarga;P06;44h semanais;Diurno;18/11/2025;;;
+01886;Cleiton Cunha Costa;M;23/08/2004;5,5;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;21/11/2025;;;
+01887;Francisco Nunes Pinto;M;19/06/1980;20,2;Auxiliar de Limpeza;P04;44h semanais;Diurno;24/11/2025;;;
+01888;Natália Machado Santana;F;09/11/1989;8,0;Auxiliar de Limpeza;P19;44h semanais;Diurno;24/11/2025;;;
+01889;Pedro Rodrigues Lopes;M;11/10/2001;4,2;Aux. Carga e Descarga;P05;44h semanais;Diurno;27/11/2025;;;
+01890;Gisele Reis Macedo;F;22/10/1996;2,5;Auxiliar de Limpeza Hospitalar;P18;44h semanais;Diurno;28/11/2025;;;
+01891;Daniel Machado Gomes;M;28/05/1986;3,0;Auxiliar de Carga e Descarga;P14;44h semanais;Diurno;01/12/2025;;;
+01892;Neide Mendes Cardoso;F;22/12/1996;7,5;Auxiliar de Limpeza Hospitalar;P13;12x36;Diurno;03/12/2025;;;
+01893;Priscila Xavier Gonçalves;F;23/02/1989;7,0;Auxiliar de Limpeza;P21;44h semanais;Diurno;04/12/2025;15/12/2025;Pedido de demissão;Relação com a liderança
+01894;Rafael Pinto Ramos;M;08/03/1984;11,1;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;08/12/2025;;;
+01895;Lucimar Monteiro Pereira;F;27/09/2007;4,1;Auxiliar de Limpeza Hospitalar;P07;44h semanais;Diurno;08/12/2025;;;
+01896;Davi Costa Cardoso;M;20/09/1976;4,4;Auxiliar de Limpeza;P09;44h semanais;Diurno;08/12/2025;;;
+01897;Sérgio Miranda Barros;M;09/07/1976;3,2;Porteiro;P16;12x36;Diurno;10/12/2025;;;
+01898;Márcio Silva Freitas;M;01/10/2007;13,2;Auxiliar de Limpeza;P06;44h semanais;Diurno;12/12/2025;;;
+01899;Cleiton Ferreira Lima;M;05/10/2007;7,2;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;16/12/2025;;;
+01900;Adriano Araújo Correia;M;23/08/1988;5,5;Porteiro;P23;12x36;Diurno;17/12/2025;;;
+01901;Rodrigo Lima Reis;M;30/05/1997;9,1;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;18/12/2025;;;
+01902;Eduardo Sousa Batista;M;12/09/1986;10,8;Auxiliar de Carga e Descarga;P05;44h semanais;Diurno;19/12/2025;;;
+01903;Elias Carvalho Nunes;M;14/01/2002;9,6;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;19/12/2025;;;
+01903;Elias Carvalho Nunes;M;14/01/2002;9,6;Auxiliar de Carga e Descarga;P06;44h semanais;Diurno;19/12/2025;;;
+01904;Antônio Moreira Campos;M;14/04/2006;1,4;Encarregado de Equipe;P23;44h semanais;Diurno;19/12/2025;;;
+01905;Fernando Borges Barros;M;01/09/1987;4,0;Auxiliar de Limpeza;P16;44h semanais;Diurno;22/12/2025;;;
+01906;Elaine Santos Ferreira;F;10/02/1992;8,1;Auxiliar de Limpeza Hospitalar;P07;12x36;Noturno;26/12/2025;;;
+01907;Luiz Nascimento Santana;M;26/06/1982;9,2;Auxiliar de Limpeza;P21;44h semanais;Diurno;29/12/2025;;;
