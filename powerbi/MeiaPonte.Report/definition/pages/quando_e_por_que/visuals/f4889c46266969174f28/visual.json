@@ -42,11 +42,12 @@
                       "Entity": "dPostos"
                     }
                   },
-                  "Property": "Gestor"
+                  "Property": "Gestor Resumido"
                 }
               },
-              "queryRef": "dPostos.Gestor",
-              "nativeQueryRef": "Gestor"
+              "queryRef": "dPostos.Gestor Resumido",
+              "nativeQueryRef": "Gestor Resumido",
+              "displayName": "Gestor"
             }
           ]
         },
@@ -201,6 +202,39 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rowHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
                 }
               }
             }

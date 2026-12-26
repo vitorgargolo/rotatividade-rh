@@ -3,9 +3,9 @@
   "name": "03ddbf1ba3697bf54669",
   "position": {
     "x": 664,
-    "y": 522,
+    "y": 536,
     "z": 28000,
-    "height": 100,
+    "height": 104,
     "width": 584,
     "tabOrder": 28000
   },
@@ -107,7 +107,37 @@
                   "Value": "6D"
                 }
               }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'fixedWidth'"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
             }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "545D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Pictograma 90 Dias"
           }
         }
       ],
@@ -187,6 +217,19 @@
         }
       ],
       "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
         {
           "properties": {
             "show": {

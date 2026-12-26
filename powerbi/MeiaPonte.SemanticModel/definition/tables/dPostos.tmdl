@@ -32,6 +32,11 @@ table dPostos
 		summarizeBy: none
 		sourceColumn: Gestor
 
+	column 'Gestor Resumido'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Gestor Resumido
+
 	column 'Início do Contrato'
 		dataType: dateTime
 		formatString: dd/mm/yyyy
@@ -61,7 +66,8 @@ table dPostos
 				    InicioConvertido = Table.TransformColumns(Expandido, {{"data_inicio_contrato", each Date.FromText(_, [Format = "yyyy-MM-dd", Culture = "pt-BR"]), type date}}),
 				    VagasNumericas = Table.TransformColumnTypes(InicioConvertido, {{"vagas_contratadas", Int64.Type}}, "pt-BR"),
 				    Contrato = Table.AddColumn(VagasNumericas, "Contrato", each if [data_inicio_contrato] >= #date(2025, 1, 1) then "Iniciado em 2025" else "Já existia", type text),
-				    SemCodigoGestor = Table.RemoveColumns(Contrato, {"cod_gestor"}),
+				    GestorResumido = Table.AddColumn(Contrato, "Gestor Resumido", each Text.BeforeDelimiter([nome_gestor], " "), type text),
+				    SemCodigoGestor = Table.RemoveColumns(GestorResumido, {"cod_gestor"}),
 				    NomesAmigaveis = Table.RenameColumns(SemCodigoGestor, {
 				        {"cod_posto", "Código Posto"}, {"nome_posto", "Posto"}, {"cnpj_cliente", "CNPJ do Cliente"}, {"segmento", "Segmento"}, {"cidade", "Cidade"},
 				        {"nome_gestor", "Gestor"}, {"data_inicio_contrato", "Início do Contrato"}, {"vagas_contratadas", "Vagas Contratadas"}})

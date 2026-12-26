@@ -223,7 +223,7 @@
             "innerPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "28L"
+                  "Value": "20L"
                 }
               }
             },
@@ -240,6 +240,13 @@
       "valueAxis": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
@@ -262,13 +269,6 @@
                       "Value": "'#6B5A6C'"
                     }
                   }
-                }
-              }
-            },
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
                 }
               }
             },
