@@ -86,7 +86,7 @@ Uso IA como apoio para trazer eficiência, conferência e automatização para a
 ```text
 dados/brutos/    6 CSVs como saíram do sistema, com os problemas de qualidade
 dados/           banco SQLite já tratado
-analise/         notebook com a análise comentada
+analise/         notebook com a análise comentada e identidade visual dos gráficos
 sql/             8 consultas, uma por pergunta de negócio
 powerbi/         projeto do Power BI (.pbip), com modelo e relatório em texto
 scripts/         geração da base, limpeza e conferência
