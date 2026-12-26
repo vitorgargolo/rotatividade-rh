@@ -2,18 +2,18 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "2975299d77d670b1fc4b",
   "position": {
-    "x": 746,
-    "y": 666,
+    "x": 664,
+    "y": 536,
     "z": 32000,
-    "height": 24,
-    "width": 500,
+    "height": 104,
+    "width": 584,
     "tabOrder": 32000
   },
   "visual": {
-    "visualType": "cardVisual",
+    "visualType": "tableEx",
     "query": {
       "queryState": {
-        "Data": {
+        "Values": {
           "projections": [
             {
               "field": {
@@ -23,228 +23,164 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Texto Distância"
+                  "Property": "Pictograma 90 Dias"
                 }
               },
-              "queryRef": "_Medidas.Texto Distância",
-              "nativeQueryRef": "Texto Distância"
+              "queryRef": "_Medidas.Pictograma 90 Dias",
+              "nativeQueryRef": "Pictograma 90 Dias",
+              "displayName": " "
             }
           ]
         }
       }
     },
     "objects": {
-      "value": [
+      "grid": [
         {
           "properties": {
-            "fontSize": {
+            "imageHeight": {
               "expr": {
                 "Literal": {
-                  "Value": "9.5D"
+                  "Value": "62D"
                 }
               }
             },
-            "fontFamily": {
+            "imageWidth": {
               "expr": {
                 "Literal": {
-                  "Value": "'Segoe UI'"
+                  "Value": "526D"
                 }
               }
             },
+            "gridHorizontal": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "gridVertical": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            },
+            "outlineWeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "outlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
             "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6B5A6C'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
               }
             },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
                 }
               }
             },
-            "horizontalAlignment": {
+            "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "'left'"
+                  "Value": "6D"
                 }
               }
             },
-            "showBlankAs": {
+            "outlineWeight": {
               "expr": {
                 "Literal": {
-                  "Value": "' '"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
-      "label": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
-      "padding": [
-        {
-          "properties": {
-            "paddingIndividual": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "0D"
                 }
               }
             },
-            "topMargin": {
-              "expr": {
-                "Literal": {
-                  "Value": "0L"
+            "outlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
                 }
               }
             },
-            "bottomMargin": {
+            "columnAdjustment": {
               "expr": {
                 "Literal": {
-                  "Value": "0L"
+                  "Value": "'fixedWidth'"
                 }
               }
             },
-            "leftMargin": {
-              "expr": {
-                "Literal": {
-                  "Value": "0L"
-                }
-              }
-            },
-            "rightMargin": {
-              "expr": {
-                "Literal": {
-                  "Value": "0L"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
-      "outline": [
-        {
-          "properties": {
-            "show": {
+            "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
                   "Value": "false"
                 }
               }
             }
-          },
-          "selector": {
-            "id": "default"
           }
         }
       ],
-      "fillCustom": [
+      "columnWidth": [
         {
           "properties": {
-            "show": {
+            "value": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "transparency": {
-              "expr": {
-                "Literal": {
-                  "Value": "100D"
+                  "Value": "545D"
                 }
               }
             }
           },
           "selector": {
-            "id": "default"
+            "metadata": "_Medidas.Pictograma 90 Dias"
           }
         }
       ],
-      "accentBar": [
+      "total": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
-      "divider": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
-      "layout": [
-        {
-          "properties": {
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'top'"
-                }
-              }
-            },
-            "columnCount": {
-              "expr": {
-                "Literal": {
-                  "Value": "1L"
-                }
-              }
-            },
-            "cellPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "0L"
-                }
-              }
-            },
-            "backgroundShow": {
+            "totals": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -309,33 +245,10 @@
             "left": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "8D"
                 }
               }
             }
-          }
-        }
-      ],
-      "spacing": [
-        {
-          "properties": {
-            "customizeSpacing": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "verticalSpacing": {
-              "expr": {
-                "Literal": {
-                  "Value": "2D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
           }
         }
       ],
@@ -371,7 +284,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Evasão de quem mora longe do posto'"
+                  "Value": "'Dez pessoas, com as que saem em até 90 dias em coral'"
                 }
               }
             }

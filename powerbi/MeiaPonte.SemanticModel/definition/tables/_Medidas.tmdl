@@ -146,9 +146,9 @@ table _Medidas
 		formatString: #,0
 		displayFolder: 6 Absenteísmo
 
-	/// Horas da escala, sem férias.
+	/// Horas da escala no mês, sem férias. Ignora o dia da semana, porque a folha só traz o total do mês.
 	measure 'Horas Previstas' =
-			SUM ( fEfetivoMensal[Horas Previstas] )
+			CALCULATE ( SUM ( fEfetivoMensal[Horas Previstas] ), REMOVEFILTERS ( dCalendario[Dia da Semana], dCalendario[Dia Número] ) )
 		formatString: #,0
 		displayFolder: 6 Absenteísmo
 
@@ -158,12 +158,11 @@ table _Medidas
 		formatString: 0.0%;-0.0%;0.0%
 		displayFolder: 6 Absenteísmo
 
-	/// Absenteísmo do mesmo período do ano anterior.
+	/// Absenteísmo do ano anterior, nos mesmos meses e dias da semana.
 	measure 'Absenteísmo Ano Anterior %' =
-			IF (
-			    HASONEVALUE ( dCalendario[Ano] ),
-			    CALCULATE ( [Absenteísmo %], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
-			)
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			RETURN
+			    IF ( HASONEVALUE ( dCalendario[Ano] ), CALCULATE ( [Absenteísmo %], dCalendario[Ano] = AnoAnterior ) )
 		formatString: 0.0%;-0.0%;0.0%
 		displayFolder: 6 Absenteísmo
 
@@ -236,29 +235,41 @@ table _Medidas
 		formatString: 0%
 		displayFolder: 3 Ajuste por cargo
 
-	/// Admitidos que já tiveram 90 dias para serem observados. Não depende do ano selecionado.
+	/// Admitidos que já tiveram 90 dias para serem observados. Não depende do ano; o mês filtra a admissão.
 	measure 'Admitidos Observados' =
-			CALCULATE (
-			    DISTINCTCOUNT ( fEfetivoMensal[Matrícula] ),
-			    REMOVEFILTERS ( dCalendario ),
-			    KEEPFILTERS (
-			        dFuncionarios[Data de Admissão] >= DATE ( 2024, 1, 1 )
-			            && dFuncionarios[Data de Admissão] <= DATE ( 2025, 10, 2 )
+			VAR MesesSelecionados = VALUES ( dCalendario[Mês Número] )
+			RETURN
+			    CALCULATE (
+			        DISTINCTCOUNT ( fEfetivoMensal[Matrícula] ),
+			        REMOVEFILTERS ( dCalendario ),
+			        KEEPFILTERS (
+			            FILTER (
+			                ALL ( dFuncionarios[Data de Admissão] ),
+			                dFuncionarios[Data de Admissão] >= DATE ( 2024, 1, 1 )
+			                    && dFuncionarios[Data de Admissão] <= DATE ( 2025, 10, 2 )
+			                    && MONTH ( dFuncionarios[Data de Admissão] ) IN MesesSelecionados
+			            )
+			        )
 			    )
-			)
 		formatString: #,0
 		displayFolder: 5 Perfil da saída
 
 	/// Admitidos observados que saíram em até 90 dias.
 	measure 'Admitidos que Saíram em 90 Dias' =
-			CALCULATE (
-			    [Saídas até 90 Dias],
-			    REMOVEFILTERS ( dCalendario ),
-			    KEEPFILTERS (
-			        dFuncionarios[Data de Admissão] >= DATE ( 2024, 1, 1 )
-			            && dFuncionarios[Data de Admissão] <= DATE ( 2025, 10, 2 )
+			VAR MesesSelecionados = VALUES ( dCalendario[Mês Número] )
+			RETURN
+			    CALCULATE (
+			        [Saídas até 90 Dias],
+			        REMOVEFILTERS ( dCalendario ),
+			        KEEPFILTERS (
+			            FILTER (
+			                ALL ( dFuncionarios[Data de Admissão] ),
+			                dFuncionarios[Data de Admissão] >= DATE ( 2024, 1, 1 )
+			                    && dFuncionarios[Data de Admissão] <= DATE ( 2025, 10, 2 )
+			                    && MONTH ( dFuncionarios[Data de Admissão] ) IN MesesSelecionados
+			            )
+			        )
 			    )
-			)
 		formatString: #,0
 		displayFolder: 5 Perfil da saída
 
@@ -325,7 +336,15 @@ table _Medidas
 
 	/// Frase de apoio do pictograma.
 	measure 'Texto Admitidos' =
-			[Admitidos que Saíram em 90 Dias] + 0 & " de " & [Admitidos Observados] + 0 & " admitidos saíram no período de experiência."
+			VAR MesUnico = SELECTEDVALUE ( dCalendario[Mês] )
+			RETURN
+			    IF (
+			        ISBLANK ( [Evasão em 90 Dias %] ),
+			        "Nenhum admitido nesta seleção.",
+			        [Admitidos que Saíram em 90 Dias] + 0 & " de " & [Admitidos Observados] & " admitidos"
+			            & IF ( NOT ISBLANK ( MesUnico ), " em " & MesUnico )
+			            & " saíram no período de experiência."
+			    )
 		displayFolder: 7 Aparência
 
 	/// Frase com a evasão de quem mora longe do posto.
@@ -399,6 +418,7 @@ table _Medidas
 	measure 'Visão Completa' =
 			NOT ISFILTERED ( dPostos ) && NOT ISFILTERED ( dFuncionarios ) && NOT ISFILTERED ( fDesligamentos )
 			    && SELECTEDVALUE ( dCalendario[Ano] ) = 2025
+			    && NOT ISFILTERED ( dCalendario[Dia da Semana] )
 			    && [Meses no Período] = 12
 		displayFolder: 7 Aparência
 
@@ -435,33 +455,57 @@ table _Medidas
 
 	/// Apoio do título da página 2.
 	measure 'Subtítulo Concentração' =
+			VAR PostoUnico = SELECTEDVALUE ( dPostos[Posto] )
 			VAR GestorUnico = SELECTEDVALUE ( dPostos[Gestor] )
 			RETURN
 			    SWITCH (
 			        TRUE (),
 			        [Visão Completa], "Descontado o tipo de cargo, a equipe de Wagner Pacheco perde 69% mais gente do que o esperado, nos dois anos.",
-			        NOT ISBLANK ( GestorUnico ), "Equipe de " & GestorUnico & ". Valores do filtro selecionado.",
+			        NOT ISBLANK ( PostoUnico ), PostoUnico & ", equipe de " & GestorUnico & ".",
+			        NOT ISBLANK ( GestorUnico ), "Equipe de " & GestorUnico & ".",
 			        "Valores do filtro selecionado."
 			    )
 		displayFolder: 7 Aparência
 
 	/// Título da página 3, que acompanha os filtros.
 	measure 'Título Tempo de Casa' =
-			IF (
-			    ISBLANK ( [Desligamentos] ),
-			    "Nenhuma saída em 2025 neste filtro",
-			    FORMAT ( [Saídas até 90 Dias %] + 0, "0%", "pt-BR" ) & " das saídas de 2025 acontecem nos primeiros 90 dias"
-			)
+			VAR Saidas = [Desligamentos]
+			VAR Quantas = Saidas & IF ( Saidas = 1, " saída", " saídas" ) & " em 2025"
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( Saidas ), "Nenhuma saída em 2025 nesta seleção",
+			        [Visão Completa], FORMAT ( [Saídas até 90 Dias %], "0%", "pt-BR" ) & " das saídas de 2025 acontecem nos primeiros 90 dias",
+			        ISFILTERED ( fDesligamentos[Tempo de Casa] ) && HASONEVALUE ( fDesligamentos[Tempo de Casa] ),
+			            Quantas & " com " & LOWER ( SELECTEDVALUE ( fDesligamentos[Tempo de Casa] ) ) & " de casa",
+			        Quantas & ", " & FORMAT ( [Saídas até 90 Dias %] + 0, "0%", "pt-BR" ) & " nos primeiros 90 dias"
+			    )
 		displayFolder: 7 Aparência
 
 	/// Apoio do título da página 3.
 	measure 'Subtítulo Tempo de Casa' =
-			IF ( [Visão Completa], "Relação com a liderança pesa 30% nos pedidos da equipe de Wagner Pacheco, contra 7% nas demais.", "Valores do filtro selecionado." )
+			SWITCH (
+			    TRUE (),
+			    [Visão Completa], "Relação com a liderança pesa 30% nos pedidos da equipe de Wagner Pacheco, contra 7% nas demais.",
+			    ISFILTERED ( fDesligamentos[Tipo de Desligamento] ) && HASONEVALUE ( fDesligamentos[Tipo de Desligamento] ),
+			        "Seleção: " & SELECTEDVALUE ( fDesligamentos[Tipo de Desligamento] ) & ".",
+			    ISFILTERED ( fDesligamentos[Motivo da Saída] ) && HASONEVALUE ( fDesligamentos[Motivo da Saída] ),
+			        "Seleção: " & SELECTEDVALUE ( fDesligamentos[Motivo da Saída] ) & ", entre os pedidos de demissão.",
+			    "Valores do filtro selecionado."
+			)
 		displayFolder: 7 Aparência
 
 	/// Título da página 4, que acompanha os filtros.
 	measure 'Título Absenteísmo' =
-			"O absenteísmo ficou em " & FORMAT ( [Absenteísmo %] + 0, "0.0%", "pt-BR" ) & IF ( [Visão Completa], ", mas chega a 5,1% em uma equipe" )
+			VAR Taxa = FORMAT ( [Absenteísmo %] + 0, "0.0%", "pt-BR" )
+			VAR DiaUnico = IF ( ISFILTERED ( dCalendario[Dia da Semana] ), SELECTEDVALUE ( dCalendario[Dia da Semana] ) )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        [Visão Completa], "O absenteísmo ficou em " & Taxa & ", mas chega a 5,1% em uma equipe",
+			        NOT ISBLANK ( DiaUnico ), "Ausências que começam em " & DiaUnico & ": " & Taxa & " das horas previstas",
+			        "O absenteísmo ficou em " & Taxa
+			    )
 		displayFolder: 7 Aparência
 
 	/// Apoio do título da página 4.
@@ -487,6 +531,47 @@ table _Medidas
 	/// Fim do eixo com folga, para o rótulo caber fora da maior barra.
 	measure 'Eixo dos Gestores' =
 			1.4 * MAXX ( VALUES ( dPostos[Gestor] ), [Absenteísmo %] )
+		displayFolder: 7 Aparência
+
+	/// Mensagem que aparece atrás do gráfico quando ele fica vazio.
+	measure 'Aviso Saídas no Ano' =
+			IF ( ISBLANK ( [Desligamentos] ), "Nenhuma saída nesta seleção." )
+		displayFolder: 7 Aparência
+
+	/// Mensagem para os gráficos que comparam os dois anos.
+	measure 'Aviso Saídas' =
+			IF ( ISBLANK ( [Desligamentos] ) && ISBLANK ( [Desligamentos Ano Anterior] ), "Nenhuma saída nesta seleção." )
+		displayFolder: 7 Aparência
+
+	/// Explica por que o mapa de motivos ficou vazio.
+	measure 'Aviso Motivos' =
+			IF (
+			    ISBLANK ( [Pedidos com Motivo] ),
+			    IF (
+			        ISFILTERED ( fDesligamentos[Tipo de Desligamento] )
+			            && SELECTEDVALUE ( fDesligamentos[Tipo de Desligamento] ) <> "Pedido de demissão",
+			        "O motivo só é registrado em pedidos de demissão.",
+			        "Nenhum pedido com motivo informado nesta seleção."
+			    )
+			)
+		displayFolder: 7 Aparência
+
+	/// Explica por que o mapa de turnover ficou vazio.
+	measure 'Aviso Turnover por Cargo' =
+			IF (
+			    ISBLANK ( MAXX ( CROSSJOIN ( VALUES ( dPostos[Gestor] ), VALUES ( dFuncionarios[Cargo Resumido] ) ), [Turnover com 5 ou Mais %] ) ),
+			    "Nenhum cargo com 5 pessoas ou mais nesta seleção."
+			)
+		displayFolder: 7 Aparência
+
+	/// Mensagem para os gráficos de absenteísmo.
+	measure 'Aviso Ausências' =
+			IF ( ISBLANK ( [Horas Ausentes] ), "Nenhuma ausência nesta seleção." )
+		displayFolder: 7 Aparência
+
+	/// Mensagem para o gráfico de dias da semana.
+	measure 'Aviso Faltas' =
+			IF ( ISBLANK ( [Faltas Injustificadas] ), "Nenhuma falta injustificada nesta seleção." )
 		displayFolder: 7 Aparência
 
 	column Auxiliar

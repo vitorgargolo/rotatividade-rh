@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "8aae5a3beea5541a2322",
   "position": {
-    "x": 656,
+    "x": 24,
     "y": 170,
     "z": 9000,
     "height": 256,
-    "width": 600,
+    "width": 616,
     "tabOrder": 9000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dPostos"
+                      "Entity": "dCalendario"
                     }
                   },
-                  "Property": "Gestor"
+                  "Property": "Mês"
                 }
               },
-              "queryRef": "dPostos.Gestor",
-              "nativeQueryRef": "Gestor"
+              "queryRef": "dCalendario.Mês",
+              "nativeQueryRef": "Mês"
             }
           ]
         },
@@ -41,11 +41,27 @@
                       "Entity": "_Medidas"
                     }
                   },
+                  "Property": "Absenteísmo Ano Anterior %"
+                }
+              },
+              "queryRef": "_Medidas.Absenteísmo Ano Anterior %",
+              "nativeQueryRef": "Absenteísmo Ano Anterior %",
+              "displayName": "2024"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
                   "Property": "Absenteísmo %"
                 }
               },
               "queryRef": "_Medidas.Absenteísmo %",
-              "nativeQueryRef": "Absenteísmo %"
+              "nativeQueryRef": "Absenteísmo %",
+              "displayName": "2025"
             }
           ]
         }
@@ -54,16 +70,16 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Medidas"
+                    "Entity": "dCalendario"
                   }
                 },
-                "Property": "Absenteísmo %"
+                "Property": "Mês"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ],
         "isDefaultSort": false
@@ -77,13 +93,8 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "_Medidas"
-                        }
-                      },
-                      "Property": "Cor do Absenteísmo"
+                    "Literal": {
+                      "Value": "'#A892AB'"
                     }
                   }
                 }
@@ -91,13 +102,115 @@
             }
           },
           "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
+            "metadata": "_Medidas.Absenteísmo Ano Anterior %"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#7B3A78'"
+                    }
+                  }
                 }
               }
-            ]
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Absenteísmo %"
+          }
+        }
+      ],
+      "lineStyles": [
+        {
+          "properties": {
+            "areaShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "lineChartType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'linear'"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "strokeWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            },
+            "showMarker": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "areaShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "lineChartType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'linear'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Absenteísmo Ano Anterior %"
+          }
+        },
+        {
+          "properties": {
+            "strokeWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
+                }
+              }
+            },
+            "showMarker": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "areaShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "lineChartType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'linear'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Absenteísmo %"
           }
         }
       ],
@@ -107,7 +220,32 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'TopRight'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#6B5A6C'"
+                    }
+                  }
                 }
               }
             }
@@ -117,6 +255,13 @@
       "categoryAxis": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
@@ -136,23 +281,9 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2B1A2B'"
+                      "Value": "'#6B5A6C'"
                     }
                   }
-                }
-              }
-            },
-            "innerPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "35L"
-                }
-              }
-            },
-            "maxMarginFactor": {
-              "expr": {
-                "Literal": {
-                  "Value": "45L"
                 }
               }
             }
@@ -165,7 +296,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -194,13 +325,6 @@
                 }
               }
             },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
             "start": {
               "expr": {
                 "Literal": {
@@ -208,15 +332,10 @@
                 }
               }
             },
-            "end": {
+            "gridlineShow": {
               "expr": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Eixo dos Gestores"
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -229,104 +348,10 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#2B1A2B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Segoe UI Semibold'"
-                }
-              }
-            },
-            "labelPosition": {
-              "expr": {
-                "Literal": {
-                  "Value": "'OutsideEnd'"
-                }
-              }
-            },
-            "enableDetailDataLabel": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "detailContentType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Custom'"
-                }
-              }
-            },
-            "labelContentLayout": {
-              "expr": {
-                "Literal": {
-                  "Value": "'SingleLine'"
-                }
-              }
-            },
-            "detailFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "detailLabelPrecision": {
-              "expr": {
-                "Literal": {
-                  "Value": "0L"
+                  "Value": "false"
                 }
               }
             }
-          }
-        },
-        {
-          "properties": {
-            "dynamicLabelDetail": {
-              "expr": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Texto Absenteísmo"
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "_Medidas.Absenteísmo %",
-            "highlightMatching": 1
           }
         }
       ]
@@ -405,7 +430,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Absenteísmo por gestor em 2025'"
+                  "Value": "'Absenteísmo por mês'"
                 }
               }
             },
@@ -464,7 +489,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Em coral, 20% ou mais acima da média da empresa'"
+                  "Value": "'Horas ausentes sobre horas previstas na escala'"
                 }
               }
             },
@@ -502,7 +527,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Absenteísmo por gestor em 2025'"
+                  "Value": "'Absenteísmo por mês'"
                 }
               }
             }

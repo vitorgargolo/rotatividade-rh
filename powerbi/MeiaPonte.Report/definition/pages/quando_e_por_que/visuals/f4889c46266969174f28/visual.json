@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "f4889c46266969174f28",
   "position": {
-    "x": 656,
+    "x": 24,
     "y": 170,
     "z": 9000,
     "height": 256,
-    "width": 600,
+    "width": 616,
     "tabOrder": 9000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -23,11 +23,11 @@
                       "Entity": "fDesligamentos"
                     }
                   },
-                  "Property": "Tipo de Desligamento"
+                  "Property": "Tempo de Casa"
                 }
               },
-              "queryRef": "fDesligamentos.Tipo de Desligamento",
-              "nativeQueryRef": "Tipo de Desligamento"
+              "queryRef": "fDesligamentos.Tempo de Casa",
+              "nativeQueryRef": "Tempo de Casa"
             }
           ]
         },
@@ -70,16 +70,16 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Medidas"
+                    "Entity": "fDesligamentos"
                   }
                 },
-                "Property": "Desligamentos"
+                "Property": "Tempo de Casa"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ],
         "isDefaultSort": false
@@ -194,13 +194,6 @@
               "expr": {
                 "Literal": {
                   "Value": "20L"
-                }
-              }
-            },
-            "maxMarginFactor": {
-              "expr": {
-                "Literal": {
-                  "Value": "42L"
                 }
               }
             }
@@ -372,7 +365,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Desligamentos por tipo'"
+                  "Value": "'Desligamentos por tempo de casa'"
                 }
               }
             },
@@ -431,7 +424,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Como a pessoa saiu da empresa'"
+                  "Value": "'Quanto tempo a pessoa ficou na empresa'"
                 }
               }
             },
@@ -469,7 +462,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Desligamentos por tipo'"
+                  "Value": "'Desligamentos por tempo de casa'"
                 }
               }
             }

@@ -43,7 +43,7 @@ A empresa fornece limpeza, portaria, recepção e carga e descarga para outras e
 
 ## O painel
 
-São 4 páginas com a mesma identidade: ameixa para o ano selecionado, lilás para o ano anterior e coral só para o que pede atenção. A borda em arcos lembra a ponte do nome da empresa. Clicar em uma barra filtra os outros gráficos quando a comparação continua válida, e o título da página acompanha o filtro.
+São 4 páginas com a mesma identidade: ameixa para o ano selecionado, lilás para o ano anterior e coral só para o que pede atenção. A borda em arcos lembra a ponte do nome da empresa. Clicar em uma barra filtra todos os outros quadros da página, e o título acompanha a seleção. Se um quadro ficar sem dados, uma mensagem explica o motivo.
 
 | Onde se concentra | Quando e por que |
 | --- | --- |
@@ -75,7 +75,7 @@ Os valores são simulações simples e não devem ser somados, porque parte das 
 1. **Limpeza (Python e Power Query):** 9 cadastros e 96 ausências repetidos, datas em dois formatos, matrículas sem os zeros à esquerda, cargos com grafias diferentes, 14 lançamentos de horas 10 vezes maiores e 18 ausências posteriores ao desligamento. Sete desligamentos tinham o ano errado e foram corrigidos com a folha mensal, que mostra o último mês de cada pessoa.
 2. **Análise (Python com Pandas):** o notebook [`analise/analise_turnover.ipynb`](analise/analise_turnover.ipynb) traz média, mediana, quartis, desvio-padrão, correlação, coorte de admitidos e o índice ajustado por cargo.
 3. **Consultas (SQL):** 8 perguntas de negócio em SQLite, com CTE, LEFT JOIN, CASE e funções de janela.
-4. **Modelo e painel (Power BI):** 3 tabelas fato, 3 dimensões compartilhadas, 61 medidas DAX (34 de análise e 27 de apoio visual) e 4 páginas.
+4. **Modelo e painel (Power BI):** 3 tabelas fato, 3 dimensões compartilhadas, 67 medidas DAX (34 de análise e 33 de apoio visual) e 4 páginas.
 
 Dados de pessoas pedem cuidado, conforme a LGPD: o painel não recebe nome, sexo nem data de nascimento, e a base não guarda o diagnóstico dos atestados.
 

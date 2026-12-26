@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "d06c60f5f28e52664103",
   "position": {
-    "x": 796,
-    "y": 442,
+    "x": 656,
+    "y": 170,
     "z": 11000,
-    "height": 262,
-    "width": 460,
+    "height": 256,
+    "width": 600,
     "tabOrder": 11000
   },
   "visual": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dFuncionarios"
+                      "Entity": "fDesligamentos"
                     }
                   },
-                  "Property": "Distância até o Posto"
+                  "Property": "Tipo de Desligamento"
                 }
               },
-              "queryRef": "dFuncionarios.Distância até o Posto",
-              "nativeQueryRef": "Distância até o Posto"
+              "queryRef": "fDesligamentos.Tipo de Desligamento",
+              "nativeQueryRef": "Tipo de Desligamento"
             }
           ]
         },
@@ -41,11 +41,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Turnover Ano Anterior %"
+                  "Property": "Desligamentos Ano Anterior"
                 }
               },
-              "queryRef": "_Medidas.Turnover Ano Anterior %",
-              "nativeQueryRef": "Turnover Ano Anterior %",
+              "queryRef": "_Medidas.Desligamentos Ano Anterior",
+              "nativeQueryRef": "Desligamentos Ano Anterior",
               "displayName": "2024"
             },
             {
@@ -56,11 +56,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Turnover %"
+                  "Property": "Desligamentos"
                 }
               },
-              "queryRef": "_Medidas.Turnover %",
-              "nativeQueryRef": "Turnover %",
+              "queryRef": "_Medidas.Desligamentos",
+              "nativeQueryRef": "Desligamentos",
               "displayName": "2025"
             }
           ]
@@ -76,7 +76,7 @@
                     "Entity": "_Medidas"
                   }
                 },
-                "Property": "Turnover %"
+                "Property": "Desligamentos"
               }
             },
             "direction": "Descending"
@@ -102,7 +102,7 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Turnover Ano Anterior %"
+            "metadata": "_Medidas.Desligamentos Ano Anterior"
           }
         },
         {
@@ -120,7 +120,7 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Turnover %"
+            "metadata": "_Medidas.Desligamentos"
           }
         }
       ],
@@ -372,7 +372,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Turnover por distância'"
+                  "Value": "'Desligamentos por tipo'"
                 }
               }
             },
@@ -431,7 +431,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Distância entre a casa e o posto de trabalho'"
+                  "Value": "'Como a pessoa saiu da empresa'"
                 }
               }
             },
@@ -469,7 +469,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Turnover por distância'"
+                  "Value": "'Desligamentos por tipo'"
                 }
               }
             }
