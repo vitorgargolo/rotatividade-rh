@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "ef5d65be3adfdc3b65ba",
   "position": {
-    "x": 746,
+    "x": 676,
     "y": 644,
     "z": 30000,
-    "height": 24,
-    "width": 500,
+    "height": 44,
+    "width": 70,
     "tabOrder": 30000
   },
   "visual": {
@@ -23,11 +23,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Texto Admitidos"
+                  "Property": "Evasão em 90 Dias %"
                 }
               },
-              "queryRef": "_Medidas.Texto Admitidos",
-              "nativeQueryRef": "Texto Admitidos"
+              "queryRef": "_Medidas.Evasão em 90 Dias %",
+              "nativeQueryRef": "Evasão em 90 Dias %"
             }
           ]
         }
@@ -40,14 +40,14 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9.5D"
+                  "Value": "20D"
                 }
               }
             },
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Segoe UI'"
+                  "Value": "'Trebuchet MS'"
                 }
               }
             },
@@ -56,7 +56,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2B1A2B'"
+                      "Value": "'#B23620'"
                     }
                   }
                 }
@@ -65,7 +65,7 @@
             "bold": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -371,7 +371,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Admitidos que saíram em até 90 dias'"
+                  "Value": "'Parte dos admitidos que sai em até 90 dias'"
                 }
               }
             }

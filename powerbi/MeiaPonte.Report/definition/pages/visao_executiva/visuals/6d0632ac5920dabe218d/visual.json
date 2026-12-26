@@ -3,7 +3,7 @@
   "name": "6d0632ac5920dabe218d",
   "position": {
     "x": 746,
-    "y": 666,
+    "y": 644,
     "z": 31000,
     "height": 24,
     "width": 500,
@@ -23,11 +23,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Texto Distância"
+                  "Property": "Texto Admitidos"
                 }
               },
-              "queryRef": "_Medidas.Texto Distância",
-              "nativeQueryRef": "Texto Distância"
+              "queryRef": "_Medidas.Texto Admitidos",
+              "nativeQueryRef": "Texto Admitidos"
             }
           ]
         }
@@ -56,7 +56,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6B5A6C'"
+                      "Value": "'#2B1A2B'"
                     }
                   }
                 }
@@ -371,7 +371,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Evasão de quem mora longe do posto'"
+                  "Value": "'Admitidos que saíram em até 90 dias'"
                 }
               }
             }

@@ -2,18 +2,18 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "cf2f4813dd610f31073b",
   "position": {
-    "x": 540,
+    "x": 24,
     "y": 170,
     "z": 9000,
-    "height": 264,
-    "width": 716,
+    "height": 534,
+    "width": 500,
     "tabOrder": 9000
   },
   "visual": {
-    "visualType": "tableEx",
+    "visualType": "clusteredBarChart",
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -23,27 +23,16 @@
                       "Entity": "dPostos"
                     }
                   },
-                  "Property": "Gestor"
+                  "Property": "Posto"
                 }
               },
-              "queryRef": "dPostos.Gestor",
-              "nativeQueryRef": "Gestor"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Desvio do Esperado %"
-                }
-              },
-              "queryRef": "_Medidas.Desvio do Esperado %",
-              "nativeQueryRef": "Desvio do Esperado %",
-              "displayName": "Desvio do esperado"
-            },
+              "queryRef": "dPostos.Posto",
+              "nativeQueryRef": "Posto"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
             {
               "field": {
                 "Measure": {
@@ -56,38 +45,7 @@
                 }
               },
               "queryRef": "_Medidas.Desligamentos",
-              "nativeQueryRef": "Desligamentos",
-              "displayName": "Saídas"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Desligamentos Esperados"
-                }
-              },
-              "queryRef": "_Medidas.Desligamentos Esperados",
-              "nativeQueryRef": "Desligamentos Esperados",
-              "displayName": "Esperadas"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Desvio Ano Anterior %"
-                }
-              },
-              "queryRef": "_Medidas.Desvio Ano Anterior %",
-              "nativeQueryRef": "Desvio Ano Anterior %",
-              "displayName": "Desvio em 2024"
+              "nativeQueryRef": "Desligamentos"
             }
           ]
         }
@@ -102,7 +60,7 @@
                     "Entity": "_Medidas"
                   }
                 },
-                "Property": "Desvio do Esperado %"
+                "Property": "Desligamentos"
               }
             },
             "direction": "Descending"
@@ -112,17 +70,54 @@
       }
     },
     "objects": {
-      "columnHeaders": [
+      "dataPoint": [
         {
           "properties": {
-            "columnAdjustment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'fixedWidth'"
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_Medidas"
+                        }
+                      },
+                      "Property": "Cor do Posto"
+                    }
+                  }
                 }
               }
-            },
-            "autoSizeColumnWidth": {
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -136,19 +131,51 @@
                 }
               }
             },
-            "wordWrap": {
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2B1A2B'"
+                    }
+                  }
+                }
+              }
+            },
+            "innerPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "35L"
+                }
+              }
+            },
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "45L"
                 }
               }
             }
           }
         }
       ],
-      "values": [
+      "valueAxis": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
             "fontSize": {
               "expr": {
                 "Literal": {
@@ -156,183 +183,150 @@
                 }
               }
             },
-            "wordWrap": {
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#6B5A6C'"
+                    }
+                  }
+                }
+              }
+            },
+            "gridlineShow": {
               "expr": {
                 "Literal": {
                   "Value": "false"
                 }
               }
-            }
-          }
-        }
-      ],
-      "grid": [
-        {
-          "properties": {
-            "rowPadding": {
+            },
+            "start": {
               "expr": {
                 "Literal": {
-                  "Value": "3D"
+                  "Value": "0D"
+                }
+              }
+            },
+            "end": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Eixo dos Postos"
                 }
               }
             }
           }
         }
       ],
-      "columnWidth": [
+      "labels": [
         {
           "properties": {
-            "value": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "150D"
+                  "Value": "true"
                 }
               }
-            }
-          },
-          "selector": {
-            "metadata": "dPostos.Gestor"
-          }
-        },
-        {
-          "properties": {
-            "value": {
+            },
+            "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "200D"
+                  "Value": "10D"
                 }
               }
-            }
-          },
-          "selector": {
-            "metadata": "_Medidas.Desvio do Esperado %"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "80D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "_Medidas.Desligamentos"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "95D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "_Medidas.Desligamentos Esperados"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "125D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "_Medidas.Desvio Ano Anterior %"
-          }
-        }
-      ],
-      "total": [
-        {
-          "properties": {
-            "totals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "columnFormatting": [
-        {
-          "properties": {
-            "dataBars": {
-              "positiveColor": {
-                "solid": {
-                  "color": {
-                    "expr": {
-                      "Literal": {
-                        "Value": "'#E2553D'"
-                      }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2B1A2B'"
                     }
                   }
                 }
-              },
-              "negativeColor": {
-                "solid": {
-                  "color": {
-                    "expr": {
-                      "Literal": {
-                        "Value": "'#B58DB3'"
-                      }
-                    }
-                  }
-                }
-              },
-              "axisColor": {
-                "solid": {
-                  "color": {
-                    "expr": {
-                      "Literal": {
-                        "Value": "'#6B5A6C'"
-                      }
-                    }
-                  }
-                }
-              },
-              "reverseDirection": {
-                "expr": {
-                  "Literal": {
-                    "Value": "false"
-                  }
-                }
-              },
-              "hideText": {
-                "expr": {
-                  "Literal": {
-                    "Value": "false"
-                  }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
                 }
               }
-            }
-          },
-          "selector": {
-            "metadata": "_Medidas.Desvio do Esperado %"
-          }
-        },
-        {
-          "properties": {
-            "labelPrecision": {
+            },
+            "labelPosition": {
+              "expr": {
+                "Literal": {
+                  "Value": "'OutsideEnd'"
+                }
+              }
+            },
+            "enableDetailDataLabel": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "detailContentType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Custom'"
+                }
+              }
+            },
+            "labelContentLayout": {
+              "expr": {
+                "Literal": {
+                  "Value": "'SingleLine'"
+                }
+              }
+            },
+            "detailFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "detailLabelPrecision": {
               "expr": {
                 "Literal": {
                   "Value": "0L"
                 }
               }
             }
+          }
+        },
+        {
+          "properties": {
+            "dynamicLabelDetail": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Turnover %"
+                }
+              }
+            }
           },
           "selector": {
-            "metadata": "_Medidas.Desligamentos Esperados"
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "_Medidas.Desligamentos",
+            "highlightMatching": 1
           }
         }
       ]
@@ -411,7 +405,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Saídas acima ou abaixo do esperado para os cargos'"
+                  "Value": "'Postos com mais saídas'"
                 }
               }
             },
@@ -470,7 +464,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Esperado = cada cargo na média da empresa'"
+                  "Value": "'Até 9 postos, com as saídas e o turnover de cada um. Em coral, equipes 20% ou mais acima do esperado'"
                 }
               }
             },
@@ -508,7 +502,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Saídas acima ou abaixo do esperado para os cargos'"
+                  "Value": "'Postos com mais saídas'"
                 }
               }
             }
@@ -517,5 +511,111 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter1c207da61c0111a2491db6cc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dPostos"
+              }
+            },
+            "Property": "Posto"
+          }
+        },
+        "type": "TopN",
+        "howCreated": "User",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "subquery",
+              "Expression": {
+                "Subquery": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "d",
+                        "Entity": "dPostos",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "m",
+                        "Entity": "_Medidas",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "d"
+                            }
+                          },
+                          "Property": "Posto"
+                        },
+                        "Name": "field"
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 2,
+                        "Expression": {
+                          "Measure": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "m"
+                              }
+                            },
+                            "Property": "Desligamentos"
+                          }
+                        }
+                      }
+                    ],
+                    "Top": 9
+                  }
+                }
+              },
+              "Type": 2
+            },
+            {
+              "Name": "d",
+              "Entity": "dPostos",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "d"
+                          }
+                        },
+                        "Property": "Posto"
+                      }
+                    }
+                  ],
+                  "Table": {
+                    "SourceRef": {
+                      "Source": "subquery"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

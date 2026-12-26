@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "8aae5a3beea5541a2322",
   "position": {
-    "x": 24,
-    "y": 442,
+    "x": 656,
+    "y": 170,
     "z": 9000,
-    "height": 262,
-    "width": 616,
+    "height": 256,
+    "width": 600,
     "tabOrder": 9000
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "clusteredBarChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dCalendario"
+                      "Entity": "dPostos"
                     }
                   },
-                  "Property": "Dia da Semana"
+                  "Property": "Gestor"
                 }
               },
-              "queryRef": "dCalendario.Dia da Semana",
-              "nativeQueryRef": "Dia da Semana"
+              "queryRef": "dPostos.Gestor",
+              "nativeQueryRef": "Gestor"
             }
           ]
         },
@@ -41,11 +41,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Faltas Injustificadas"
+                  "Property": "Absenteísmo %"
                 }
               },
-              "queryRef": "_Medidas.Faltas Injustificadas",
-              "nativeQueryRef": "Faltas Injustificadas"
+              "queryRef": "_Medidas.Absenteísmo %",
+              "nativeQueryRef": "Absenteísmo %"
             }
           ]
         }
@@ -54,16 +54,16 @@
         "sort": [
           {
             "field": {
-              "Column": {
+              "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "dCalendario"
+                    "Entity": "_Medidas"
                   }
                 },
-                "Property": "Dia da Semana"
+                "Property": "Absenteísmo %"
               }
             },
-            "direction": "Ascending"
+            "direction": "Descending"
           }
         ],
         "isDefaultSort": false
@@ -83,7 +83,7 @@
                           "Entity": "_Medidas"
                         }
                       },
-                      "Property": "Cor do Dia"
+                      "Property": "Cor do Absenteísmo"
                     }
                   }
                 }
@@ -117,13 +117,6 @@
       "categoryAxis": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
@@ -143,13 +136,20 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6B5A6C'"
+                      "Value": "'#2B1A2B'"
                     }
                   }
                 }
               }
             },
             "innerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "35L"
+                }
+              }
+            },
+            "maxMarginFactor": {
               "expr": {
                 "Literal": {
                   "Value": "45L"
@@ -200,6 +200,25 @@
                   "Value": "false"
                 }
               }
+            },
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "end": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Eixo dos Gestores"
+                }
+              }
             }
           }
         }
@@ -217,7 +236,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "9D"
                 }
               }
             },
@@ -238,7 +257,76 @@
                   "Value": "'Segoe UI Semibold'"
                 }
               }
+            },
+            "labelPosition": {
+              "expr": {
+                "Literal": {
+                  "Value": "'OutsideEnd'"
+                }
+              }
+            },
+            "enableDetailDataLabel": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "detailContentType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Custom'"
+                }
+              }
+            },
+            "labelContentLayout": {
+              "expr": {
+                "Literal": {
+                  "Value": "'SingleLine'"
+                }
+              }
+            },
+            "detailFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "detailLabelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
             }
+          }
+        },
+        {
+          "properties": {
+            "dynamicLabelDetail": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Texto Absenteísmo"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "_Medidas.Absenteísmo %",
+            "highlightMatching": 1
           }
         }
       ]
@@ -317,7 +405,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Segunda-feira é o dia com mais faltas'"
+                  "Value": "'Absenteísmo por gestor em 2025'"
                 }
               }
             },
@@ -376,7 +464,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Faltas injustificadas em 2025, escala de 44 horas'"
+                  "Value": "'Em coral, 20% ou mais acima da média da empresa'"
                 }
               }
             },
@@ -414,7 +502,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Segunda-feira é o dia com mais faltas'"
+                  "Value": "'Absenteísmo por gestor em 2025'"
                 }
               }
             }
@@ -423,63 +511,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "Filterd4588e1275911050cd41b3e3",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dFuncionarios"
-              }
-            },
-            "Property": "Escala"
-          }
-        },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "t",
-              "Entity": "dFuncionarios",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "t"
-                          }
-                        },
-                        "Property": "Escala"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'44h semanais'"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        "howCreated": "User"
-      }
-    ]
   }
 }

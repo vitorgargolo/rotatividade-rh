@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "0725b20c0a904b20d190",
   "position": {
-    "x": 1130,
+    "x": 994,
     "y": 57,
     "z": 7000,
     "height": 76,
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dPostos"
+                      "Entity": "dCalendario"
                     }
                   },
-                  "Property": "Segmento"
+                  "Property": "Ano"
                 }
               },
-              "queryRef": "dPostos.Segmento",
-              "nativeQueryRef": "Segmento"
+              "queryRef": "dCalendario.Ano",
+              "nativeQueryRef": "Ano"
             }
           ]
         }
@@ -60,7 +60,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Segmento'"
+                  "Value": "'Ano'"
                 }
               }
             },
@@ -115,6 +115,53 @@
                 "Literal": {
                   "Value": "9D"
                 }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "filter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "t",
+                    "Entity": "dCalendario",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "In": {
+                        "Expressions": [
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "t"
+                                }
+                              },
+                              "Property": "Ano"
+                            }
+                          }
+                        ],
+                        "Values": [
+                          [
+                            {
+                              "Literal": {
+                                "Value": "2025L"
+                              }
+                            }
+                          ]
+                        ]
+                      }
+                    }
+                  }
+                ]
               }
             }
           }
@@ -214,7 +261,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Filtro de Segmento'"
+                  "Value": "'Filtro de Ano'"
                 }
               }
             }

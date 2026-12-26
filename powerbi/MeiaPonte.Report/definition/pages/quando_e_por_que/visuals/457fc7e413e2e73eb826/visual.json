@@ -2,36 +2,56 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "457fc7e413e2e73eb826",
   "position": {
-    "x": 796,
+    "x": 24,
     "y": 442,
     "z": 10000,
     "height": 262,
-    "width": 460,
+    "width": 756,
     "tabOrder": 10000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Category": {
+        "Rows": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dFuncionarios"
+                      "Entity": "fDesligamentos"
                     }
                   },
-                  "Property": "Distância até o Posto"
+                  "Property": "Motivo da Saída"
                 }
               },
-              "queryRef": "dFuncionarios.Distância até o Posto",
-              "nativeQueryRef": "Distância até o Posto"
+              "queryRef": "fDesligamentos.Motivo da Saída",
+              "nativeQueryRef": "Motivo da Saída",
+              "displayName": "Motivo"
             }
           ]
         },
-        "Y": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dPostos"
+                    }
+                  },
+                  "Property": "Gestor Resumido"
+                }
+              },
+              "queryRef": "dPostos.Gestor Resumido",
+              "nativeQueryRef": "Gestor Resumido",
+              "displayName": "Gestor"
+            }
+          ]
+        },
+        "Values": {
           "projections": [
             {
               "field": {
@@ -41,60 +61,65 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Turnover Ano Anterior %"
+                  "Property": "% dos Pedidos"
                 }
               },
-              "queryRef": "_Medidas.Turnover Ano Anterior %",
-              "nativeQueryRef": "Turnover Ano Anterior %",
-              "displayName": "2024"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Turnover %"
-                }
-              },
-              "queryRef": "_Medidas.Turnover %",
-              "nativeQueryRef": "Turnover %",
-              "displayName": "2025"
+              "queryRef": "_Medidas.% dos Pedidos",
+              "nativeQueryRef": "% dos Pedidos"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "_Medidas"
-                  }
-                },
-                "Property": "Turnover %"
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
-        "isDefaultSort": false
       }
     },
     "objects": {
-      "dataPoint": [
+      "values": [
         {
           "properties": {
-            "fill": {
+            "backColor": {
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#C9BACB'"
+                    "FillRule": {
+                      "Input": {
+                        "SelectRef": {
+                          "ExpressionName": "_Medidas.% dos Pedidos"
+                        }
+                      },
+                      "FillRule": {
+                        "linearGradient2": {
+                          "min": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#F0E7F1'"
+                              }
+                            },
+                            "value": {
+                              "Literal": {
+                                "Value": "0D"
+                              }
+                            }
+                          },
+                          "max": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#5B2458'"
+                              }
+                            },
+                            "value": {
+                              "Literal": {
+                                "Value": "0.45D"
+                              }
+                            }
+                          },
+                          "nullColoringStrategy": {
+                            "strategy": {
+                              "Literal": {
+                                "Value": "'noColor'"
+                              }
+                            }
+                          }
+                        }
+                      }
                     }
                   }
                 }
@@ -102,17 +127,29 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Turnover Ano Anterior %"
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "_Medidas.% dos Pedidos"
           }
         },
         {
           "properties": {
-            "fill": {
+            "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#7B3A78'"
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_Medidas"
+                        }
+                      },
+                      "Property": "Cor do Texto do Motivo"
                     }
                   }
                 }
@@ -120,129 +157,28 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Turnover %"
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "_Medidas.% dos Pedidos"
           }
         }
       ],
-      "legend": [
+      "subTotals": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'TopRight'"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#6B5A6C'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "showAxisTitle": {
+            "columnSubtotals": {
               "expr": {
                 "Literal": {
                   "Value": "false"
                 }
               }
             },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#2B1A2B'"
-                    }
-                  }
-                }
-              }
-            },
-            "innerPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "20L"
-                }
-              }
-            },
-            "maxMarginFactor": {
-              "expr": {
-                "Literal": {
-                  "Value": "42L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "showAxisTitle": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#6B5A6C'"
-                    }
-                  }
-                }
-              }
-            },
-            "gridlineShow": {
+            "rowSubtotals": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -252,10 +188,17 @@
           }
         }
       ],
-      "labels": [
+      "columnHeaders": [
         {
           "properties": {
-            "show": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
                   "Value": "true"
@@ -268,29 +211,30 @@
                   "Value": "9D"
                 }
               }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#2B1A2B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontFamily": {
+            }
+          }
+        }
+      ],
+      "rowHeaders": [
+        {
+          "properties": {
+            "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "'Segoe UI Semibold'"
+                  "Value": "9D"
                 }
               }
-            },
-            "labelPosition": {
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "'OutsideEnd'"
+                  "Value": "3D"
                 }
               }
             }
@@ -372,7 +316,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Quem mora longe sai mais'"
+                  "Value": "'Motivo dos pedidos de demissão por gestor'"
                 }
               }
             },
@@ -431,7 +375,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Turnover por distância de casa ao posto'"
+                  "Value": "'2024 e 2025 somados, só pedidos com motivo informado. Cada coluna soma 100%'"
                 }
               }
             },
@@ -469,7 +413,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Quem mora longe sai mais'"
+                  "Value": "'Motivo dos pedidos de demissão por gestor'"
                 }
               }
             }
@@ -487,10 +431,10 @@
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "dCalendario"
+                "Entity": "fDesligamentos"
               }
             },
-            "Property": "Ano"
+            "Property": "Motivo da Saída"
           }
         },
         "type": "Categorical",
@@ -499,7 +443,7 @@
           "From": [
             {
               "Name": "t",
-              "Entity": "dCalendario",
+              "Entity": "fDesligamentos",
               "Type": 0
             }
           ],
@@ -515,7 +459,7 @@
                             "Source": "t"
                           }
                         },
-                        "Property": "Ano"
+                        "Property": "Motivo da Saída"
                       }
                     }
                   ],
@@ -523,7 +467,42 @@
                     [
                       {
                         "Literal": {
-                          "Value": "2025L"
+                          "Value": "'Distância ou transporte'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Escala de trabalho'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Motivo pessoal'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Outra proposta de emprego'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Relação com a liderança'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Salário e benefícios'"
                         }
                       }
                     ]

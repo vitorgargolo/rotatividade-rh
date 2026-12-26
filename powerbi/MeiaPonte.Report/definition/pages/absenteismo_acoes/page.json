@@ -139,5 +139,67 @@
         "howCreated": "User"
       }
     ]
-  }
+  },
+  "visualInteractions": [
+    {
+      "source": "4cb376d9861994c19242",
+      "target": "9439701bb046078c9850",
+      "type": "DataFilter"
+    },
+    {
+      "source": "4cb376d9861994c19242",
+      "target": "9def24b8bf76330721f0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "4cb376d9861994c19242",
+      "target": "8aae5a3beea5541a2322",
+      "type": "DataFilter"
+    },
+    {
+      "source": "4cb376d9861994c19242",
+      "target": "78e1dc5b23993456fd81",
+      "type": "DataFilter"
+    },
+    {
+      "source": "8aae5a3beea5541a2322",
+      "target": "9439701bb046078c9850",
+      "type": "DataFilter"
+    },
+    {
+      "source": "8aae5a3beea5541a2322",
+      "target": "9def24b8bf76330721f0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "8aae5a3beea5541a2322",
+      "target": "4cb376d9861994c19242",
+      "type": "DataFilter"
+    },
+    {
+      "source": "8aae5a3beea5541a2322",
+      "target": "78e1dc5b23993456fd81",
+      "type": "DataFilter"
+    },
+    {
+      "source": "78e1dc5b23993456fd81",
+      "target": "9439701bb046078c9850",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78e1dc5b23993456fd81",
+      "target": "9def24b8bf76330721f0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78e1dc5b23993456fd81",
+      "target": "4cb376d9861994c19242",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78e1dc5b23993456fd81",
+      "target": "8aae5a3beea5541a2322",
+      "type": "NoFilter"
+    }
+  ]
 }

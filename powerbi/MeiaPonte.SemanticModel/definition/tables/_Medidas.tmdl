@@ -59,9 +59,9 @@ table _Medidas
 	measure 'Turnover Var p.p.' =
 			IF (
 			    NOT ISBLANK ( [Turnover Ano Anterior %] ),
-			    ( [Turnover %] - [Turnover Ano Anterior %] ) * 100
+			    ROUND ( 100 * ( [Turnover %] - [Turnover Ano Anterior %] ), 1 )
 			)
-		formatString: +0.0;-0.0;0.0
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
 		displayFolder: 2 Comparação
 
 	/// Saídas que a equipe teria se cada cargo rodasse na média da empresa.
@@ -211,7 +211,7 @@ table _Medidas
 
 	/// Diferença do absenteísmo em pontos percentuais.
 	measure 'Absenteísmo Var p.p.' =
-			IF ( NOT ISBLANK ( [Absenteísmo Ano Anterior %] ), 100 * ( [Absenteísmo %] - [Absenteísmo Ano Anterior %] ) )
+			IF ( NOT ISBLANK ( [Absenteísmo Ano Anterior %] ), ROUND ( 100 * ( [Absenteísmo %] - [Absenteísmo Ano Anterior %] ), 1 ) )
 		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
 		displayFolder: 2 Comparação
 
@@ -393,6 +393,100 @@ table _Medidas
 	/// Texto branco sobre as células escuras do mapa de calor.
 	measure 'Cor do Texto do Motivo' =
 			IF ( [% dos Pedidos] > 0.25, "#FFFFFF", "#2B1A2B" )
+		displayFolder: 7 Aparência
+
+	/// Verdadeiro quando a página mostra 2025 inteiro, sem outro filtro. Decide qual título aparece.
+	measure 'Visão Completa' =
+			NOT ISFILTERED ( dPostos ) && NOT ISFILTERED ( dFuncionarios ) && NOT ISFILTERED ( fDesligamentos )
+			    && SELECTEDVALUE ( dCalendario[Ano] ) = 2025
+			    && [Meses no Período] = 12
+		displayFolder: 7 Aparência
+
+	/// Título da página 1, que acompanha os filtros.
+	measure 'Título Visão Executiva' =
+			VAR Atual = [Turnover %]
+			VAR Anterior = [Turnover Ano Anterior %]
+			VAR Diferenca = [Turnover Var p.p.]
+			VAR AnoUnico = SELECTEDVALUE ( dCalendario[Ano] )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( Atual ), "Nenhuma saída neste filtro",
+			        ISBLANK ( Anterior ), "Turnover de " & FORMAT ( Atual, "0.0%", "pt-BR" ) & IF ( ISBLANK ( AnoUnico ), " no período", " em " & AnoUnico ),
+			        Diferenca = 0, "O turnover ficou estável em " & FORMAT ( Atual, "0.0%", "pt-BR" ),
+			        "O turnover " & IF ( Diferenca > 0, "subiu", "caiu" ) & " de " & FORMAT ( Anterior, "0.0%", "pt-BR" ) & " para " & FORMAT ( Atual, "0.0%", "pt-BR" )
+			            & IF ( [Visão Completa], ", puxado pelos contratos novos" )
+			    )
+		displayFolder: 7 Aparência
+
+	/// Apoio do título da página 1.
+	measure 'Subtítulo Visão Executiva' =
+			IF ( [Visão Completa], "Nos postos que já existiam, a rotatividade ficou estável.", "Valores do filtro selecionado." )
+		displayFolder: 7 Aparência
+
+	/// Título da página 2, que acompanha os filtros.
+	measure 'Título Concentração' =
+			IF (
+			    [Visão Completa],
+			    "Dois gestores parecem ter o mesmo problema, mas só um tem",
+			    "Saídas: " & FORMAT ( [Desligamentos] + 0, "0", "pt-BR" ) & ". Esperado para os cargos: " & FORMAT ( [Desligamentos Esperados] + 0, "0", "pt-BR" )
+			)
+		displayFolder: 7 Aparência
+
+	/// Apoio do título da página 2.
+	measure 'Subtítulo Concentração' =
+			VAR GestorUnico = SELECTEDVALUE ( dPostos[Gestor] )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        [Visão Completa], "Descontado o tipo de cargo, a equipe de Wagner Pacheco perde 69% mais gente do que o esperado, nos dois anos.",
+			        NOT ISBLANK ( GestorUnico ), "Equipe de " & GestorUnico & ". Valores do filtro selecionado.",
+			        "Valores do filtro selecionado."
+			    )
+		displayFolder: 7 Aparência
+
+	/// Título da página 3, que acompanha os filtros.
+	measure 'Título Tempo de Casa' =
+			IF (
+			    ISBLANK ( [Desligamentos] ),
+			    "Nenhuma saída em 2025 neste filtro",
+			    FORMAT ( [Saídas até 90 Dias %] + 0, "0%", "pt-BR" ) & " das saídas de 2025 acontecem nos primeiros 90 dias"
+			)
+		displayFolder: 7 Aparência
+
+	/// Apoio do título da página 3.
+	measure 'Subtítulo Tempo de Casa' =
+			IF ( [Visão Completa], "Relação com a liderança pesa 30% nos pedidos da equipe de Wagner Pacheco, contra 7% nas demais.", "Valores do filtro selecionado." )
+		displayFolder: 7 Aparência
+
+	/// Título da página 4, que acompanha os filtros.
+	measure 'Título Absenteísmo' =
+			"O absenteísmo ficou em " & FORMAT ( [Absenteísmo %] + 0, "0.0%", "pt-BR" ) & IF ( [Visão Completa], ", mas chega a 5,1% em uma equipe" )
+		displayFolder: 7 Aparência
+
+	/// Apoio do título da página 4.
+	measure 'Subtítulo Absenteísmo' =
+			IF ( [Visão Completa], "Na escala de 44 horas, a segunda-feira tem quase o dobro das faltas injustificadas dos outros dias.", "Valores do filtro selecionado." )
+		displayFolder: 7 Aparência
+
+	/// Fim do eixo com folga, para o rótulo caber fora da maior barra.
+	measure 'Eixo dos Postos' =
+			1.35 * MAXX ( VALUES ( dPostos[Posto] ), [Desligamentos] )
+		displayFolder: 7 Aparência
+
+	/// Fim do eixo com folga, para o rótulo caber fora da maior barra.
+	measure 'Eixo dos Contratos' =
+			1.4 * MAXX ( VALUES ( dPostos[Contrato] ), [Turnover %] )
+		displayFolder: 7 Aparência
+
+	/// Fim do eixo com folga, para o rótulo caber fora da maior barra.
+	measure 'Eixo dos Cargos' =
+			1.5 * MAXX ( VALUES ( dFuncionarios[Cargo] ), [Turnover %] )
+		displayFolder: 7 Aparência
+
+	/// Fim do eixo com folga, para o rótulo caber fora da maior barra.
+	measure 'Eixo dos Gestores' =
+			1.4 * MAXX ( VALUES ( dPostos[Gestor] ), [Absenteísmo %] )
 		displayFolder: 7 Aparência
 
 	column Auxiliar

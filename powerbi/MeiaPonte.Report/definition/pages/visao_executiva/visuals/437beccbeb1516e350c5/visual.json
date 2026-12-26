@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "437beccbeb1516e350c5",
   "position": {
-    "x": 994,
+    "x": 858,
     "y": 57,
     "z": 7000,
     "height": 76,
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dPostos"
+                      "Entity": "dCalendario"
                     }
                   },
-                  "Property": "Gestor"
+                  "Property": "Ano"
                 }
               },
-              "queryRef": "dPostos.Gestor",
-              "nativeQueryRef": "Gestor"
+              "queryRef": "dCalendario.Ano",
+              "nativeQueryRef": "Ano"
             }
           ]
         }
@@ -60,7 +60,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Gestor'"
+                  "Value": "'Ano'"
                 }
               }
             },
@@ -115,6 +115,53 @@
                 "Literal": {
                   "Value": "9D"
                 }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "filter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "t",
+                    "Entity": "dCalendario",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "In": {
+                        "Expressions": [
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "t"
+                                }
+                              },
+                              "Property": "Ano"
+                            }
+                          }
+                        ],
+                        "Values": [
+                          [
+                            {
+                              "Literal": {
+                                "Value": "2025L"
+                              }
+                            }
+                          ]
+                        ]
+                      }
+                    }
+                  }
+                ]
               }
             }
           }
@@ -214,7 +261,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Filtro de Gestor'"
+                  "Value": "'Filtro de Ano'"
                 }
               }
             }

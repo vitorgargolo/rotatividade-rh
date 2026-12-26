@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "b5916b9496f8bbd8a367",
   "position": {
-    "x": 656,
+    "x": 24,
     "y": 250,
     "z": 25000,
     "height": 218,
-    "width": 600,
+    "width": 616,
     "tabOrder": 25000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dPostos"
+                      "Entity": "dCalendario"
                     }
                   },
-                  "Property": "Contrato"
+                  "Property": "Mês"
                 }
               },
-              "queryRef": "dPostos.Contrato",
-              "nativeQueryRef": "Contrato"
+              "queryRef": "dCalendario.Mês",
+              "nativeQueryRef": "Mês"
             }
           ]
         },
@@ -41,11 +41,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Turnover Ano Anterior %"
+                  "Property": "Desligamentos Ano Anterior"
                 }
               },
-              "queryRef": "_Medidas.Turnover Ano Anterior %",
-              "nativeQueryRef": "Turnover Ano Anterior %",
+              "queryRef": "_Medidas.Desligamentos Ano Anterior",
+              "nativeQueryRef": "Desligamentos Ano Anterior",
               "displayName": "Ano anterior"
             },
             {
@@ -56,11 +56,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Turnover %"
+                  "Property": "Desligamentos"
                 }
               },
-              "queryRef": "_Medidas.Turnover %",
-              "nativeQueryRef": "Turnover %",
+              "queryRef": "_Medidas.Desligamentos",
+              "nativeQueryRef": "Desligamentos",
               "displayName": "Ano selecionado"
             }
           ]
@@ -70,16 +70,16 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Medidas"
+                    "Entity": "dCalendario"
                   }
                 },
-                "Property": "Turnover %"
+                "Property": "Mês"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ],
         "isDefaultSort": false
@@ -102,37 +102,7 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Turnover Ano Anterior %"
-          }
-        },
-        {
-          "properties": {
-            "fill": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "_Medidas"
-                        }
-                      },
-                      "Property": "Cor do Contrato"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "_Medidas.Turnover %"
+            "metadata": "_Medidas.Desligamentos Ano Anterior"
           }
         },
         {
@@ -150,7 +120,7 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Turnover %"
+            "metadata": "_Medidas.Desligamentos"
           }
         }
       ],
@@ -214,7 +184,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2B1A2B'"
+                      "Value": "'#6B5A6C'"
                     }
                   }
                 }
@@ -224,13 +194,6 @@
               "expr": {
                 "Literal": {
                   "Value": "20L"
-                }
-              }
-            },
-            "maxMarginFactor": {
-              "expr": {
-                "Literal": {
-                  "Value": "42L"
                 }
               }
             }
@@ -243,7 +206,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -275,7 +238,7 @@
             "gridlineShow": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             }
@@ -288,39 +251,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#2B1A2B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Segoe UI Semibold'"
-                }
-              }
-            },
-            "labelPosition": {
-              "expr": {
-                "Literal": {
-                  "Value": "'OutsideEnd'"
+                  "Value": "false"
                 }
               }
             }
@@ -402,7 +333,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'O aumento veio dos contratos novos'"
+                  "Value": "'Desligamentos por mês'"
                 }
               }
             },
@@ -461,7 +392,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Turnover dos postos que já existiam e dos dois contratos iniciados em 2025'"
+                  "Value": "'Pessoas que saíram'"
                 }
               }
             },
@@ -499,7 +430,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'O aumento veio dos contratos novos'"
+                  "Value": "'Desligamentos por mês'"
                 }
               }
             }

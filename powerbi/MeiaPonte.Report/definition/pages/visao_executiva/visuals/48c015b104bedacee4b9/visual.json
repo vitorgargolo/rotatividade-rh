@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "48c015b104bedacee4b9",
   "position": {
-    "x": 24,
-    "y": 484,
+    "x": 656,
+    "y": 250,
     "z": 26000,
-    "height": 220,
-    "width": 616,
+    "height": 218,
+    "width": 600,
     "tabOrder": 26000
   },
   "visual": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dFuncionarios"
+                      "Entity": "dPostos"
                     }
                   },
-                  "Property": "Cargo"
+                  "Property": "Contrato"
                 }
               },
-              "queryRef": "dFuncionarios.Cargo",
-              "nativeQueryRef": "Cargo"
+              "queryRef": "dPostos.Contrato",
+              "nativeQueryRef": "Contrato"
             }
           ]
         },
@@ -41,27 +41,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Turnover Ano Anterior %"
-                }
-              },
-              "queryRef": "_Medidas.Turnover Ano Anterior %",
-              "nativeQueryRef": "Turnover Ano Anterior %",
-              "displayName": "Ano anterior"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
                   "Property": "Turnover %"
                 }
               },
               "queryRef": "_Medidas.Turnover %",
-              "nativeQueryRef": "Turnover %",
-              "displayName": "Ano selecionado"
+              "nativeQueryRef": "Turnover %"
             }
           ]
         }
@@ -93,8 +77,13 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#C9BACB'"
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_Medidas"
+                        }
+                      },
+                      "Property": "Cor do Contrato"
                     }
                   }
                 }
@@ -102,25 +91,13 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Turnover Ano Anterior %"
-          }
-        },
-        {
-          "properties": {
-            "fill": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#7B3A78'"
-                    }
-                  }
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
                 }
               }
-            }
-          },
-          "selector": {
-            "metadata": "_Medidas.Turnover %"
+            ]
           }
         }
       ],
@@ -130,32 +107,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'TopRight'"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#6B5A6C'"
-                    }
-                  }
+                  "Value": "false"
                 }
               }
             }
@@ -193,14 +145,14 @@
             "innerPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "20L"
+                  "Value": "45L"
                 }
               }
             },
             "maxMarginFactor": {
               "expr": {
                 "Literal": {
-                  "Value": "42L"
+                  "Value": "45L"
                 }
               }
             }
@@ -248,6 +200,25 @@
                   "Value": "false"
                 }
               }
+            },
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "end": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Eixo dos Contratos"
+                }
+              }
             }
           }
         }
@@ -265,7 +236,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "10D"
                 }
               }
             },
@@ -293,7 +264,69 @@
                   "Value": "'OutsideEnd'"
                 }
               }
+            },
+            "enableDetailDataLabel": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "detailContentType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Custom'"
+                }
+              }
+            },
+            "labelContentLayout": {
+              "expr": {
+                "Literal": {
+                  "Value": "'SingleLine'"
+                }
+              }
+            },
+            "detailFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "detailLabelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
             }
+          }
+        },
+        {
+          "properties": {
+            "dynamicLabelDetail": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Texto Turnover"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "_Medidas.Turnover %",
+            "highlightMatching": 1
           }
         }
       ]
@@ -372,7 +405,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Turnover por cargo'"
+                  "Value": "'Turnover por situação do contrato'"
                 }
               }
             },
@@ -431,7 +464,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Os 5 cargos com mais funcionários'"
+                  "Value": "'Postos que já existiam e os dois contratos iniciados em 2025, em coral'"
                 }
               }
             },
@@ -469,7 +502,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Turnover por cargo'"
+                  "Value": "'Turnover por situação do contrato'"
                 }
               }
             }
@@ -478,91 +511,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "Filter6e77ade7b7b8bafc1dcb495e",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dFuncionarios"
-              }
-            },
-            "Property": "Cargo"
-          }
-        },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "t",
-              "Entity": "dFuncionarios",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "t"
-                          }
-                        },
-                        "Property": "Cargo"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Auxiliar de Carga e Descarga'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Auxiliar de Limpeza Hospitalar'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Auxiliar de Limpeza'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Porteiro'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Recepcionista'"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        "howCreated": "User"
-      }
-    ]
   }
 }
