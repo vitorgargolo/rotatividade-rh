@@ -116,4 +116,4 @@ jupyter nbconvert --to notebook --execute --inplace analise/analise_turnover.ipy
 
 ## Autor
 
-Vitor Argolo, em transição da área administrativa para análise de dados. [GitHub](https://github.com/VitorArgolo-BI)
+Vitor Argolo, em transição da área administrativa para análise de dados. [GitHub](https://github.com/vitorgargolo)
